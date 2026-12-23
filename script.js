@@ -51,7 +51,7 @@ function documentView(i){
  if(pos){
    z.classList.add('original');
    const extra=document.createElement('button');
-   extra.textContent=["doc-jac1868", "doc-g1885", "doc-d1885", "doc-gab1903", "doc-g1905", "doc-d1905", "doc-g1910", "doc-d1910", "doc-szk1927", "doc-szk1887"].includes(f.id)?'Pokaż dalej':'Pokaż liczby';
+   extra.textContent=["doc-jac1868", "doc-g1895", "doc-d1895", "doc-g1885", "doc-d1885", "doc-gab1903", "doc-g1905", "doc-d1905", "doc-g1910", "doc-d1910", "doc-szk1927", "doc-szk1887"].includes(f.id)?'Pokaż dalej':'Pokaż liczby';
    one('.dtools').append(extra);
    let second=false;
    {
