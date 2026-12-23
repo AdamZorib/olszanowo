@@ -1,6 +1,6 @@
 # Olszanowo · Elsenau
 
-Kronika wsi w gminie Rzeczenica, powiat człuchowski. Wydanie pierwsze z 23 grudnia 2026 r.
+Kronika wsi w gminie Rzeczenica, powiat człuchowski. Wydanie drugie z 23 grudnia 2026 r., połączone z dwóch niezależnie przygotowanych wersji.
 
 ## Czytanie
 
@@ -23,7 +23,8 @@ Skrypty korzystają ze standardowej biblioteki Pythona 3.
 
 ## Źródła i prawa do materiałów
 
-- Okładka i dwa zdjęcia kościoła (1986 i 1987): slajdy Elżbiety Szalewskiej, Bałtycka Biblioteka Cyfrowa, licencja [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pl). Na okładce jest wycinek.
+- Okładka: współczesna ilustracja, wykonana z pomocą sztucznej inteligencji i inspirowana kościołem w Olszanowie. Postać, droga i układ zabudowy są wyobrażone.
+- Dwa zdjęcia kościoła (1986 i 1987): slajdy Elżbiety Szalewskiej, Bałtycka Biblioteka Cyfrowa, licencja [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pl).
 - Kościół w 1927 roku: Werner Köhler, Foto Marburg, licencja [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl).
 - Ambona, ołtarz, folwark i szkoła: użytkownik VManteuffel, Wikimedia Commons, licencja [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl).
 - Pochodzenie pozostałych materiałów podano w podpisach i wykazie źródeł. Przy dalszym wykorzystaniu zachowaj podpisy i sprawdź warunki właściwe dla danego materiału. Licencje krojów pisma znajdują się w katalogu `assets`.

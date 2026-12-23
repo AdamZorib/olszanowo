@@ -129,4 +129,4 @@ dialog{background:var(--paper);width:min(620px,93vw);max-height:88dvh;max-width:
 @media(max-width:735px){.vista img{object-position:72% 51%}.hero .intro h1{font-size:clamp(3.55rem,17.4vw,6.6rem)}}
 @media print{.mtext{position:static}.map{max-width:350px}.map .pin span{font-size:8pt}.neigh{display:none}}
 
-.cal sup a{font-size:.77rem}.hero .vista img{object-position:6% 50%}@media(max-width:735px){.hero .vista img{object-position:4% 60%}}
+.cal sup a{font-size:.77rem}.hero .vista img{object-position:60% 45%}@media(max-width:735px){.hero .vista img{object-position:66% 45%}}

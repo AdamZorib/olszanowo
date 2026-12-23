@@ -14,7 +14,7 @@ function show(title,html,wide=false){
 }
 one('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
-one('#credit').onclick=()=>show('Ilustracja na okładce',"<img src=\"assets/krajobraz.webp\" style=\"width:100%;height:auto\" alt=\"Kościół w Olszanowie w 1987 roku\"><p>Kościół świętego Franciszka w Olszanowie. Wycinek slajdu Elżbiety Szalewskiej z 1987 roku, Bałtycka Biblioteka Cyfrowa. Licencja <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.pl\">CC BY-NC 4.0</a>. Zdjęcie przycięto, nic w nim nie zmieniono.</p><a href=\"#doc-kosciol87\">Zobacz całą fotografię →</a>",true);
+one('#credit').onclick=()=>show('Ilustracja na okładce',"<img src=\"assets/krajobraz.webp\" style=\"width:100%;height:auto\" alt=\"Ilustracja: kościół w Olszanowie, brzoza i piaszczysta droga\"><p>Współczesna ilustracja, wykonana z pomocą sztucznej inteligencji i inspirowana kościołem świętego Franciszka w Olszanowie. Postać, droga i układ zabudowy są wyobrażone. To nie jest dokument historyczny.</p><a href=\"#doc-kosciol87\">Zobacz prawdziwy kościół na zdjęciu z 1987 roku →</a>",true);
 const filters=all('[data-filter]'),sources=all('#zrodla li');
 const refsearch=one('#refsearch'),matches=one('#matches');
 let category='ALL';
@@ -51,7 +51,7 @@ function documentView(i){
  if(pos){
    z.classList.add('original');
    const extra=document.createElement('button');
-   extra.textContent=["doc-jac1868", "doc-g1885", "doc-d1885", "doc-gab1903", "doc-g1905", "doc-d1905", "doc-g1910", "doc-d1910", "doc-szk1927"].includes(f.id)?'Pokaż dalej':'Pokaż liczby';
+   extra.textContent=["doc-jac1868", "doc-g1885", "doc-d1885", "doc-gab1903", "doc-g1905", "doc-d1905", "doc-g1910", "doc-d1910", "doc-szk1927", "doc-szk1887"].includes(f.id)?'Pokaż dalej':'Pokaż liczby';
    one('.dtools').append(extra);
    let second=false;
    {
@@ -114,7 +114,7 @@ function searchAt(key,q,words){
  return at;
 }
 function search(){
- show('Szukaj w kronice','<input type="search" aria-label="Wpisz nazwę, datę lub nazwisko" placeholder="Np. Manteuffel, 1688, młyn" autocomplete="off"><div id="results" aria-live="polite"></div>');
+ show('Szukaj w kronice','<input type="search" aria-label="Wpisz nazwę, datę lub nazwisko" placeholder="Np. Manteuffel, Birckholtz, 1688" autocomplete="off"><div id="results" aria-live="polite"></div>');
  const input=one('input',inside),out=one('#results');input.focus();
  input.oninput=()=>{
   const q=norm(input.value);out.replaceChildren();
