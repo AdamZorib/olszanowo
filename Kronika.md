@@ -58,7 +58,7 @@ Przez sto lat mylono miejsca obu odkryć. Kumm twierdził, że urnę z polowani
 
 Cmentarzyska na południe od wsi rozpoznano na nowo w maju 1987 roku. Leżą w starym lesie sosnowym nad jeziorem, które Skrzypek nazywa Trzcinno Małe, około 1,4 kilometra od ostatnich domów. Archeolodzy kopali tu jesienią 1987 roku i w sierpniu 1996 roku. W 1987 roku odsłonięto piętnaście grobów na stu sześćdziesięciu metrach kwadratowych i znaleziono dwie popielnice twarzowe. [94](https://nid.pl/dopobrania/KSIEGARNIA/Informator_Archeologiczny/IA_Badania1988.pdf#page=170) Pierwsze cmentarzysko było już mocno zniszczone, przepadło tam ponad pięćdziesiąt grobów. Na drugim naliczono 66 grobów, z czego 31 odsłonięto w 1996 roku. [5](https://bibliotekacyfrowa.eu/Content/6485/Image00001.pdf#page=6)
 
-Kości opisał antropolog. Rozpoznał szczątki 21 osób, w tym czworga dzieci. Najwięcej z tych ludzi zmarło między dwudziestym a trzydziestym rokiem życia. [5](https://bibliotekacyfrowa.eu/Content/6485/Image00001.pdf#page=6) Więcej o samych wykopaliskach znajdziesz w [Kronice Biernatki](https://adamzorib.github.io/biernatka/#start), bo w rejestrze zabytków cmentarzyska zapisano pod jej nazwą.
+Kości opisał antropolog. Rozpoznał szczątki 21 osób, w tym czworga dzieci. Najwięcej z tych ludzi zmarło między dwudziestym a trzydziestym rokiem życia. [5](https://bibliotekacyfrowa.eu/Content/6485/Image00001.pdf#page=6) Więcej o samych wykopaliskach znajdziesz w [Kronice Biernatki](https://adamzorib.github.io/biernatka/#r-25), bo w rejestrze zabytków cmentarzyska zapisano pod jej nazwą.
 
 ### Gród nad Orzechowem
 
