@@ -493,6 +493,8 @@ Powstała jedna wieś o obszarze 1260,6 hektara. Miała trzy przysiółki: mły
 
 W grudniu 1932 roku o Olszanowie napisała gazeta z Bydgoszczy. Podczas popisów strzeleckich zginął dziewięcioletni syn miejscowego stelmacha, czyli rzemieślnika od wozów. [190](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74346444)
 
+Wieś miała też strzelnicę. Mapa z lat 1934–1935 pokazuje ją u stóp skarpy, około 350 metrów na południe od folwarku. Tor miał mniej więcej 130 metrów długości. Obok stoi podpis „Schießst.”, skrót od *Schießstand*. Kto tam ćwiczył, mapa nie mówi. Podobna strzelnica była [pod Łożą](https://adamzorib.github.io/loza/#mapa). [77](https://igrek.amzp.pl/TK25_2368)
+
 ![Po połączeniu wsi z dworem](assets/lex1930.webp)
 
 Jedna gmina, 1260,6 hektara i cztery osady. [71](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
