@@ -64,7 +64,13 @@ Zimą na przełomie 2002 i 2003 roku zdjęcia z wykopalisk w Olszanowie i B
 
 ### Gród nad Orzechowem
 
-W 1881 roku major Kasiski ze Szczecinka opisał trzynaście kurhanów, czyli mogił z ziemi i kamieni, w lesie olszanowskim od strony Gwieździna. [153](https://archive.org/details/beschreibungder00kasigoog/page/n82/mode/1up) Ze średniowiecza pochodzi grodzisko nad jeziorem Orzechowo. W rejestrze zabytków ma numer C-40. W wykazie stanowisk gminy Rzeczenica są też cmentarzysko kurhanowe i skarb monet, oba wczesnośredniowieczne. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Niemiecka mapa z 1935 roku ma w tym miejscu napis „N.D. Polackenschanze”, czyli szaniec Polaków, w lekceważącym brzmieniu. [198](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) Skrót oznaczał najpewniej *Naturdenkmal*, pomnik przyrody. Kto mieszkał w grodzie i kiedy go opuszczono, nie wiemy. Nie znaleźliśmy sprawozdania z badań tego miejsca.
+W 1881 roku major Kasiski ze Szczecinka opisał trzynaście kurhanów, czyli mogił z ziemi i kamieni, w lesie olszanowskim od strony Gwieździna. [153](https://archive.org/details/beschreibungder00kasigoog/page/n82/mode/1up) Kilka lat wcześniej rozkopał w tutejszej buczynie okrągłe kopce przykryte kamieniami. Pod równo ułożonymi kamieniami była tylko zabarwiona ziemia. Żadnego śladu pochówku nie znalazł. [199](https://archive.org/details/schriftendernatu434natu/page/n191/mode/1up)
+
+Ze średniowiecza pochodzi grodzisko nad jeziorem Orzechowo. W rejestrze zabytków ma numer C-40. W wykazie stanowisk gminy Rzeczenica są też cmentarzysko kurhanowe i skarb monet, oba wczesnośredniowieczne. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Niemiecka mapa z 1935 roku ma w tym miejscu napis „N.D. Polackenschanze”, czyli szaniec Polaków, w lekceważącym brzmieniu. [202](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) Skrót oznaczał najpewniej *Naturdenkmal*, pomnik przyrody.
+
+Gród zajmował przesmyk między dwoma jeziorami. Wał miał kształt podkowy, a jego końce dochodziły do brzegu. Do dziś ma dwa i pół do trzech metrów wysokości. Badano go w latach 1869–1870, a potem w 1965 i 1974 roku. Atlas grodzisk zalicza go do Krępska i datuje na średniowiecze, bez dokładnych lat. [198](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Kasiski widział w nim trzy groby ze skrzynkami z kamiennych płyt i trzema urnami. [200](https://archive.org/details/beschreibungder00kasigoog/page/n34/mode/1up) Takie groby są o wiele starsze niż wał. Kto mieszkał w grodzie i kiedy go opuszczono, nie wiemy. Możesz go zobaczyć [na mapie, zdjęciu i modelu terenu](https://adamzorib.github.io/czarne/kasztelania.html#grod-orzechowo).
+
+W XIII wieku okolicą rządził kasztelan z pobliskiego Szczytna, urzędnik pomorskiego księcia. W 1312 roku Zakon odkupił prawa do jego okręgu. [201](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Opowiada o tym strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ## 1376–1772 · Dziewięć włók dla Hermana
 
@@ -570,7 +576,7 @@ Kwiecień 1947 roku. Niemieckie nazwy w dwóch wierszach zamieniono miejscami.
 
 Monitor Polski z sierpnia 1947 roku. Olszanowo, powiat człuchowski, dawniej Elsenau. [84](https://eli.gov.pl/api/acts/MP/1947/719/text/I/M19470719.pdf#page=3)
 
-Dawny Gertzberg nazwano najpierw Górami Elżanowskimi. W 1948 roku zapisano go jako majątek w gromadzie Olszanowo. [86](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) Nazwę Garsk ustalono urzędowo w grudniu 1949 roku. Tym samym zarządzeniem dawny młyn, Elsenauer Mühle, nazwano Kłóbką. [199](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) W „Słowniku geograficznym” z 1881 roku to jeszcze Elzanowski młyn. Stał nad małą strugą, tuż przed jej ujściem do jeziora Krępsko. W 1868 roku miał siedem budynków i 14 mieszkańców. [148](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowski_m%C5%82yn) Po wojnie młyn przejęło państwo. Wykaz z marca 1947 roku nazywa go po niemiecku wodnym, a po polsku elektrycznym. Jako dawnego właściciela podaje Gerstmanna. [196](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+Dawny Gertzberg nazwano najpierw Górami Elżanowskimi. W 1948 roku zapisano go jako majątek w gromadzie Olszanowo. [86](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) Nazwę Garsk ustalono urzędowo w grudniu 1949 roku. Tym samym zarządzeniem dawny młyn, Elsenauer Mühle, nazwano Kłóbką. [203](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) W „Słowniku geograficznym” z 1881 roku to jeszcze Elzanowski młyn. Stał nad małą strugą, tuż przed jej ujściem do jeziora Krępsko. W 1868 roku miał siedem budynków i 14 mieszkańców. [148](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowski_m%C5%82yn) Po wojnie młyn przejęło państwo. Wykaz z marca 1947 roku nazywa go po niemiecku wodnym, a po polsku elektrycznym. Jako dawnego właściciela podaje Gerstmanna. [196](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 ![Gromada numer sześć](assets/gromada48.webp)
 
@@ -864,7 +870,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 84 rodziny polskie i 11 ukraińskich. [85](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
-**15 XII 1949** — Garsk i Kłóbka nazwami urzędowymi. [199](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12)
+**15 XII 1949** — Garsk i Kłóbka nazwami urzędowymi. [203](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12)
 
 **VIII 1952** — Chłopi z Olszanowa zakładają spółdzielnię produkcyjną. [107](https://bibliotekacyfrowa.eu/Content/66706/PDF/72719.pdf#page=6)
 
@@ -1771,10 +1777,22 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 197. [Głos Pomorza, 17 VI 1996, s. 14 · przetarg na studnię](http://bibliotekacyfrowa.eu/Content/5257/Image001.pdf#page=14) · PL  
    Ogłoszenie Zarządu Gminy Rzeczenica o otworze badawczym na potrzeby wodociągu wiejskiego. — Odczyt ze skanu · XII 2026
 
-198. [Mapa 1:25 000, arkusz 2369 Christfelde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) · DE  
+198. [Atlas grodzisk wczesnośredniowiecznych z obszaru Polski, Krępsk, stanowisko 3](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) · PL  
+   Instytut Archeologii i Etnologii PAN. Grodzisko na przesmyku nad jeziorem Orzechowo: kształt, wymiary, lata badań. — Tekst rozpoznany maszynowo · XII 2026
+
+199. [F. W. Kasiski, sprawozdanie z badań w 1876 roku](https://archive.org/details/schriftendernatu434natu/page/n191/mode/1up) · DE  
+   Schriften der Naturforschenden Gesellschaft in Danzig, nowa seria, t. IV, s. 134, część „Die Grabhügel in Elsenau”. — Odczyt ze skanu · XII 2026
+
+200. [F. W. Kasiski, Beschreibung der vaterländischen Alterthümer, o dwóch szańcach nad jeziorem](https://archive.org/details/beschreibungder00kasigoog/page/n34/mode/1up) · DE  
+   Gdańsk 1881, s. 21–22 i 93. Szaniec na przesmyku i trzy groby skrzynkowe w jego wnętrzu. — Odczyt ze skanu · XII 2026
+
+201. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12. Kasztelania szczycieńska przed przyjściem Zakonu. Polona. — Tekst rozpoznany maszynowo · XII 2026
+
+202. [Mapa 1:25 000, arkusz 2369 Christfelde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) · DE  
    Północny brzeg jeziora Wurchau-See, napis „N.D. Polackenschanze”. — Odczyt ze skanu · XII 2026
 
-199. [Monitor Polski 1950, nr A-8, poz. 76 · Garsk i Kłóbka](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) · PL  
+203. [Monitor Polski 1950, nr A-8, poz. 76 · Garsk i Kłóbka](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) · PL  
    Zarządzenie Ministra Administracji Publicznej z 15 grudnia 1949 roku o ustaleniu nazw miejscowości. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
