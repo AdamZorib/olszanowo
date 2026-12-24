@@ -186,7 +186,7 @@ Lista hołdownicza nazywa go „von Manteuffel-Kiełpiński” i przypisuje mu 
 
 Pełnomocnikiem był Franz Ewald von Manteuffel-Kiełpiński „auf Elsenau”. Pod spodem nazwiska szlachty, która go upoważniła. W nawiasach herby. [14](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
 
-Kilka lat później pruscy urzędnicy spisali wasali. Siedemdziesięcioletni Franz miał Łożę i Wyczechy, a mieszkał u córki w Człuchowie. Wpisano mu czterech synów: Karla, Franza, Augusta i Ludwiga. Trzydziestoletni Franz był właścicielem Olszanowa i mieszkał na miejscu. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/122) Tych samych czterech braci wymienia almanach rodowy z 1902 roku, a Franza nazywa tam pełnym imieniem Franz Ewald. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up) Hołd złożył więc najpewniej młody właściciel Olszanowa, a jego ojciec, asesor z Człuchowa, dał mu pełnomocnictwo. O Manteufflach z Łoży opowiada [Kronika Łoży](https://adamzorib.github.io/loza/).
+W latach 1774–1776 pruscy urzędnicy spisali wasali. Siedemdziesięcioletni Franz miał Łożę i Wyczechy, a mieszkał u córki w Człuchowie. Wpisano mu czterech synów: Karla, Franza, Augusta i Ludwiga. Trzydziestoletni Franz był właścicielem Olszanowa i mieszkał na miejscu. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/122) Tych samych czterech braci wymienia almanach rodowy z 1902 roku, a Franza nazywa tam pełnym imieniem Franz Ewald. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up) Hołd złożył więc najpewniej młody właściciel Olszanowa, a jego ojciec, asesor z Człuchowa, dał mu pełnomocnictwo. O Manteufflach z Łoży opowiada [Kronika Łoży](https://adamzorib.github.io/loza/).
 
 Następny dziedzic, Franz Kasimir, urodził się w Olszanowie około 1775 roku. Nie miał jeszcze jedenastu lat, gdy 6 czerwca 1786 roku przyjęto go do szkoły kadetów w Chełmnie. [17](https://archive.org/details/kpbc.umk.pl.Magazyn_303_05_HD_011_226247/page/n110/mode/1up) Dosłużył się stopnia porucznika, objął rodzinny majątek i zmarł w 1844 roku. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up) To zapewne on około 1816 roku zamówił książkę pamiątkową o wojnach z Napoleonem. Na liście zamawiających stoi „v. Manteuffel, auf Elsenow”. [172](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=571)
 
@@ -398,7 +398,7 @@ W gminie zostało 133 mieszkańców. [56](https://archive.org/details/dlibra.bi
 
 W obszarze dworskim mieszkały 282 osoby. Przypis wylicza kolonię Feldmark Elsenau, 34 domy i 209 osób. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
-Pięć lat później we wsi mieszkało 128 osób, a w obszarze dworskim razem z kolonią 263. Wszyscy podali język niemiecki. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1905 roku na terenie dworu jedna osoba podała język polski, a cztery niemiecki i drugi, którego nie nazwano. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
+W 1910 roku we wsi mieszkało 128 osób, a w obszarze dworskim razem z kolonią 263. Wszyscy podali język niemiecki. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1905 roku na terenie dworu jedna osoba podała język polski, a cztery niemiecki i drugi, którego nie nazwano. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
 ![Spis z 1910 roku, wieś](assets/g1910.webp)
 
