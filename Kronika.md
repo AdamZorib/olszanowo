@@ -280,7 +280,7 @@ W 1858 roku księga adresowa podaje 219 mieszkańców razem z folwarkiem i m
 
 Księga adresowa z 1858 roku. Majątek należy do rodziny v. Manteuffel, pastor nazywa się Born, młynarz Michaelis. [27](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
-Dziesięć lat później opisano wieś dokładniej. Miała 4417 mórg pruskich, około 1130 hektarów. Było tu 39 budynków, w tym 24 domy, i 198 mieszkańców, z czego dziewięciu katolików. Osobno policzono młyn: dwa domy i 14 osób. Najbliższą pocztę wieś miała w Rzeczenicy, sąd w Czarnem. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+Książka wydana dziesięć lat później opisuje wieś dokładniej. Miała 4417 mórg pruskich, około 1130 hektarów. Było tu 39 budynków, w tym 24 domy, i 198 mieszkańców, z czego dziewięciu katolików. Osobno policzono młyn: dwa domy i 14 osób. Najbliższą pocztę wieś miała w Rzeczenicy, sąd w Czarnem. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) W grudniu 1867 roku spis naliczył we wsi i dobrach 199 osób, a cztery lata później 210. [215](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ![Wieś, majątek i młyn w tabeli z 1868 roku](assets/jac1868.webp)
 
@@ -584,7 +584,7 @@ Kwiecień 1947 roku. Niemieckie nazwy w dwóch wierszach zamieniono miejscami.
 
 Monitor Polski z sierpnia 1947 roku. Olszanowo, powiat człuchowski, dawniej Elsenau. [89](https://eli.gov.pl/api/acts/MP/1947/719/text/I/M19470719.pdf#page=3)
 
-Dawny Gertzberg nazwano najpierw Górami Elżanowskimi. W 1948 roku zapisano go jako majątek w gromadzie Olszanowo. [91](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) Nazwę Garsk ustalono urzędowo w grudniu 1949 roku. Tym samym zarządzeniem dawny młyn, Elsenauer Mühle, nazwano Kłóbką. [212](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) W „Słowniku geograficznym” z 1881 roku to jeszcze Elzanowski młyn. Stał nad małą strugą, tuż przed jej ujściem do jeziora Krępsko. W 1868 roku miał siedem budynków i 14 mieszkańców. [157](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowski_m%C5%82yn) Po wojnie młyn przejęło państwo. Wykaz z marca 1947 roku nazywa go po niemiecku wodnym, a po polsku elektrycznym. Jako dawnego właściciela podaje Gerstmanna. [205](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+Dawny Gertzberg nazwano najpierw Górami Elżanowskimi. W 1948 roku zapisano go jako majątek w gromadzie Olszanowo. [91](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) Nazwę Garsk ustalono urzędowo w grudniu 1949 roku. Tym samym zarządzeniem dawny młyn, Elsenauer Mühle, nazwano Kłóbką. [212](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) W „Słowniku geograficznym” z 1881 roku to jeszcze Elzanowski młyn. Stał nad małą strugą, tuż przed jej ujściem do jeziora Krępsko. W książce z 1868 roku ma siedem budynków i 14 mieszkańców. [157](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowski_m%C5%82yn) Po wojnie młyn przejęło państwo. Wykaz z marca 1947 roku nazywa go po niemiecku wodnym, a po polsku elektrycznym. Jako dawnego właściciela podaje Gerstmanna. [205](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 ![Gromada numer sześć](assets/gromada48.webp)
 
@@ -952,7 +952,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 43 | Tylko majątek, dziesięć domów. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) |
 | 1858 | 219 | Majątek, folwark i młyn. [27](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
-| 1868 | 212 | Wieś i majątek 198, młyn 14. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| przed 1867 | 212 | Wieś i majątek 198, młyn 14. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1867 | 199 | Wieś 85, obszar dworski 114. [215](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 210 | 28 domów. Wieś 89, obszar dworski 121. [215](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 308 | Wieś 184, obszar dworski 124. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1890 | 295 | Wieś 161, obszar dworski 134. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 387 | Wieś 175, obszar dworski z młynem parowym, cegielnią i kolonią 212. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
@@ -1851,6 +1853,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 214. [Obszar Chronionego Krajobrazu „Okolice Jezior Krępsko i Szczytno”](https://crfop.gdos.gov.pl/CRFOP/widok/viewobszarchronionegokrajobrazu.jsf?fop=PL.ZIPOP.1393.OCHK.427) · PL  
    Centralny Rejestr Form Ochrony Przyrody. Uchwała nr X/42/81 Wojewódzkiej Rady Narodowej w Słupsku z 8 XII 1981 r., 12 428 ha. Strona internetowa. — Sprawdzono ze źródłem · XII 2026
+
+215. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 26, i s. 488–489, nr 114 „Elsenau”: wieś 89 osób, obszar dworski 121, razem 28 domów; w 1867 roku 85 i 114 osób. Obszar dworski stoi na obrazie 502. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
