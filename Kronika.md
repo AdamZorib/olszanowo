@@ -98,7 +98,7 @@ Nazwa pochodzi najpewniej od niemieckiego słowa *else*, olcha. Językoznawca Ze
 
 ### Joachim Zadaw płaci podatek
 
-Prawie dwieście lat później poznajemy wielkość całej wsi. W rejestrze podatkowym z 1570 roku Elsenaw ma sześćdziesiąt włók. Część należy do folwarku, część stoi pusta. Szlachcic Joachim Zadaw zapłacił od dziesięciu włók, które miały gospodarzy, po dwadzieścia groszy i od jednego koła młyńskiego dwadzieścia cztery grosze. Razem wyszło siedem florenów i czternaście groszy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) To najstarsza znana nam wzmianka o tutejszym młynie.
+Dopiero z rejestru podatkowego z 1570 roku znamy wielkość całej wsi. Elsenaw ma sześćdziesiąt włók. Część należy do folwarku, część stoi pusta. Szlachcic Joachim Zadaw zapłacił od dziesięciu włók, które miały gospodarzy, po dwadzieścia groszy i od jednego koła młyńskiego dwadzieścia cztery grosze. Razem wyszło siedem florenów i czternaście groszy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) To najstarsza znana nam wzmianka o tutejszym młynie.
 
 ![Elsenaw w rejestrze podatkowym](assets/pobor1570.webp)
 
@@ -254,7 +254,7 @@ Jego następca wytrwał krótko. Julius Adolph Sietze zaczął na początku 1821
 
 ### Pastor w drodze
 
-Parafia rosła i zmieniała kształt. W 1827 roku dołączono do niej [Gockowo](https://adamzorib.github.io/gockowo/). Tamtejszy kościół poświęcono 22 sierpnia 1841 roku. W 1852 roku odeszło Pakotulsko, a doszło Bińcze. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Odtąd pastor z Olszanowa obsługiwał pięć kościołów: w Olszanowie, Raciniewie, Gockowie, Grodzisku i Bińczu. W 1888 roku parafia dostała drugiego kaznodzieję. Georg Gottlieb Martin Janke mieszkał w Rzeczenicy, a w 1895 roku został tam pastorem. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
+Parafia rosła i zmieniała kształt. W 1827 roku dołączono do niej [Gockowo](https://adamzorib.github.io/gockowo/). Tamtejszy kościół poświęcono 22 sierpnia 1841 roku. W 1852 roku odeszło [Pakotulsko](https://adamzorib.github.io/pakotulsko/), a doszło Bińcze. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Odtąd pastor z Olszanowa obsługiwał pięć kościołów: w Olszanowie, Raciniewie, Gockowie, Grodzisku i Bińczu. W 1888 roku parafia dostała drugiego kaznodzieję. Georg Gottlieb Martin Janke mieszkał w Rzeczenicy, a w 1895 roku został tam pastorem. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
 Jak to wyglądało z bliska, opisał ktoś z Pakotulska w lutym 1845 roku. Ewangelicy szli milami do małego, walącego się kościoła. Nabożeństwo odprawiał osiemdziesięcioletni starzec, który „ledwo potrafi wymówić zrozumiałe słowo”. Do komunii brakowało raz chleba, raz wina, a wokół kościoła handlowano. [21](https://www.digitale-sammlungen.de/de/view/bsb10483870?page=52) Nazwiska list nie podaje, ale Agricola miał wtedy 79 lat.
 
