@@ -238,7 +238,7 @@ W 1789 roku topograf Goldbeck opisał Olszanowo jako szlachecką wieś z folw
 
 Wieś szlachecka i folwark z luterańskim kościołem i młynem, 22 dymy, czyli domy. W osobnym wierszu Elsenausche Hütte, jeden dym. [18](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=198)
 
-Kartografowie Schroettera zmierzyli okolicę kilka lat później. Na ich mapie, wydanej w 1806 roku, jest wieś, młyn i Hütte zu Elsenau, samotny dom w lesie na północ od wsi. Między wsią a młynem biegnie długa dolina. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Kartografowie Schroettera zmierzyli okolicę kilka lat później. Na ich mapie, wydanej w 1806 roku, jest wieś, młyn i Hütte zu Elsenau, samotny dom w lesie na północ od wsi. Między wsią a młynem biegnie długa dolina. Na wschodzie, przy przesmyku między jeziorami, stoi słowo *Steg*, czyli kładka. Tuż obok leżał [dawny gród](https://adamzorib.github.io/czarne/kasztelania.html#grod-orzechowo). Przez ten przesmyk ludzie przechodzili najpewniej już w średniowieczu. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#olszanowo).
 
 ![Najstarsza dokładna mapa](assets/schroetter.webp)
 
