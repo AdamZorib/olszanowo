@@ -608,6 +608,8 @@ W pierwszych dniach sierpnia 1952 roku w Olszanowie założono spółdzielni�
 
 Grodzisko było dawniej osobnym majątkiem i nazywało się Rittersberg. W 1648 roku szlachcic Żychcki płacił stąd podatek od dwóch włók i trzech ogrodników. W 1858 roku właścicielem był Demiński. W 1885 roku majątek miał 636 hektarów, dziesięć domów i 112 mieszkańców. W latach osiemdziesiątych kupił go von Livonius z Chojnic za 126 tysięcy marek. [157](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Rittersberg) W 1895 roku mieszkało tu 108 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dzwon był mały i stary. Odlał go w 1778 roku Ernst Friedrich Koch ze Szczecinka. Ważył około 60 kilogramów, wisiał w osobnej dzwonnicy i miał niemiecki napis: „Bogu jedynemu chwała”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
+Przed drugą wojną Grodzisko z osadą Adlig Hütten miało 635 hektarów, 86 mieszkańców i siedemnaście gospodarstw domowych. Trzy czwarte ziemi należało do dwóch majątków. Obok nich gospodarowało pięciu rolników. Pagórki wokół wsi nazywano Rittersberger Höhen, czyli Wzgórzami Grodziskimi. Najwyższy, o wysokości 223 metrów, to Turmberg, po polsku Wieżowa Góra. [71](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Przez wieś prowadzi [trasa z Gwieździna do Bińcza](https://adamzorib.github.io/czarne/trasa.html).
+
 W niedzielę 13 stycznia 2002 roku w gminie Rzeczenica głosowano nad odwołaniem rady. W Olszanowie do urny poszła jedna osoba. W sąsiednim Gwieździnie frekwencja była bardzo wysoka. W całej gminie głosów było za mało i rada została. [149](https://bibliotekacyfrowa.eu/Content/67379/PDF/74110.pdf#page=1)
 
 Jak wyglądały początki urzędu w sąsiedniej Rzeczenicy, opowiedział Jan Grugiel. Wiosną 1945 roku przyjechał tam na rowerze z nowym wójtem. Dostali pusty dom z jednym bufetem. Wójt po nieudanej prośbie o krowę wrócił do Człuchowa, a Grugiel został z urzędem sam. [196](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=135) Olszanowa w tym wspomnieniu nie ma, ale początki w okolicznych wsiach musiały być podobne.
@@ -1413,7 +1415,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Berlin 1930, powiat Schlochau, nr 24 Elsenau. Granice z 1930 roku, ludność według spisu z 16 VI 1925 r. — Odczyt ze skanu · XII 2026
 
 71. [Heimatkreis Schlochau, Stegers i okolica](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) · DE  
-   Tekst z książki Der Kreis Schlochau z 1974 roku. Kamień polny, parcelacja dworu, wielkość gospodarstw i liczba mieszkańców. Rok liczby 388 nie jest podany. — Opracowanie wtórne · odczyt XII 2026
+   Tekst z książki „Der Kreis Schlochau”, Kilonia 1976, opracowanie Manfred Vollack i Heinrich Lemke. Hasła Elsenau i Rittersberg. Kamień polny, parcelacja dworu, wielkość gospodarstw i liczba mieszkańców. Rok liczby 388 nie jest podany. — Opracowanie wtórne · odczyt XII 2026
 
 72. [Amtsblatt der Regierung zu Schneidemühl, 1939, s. 87, poz. 173](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=138) · DE  
    Zarządzenie starosty z 31 III 1939 r. o ochronie krajobrazu nad trzema jeziorami. Bałtycka Biblioteka Cyfrowa, strona 138 pliku. — Odczyt ze skanu · XII 2026
