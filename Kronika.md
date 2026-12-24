@@ -610,7 +610,7 @@ Olszanowo kilka razy zmieniało przynależność. Najpierw należało do gminy �
 
 W pierwszych dniach sierpnia 1952 roku w Olszanowie założono spółdzielnię produkcyjną. Gospodarze mieli w niej łączyć ziemię i pracować razem. W całym województwie powstało wtedy dziewięć takich spółdzielni, a w powiecie człuchowskim druga była w Białej. [116](https://bibliotekacyfrowa.eu/Content/66706/PDF/72719.pdf#page=6) Jak długo działała, nie wiemy.
 
-Grodzisko było dawniej osobnym majątkiem i nazywało się Rittersberg. W 1648 roku szlachcic Żychcki płacił stąd podatek od dwóch włók i trzech ogrodników. W 1858 roku właścicielem był Demiński. W 1885 roku majątek miał 636 hektarów, dziesięć domów i 112 mieszkańców. W latach osiemdziesiątych kupił go von Livonius z Chojnic za 126 tysięcy marek. [158](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Rittersberg) W 1895 roku mieszkało tu 108 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dzwon był mały i stary. Odlał go w 1778 roku Ernst Friedrich Koch ze Szczecinka. Ważył około 60 kilogramów, wisiał w osobnej dzwonnicy i miał niemiecki napis: „Bogu jedynemu chwała”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
+Grodzisko było dawniej osobnym majątkiem i nazywało się Rittersberg. W 1648 roku szlachcic Żychcki płacił stąd podatek od dwóch włók i trzech ogrodników. W 1858 roku właścicielem był Demiński. W 1885 roku majątek miał 636 hektarów, dziesięć domów i 112 mieszkańców. W latach osiemdziesiątych kupił go von Livonius z Chojnic za 126 tysięcy marek. [158](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/643) W 1895 roku mieszkało tu 108 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dzwon był mały i stary. Odlał go w 1778 roku Ernst Friedrich Koch ze Szczecinka. Ważył około 60 kilogramów, wisiał w osobnej dzwonnicy i miał niemiecki napis: „Bogu jedynemu chwała”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
 Przed drugą wojną Grodzisko z osadą Adlig Hütten miało 635 hektarów, 86 mieszkańców i siedemnaście gospodarstw domowych. Trzy czwarte ziemi należało do dwóch majątków. Obok nich gospodarowało pięciu rolników. Pagórki wokół wsi nazywano Rittersberger Höhen, czyli Wzgórzami Grodziskimi. Najwyższy, o wysokości 223 metrów, to Turmberg, po polsku Wieżowa Góra. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Przez wieś prowadzi [trasa z Gwieździna do Bińcza](https://adamzorib.github.io/czarne/trasa.html).
 
@@ -1681,8 +1681,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 157. [Słownik geograficzny Królestwa Polskiego, t. II, hasło Elzanowski młyn](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowski_m%C5%82yn) · PL  
    Warszawa 1881. Położenie młyna i liczby z 1868 roku. Hasło podpisane „Kś. F.”. — Sprawdzono ze źródłem · XII 2026
 
-158. [Słownik geograficzny Królestwa Polskiego, t. IX, hasło Rittersberg](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Rittersberg) · PL  
-   Warszawa 1888. Dobra w dzisiejszym Grodzisku: liczby, właściciele, podatki i kościół. — Sprawdzono ze źródłem · XII 2026
+158. [Słownik geograficzny Królestwa Polskiego, t. IX, hasło Rittersberg](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/643) · PL  
+   Warszawa 1888, s. 643. Dobra w dzisiejszym Grodzisku: liczby, właściciele, podatki i kościół. — Sprawdzono ze źródłem · XII 2026
 
 159. [Ignacy Skrzypek, Biernatka, stanowiska 2 i 3](https://nid.pl/dopobrania/KSIEGARNIA/Informator_Archeologiczny/IA_Badania1988.pdf#page=170) · PL  
    Informator Archeologiczny, badania 1988. Krótkie sprawozdanie: 160 metrów kwadratowych, 15 grobów, dwie popielnice twarzowe. — Sprawdzono ze źródłem · XII 2026
