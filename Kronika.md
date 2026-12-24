@@ -72,7 +72,7 @@ Ze średniowiecza pochodzi grodzisko nad jeziorem Orzechowo. W rejestrze zabytk
 
 Gród zajmował przesmyk między dwoma jeziorami. Wał miał kształt podkowy, a jego końce dochodziły do brzegu. Do dziś ma dwa i pół do trzech metrów wysokości. Badano go w latach 1869–1870, a potem w 1965 i 1974 roku. Atlas grodzisk zalicza go do Krępska i datuje na średniowiecze, bez dokładnych lat. [207](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Kasiski widział w nim trzy groby ze skrzynkami z kamiennych płyt i trzema urnami. [209](https://archive.org/details/beschreibungder00kasigoog/page/n34/mode/1up) Takie groby są o wiele starsze niż wał. Kto mieszkał w grodzie i kiedy go opuszczono, nie wiemy. Możesz go zobaczyć [na mapie, zdjęciu i modelu terenu](https://adamzorib.github.io/czarne/kasztelania.html#grod-orzechowo).
 
-W XIII wieku okolicą rządził kasztelan z pobliskiego Szczytna, urzędnik pomorskiego księcia. W 1312 roku Zakon odkupił prawa do jego okręgu. [210](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Opowiada o tym strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+W XIII wieku okolicą rządził kasztelan z pobliskiego [Szczytna](https://adamzorib.github.io/szczytno/), urzędnik pomorskiego księcia. W 1312 roku Zakon odkupił prawa do jego okręgu. [210](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Opowiada o tym strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ## 1376–1772 · Dziewięć włók dla Hermana
 
