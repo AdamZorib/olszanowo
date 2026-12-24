@@ -258,7 +258,9 @@ Parafia rosła i zmieniała kształt. W 1827 roku dołączono do niej Gockowo
 
 Jak to wyglądało z bliska, opisał ktoś z Pakotulska w lutym 1845 roku. Ewangelicy szli milami do małego, walącego się kościoła. Nabożeństwo odprawiał osiemdziesięcioletni starzec, który „ledwo potrafi wymówić zrozumiałe słowo”. Do komunii brakowało raz chleba, raz wina, a wokół kościoła handlowano. [21](https://www.digitale-sammlungen.de/de/view/bsb10483870?page=52) Nazwiska list nie podaje, ale Agricola miał wtedy 79 lat.
 
-Zachowały się też drobne szczegóły. Ewangelicy z kolonii Görzberg, dzisiejszego Garska, należeli od 1838 roku do parafii w Olszanowie. Pastorowi za dojazd dawali rocznie szefel owsa, czyli około 55 litrów, albo dziesięć srebrnych groszy. [176](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398) W 1862 roku opisano też miejscowy zwyczaj. Matka po porodzie przychodziła do kościoła, obchodziła ołtarz i klękała. Pastor mówił do niej kilka słów pociechy i błogosławił. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
+Zachowały się też drobne szczegóły. Ewangelicy z kolonii Görzberg, dzisiejszego Garska, należeli od 1838 roku do parafii w Olszanowie. Pastorowi za dojazd dawali rocznie szefel owsa, czyli około 55 litrów, albo dziesięć srebrnych groszy. [176](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
+
+W 1862 roku C. G. Hintz wydał książkę o zwyczajach w ewangelickich parafiach w Prusach. Z naszych stron znaleźliśmy w niej dwa miejsca. Jedno to Olszanowo. Matka, która po porodzie pierwszy raz przychodziła do kościoła, obchodziła ołtarz i klękała przed nim. Pastor mówił do niej kilka słów napomnienia i pociechy, a potem ją błogosławił. W innych parafiach robiono to inaczej, na przykład w Tarnówce matka obnosiła wokół ołtarza dziecko. Drugie miejsce to Czarne, gdzie dzieci śpiewały na Boże Narodzenie [łacińską pieśń](https://adamzorib.github.io/czarne/miasto/index.html#koleda). [213](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_50_HD_010_219033/page/n42/mode/2up)
 
 ### Sąd we dworze
 
@@ -1843,6 +1845,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 212. [Monitor Polski 1950, nr A-8, poz. 76 · Garsk i Kłóbka](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) · PL  
    Zarządzenie Ministra Administracji Publicznej z 15 grudnia 1949 roku o ustaleniu nazw miejscowości. — Odczyt ze skanu · XII 2026
+
+213. [C. G. Hintz, Die alte gute Sitte in Altpreußen, Królewiec 1862](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_50_HD_010_219033/page/n42/mode/2up) · DE  
+   S. 73, przypis 5: „Elsenau S. Conitz”. Książka zebrana z urzędowych sprawozdań duchownych. Czarne na s. 45. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
