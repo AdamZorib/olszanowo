@@ -1084,6 +1084,8 @@ Zdjęcie dworu sprzed rozbiórki, świadectwo z miejscowej szkoły, fotografia 
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#olszanowo)
+
 Dotknij punktu na mapie, aby poznać jego związek z Olszanowem. Możesz przełączać polskie i niemieckie podpisy.
 
 ### Olszanowo (Elsenau)
