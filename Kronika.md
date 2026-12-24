@@ -20,7 +20,7 @@ W 1935 roku kalendarz z Wałcza pokazał ten krajobraz na fotografii jako wz�
 
 ### Urna odkryta przy karczowaniu lasu
 
-W 1878 roku berliński badacz Albert Voss pokazał kolegom rysunek naczynia, które nazwał jedynym w swoim rodzaju. Znaleziono je na wzgórzu Görzberg, na północny wschód od Olszanowa, kwadrans drogi od młyna pod Krępskiem. Dziś jest to okolica Garska. Karczowano tam las, a latem 1878 roku na nowym polu rosła już gryka. Kiedy dokładnie trafiono na grób, Voss nie podał. Pod ziemią trafiono na komorę z kamieni, a w niej na siedem naczyń. Sześć mniejszych przepadło. Siódme uratował doktor Krüger z Debrzna i oddał je muzeum w Berlinie. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864)
+W 1878 roku berliński badacz Albert Voss pokazał kolegom rysunek naczynia, które nazwał jedynym w swoim rodzaju. Znaleziono je na wzgórzu Görzberg, na północny wschód od Olszanowa, kwadrans drogi od młyna pod [Krępskiem](https://adamzorib.github.io/krepsk/). Dziś jest to okolica Garska. Karczowano tam las, a latem 1878 roku na nowym polu rosła już gryka. Kiedy dokładnie trafiono na grób, Voss nie podał. Pod ziemią trafiono na komorę z kamieni, a w niej na siedem naczyń. Sześć mniejszych przepadło. Siódme uratował doktor Krüger z Debrzna i oddał je muzeum w Berlinie. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864)
 
 Urna była czarna i miała 36 centymetrów wysokości. W środku leżały popiół i kości. Rysunki wykonano z rzędów kropek i kresek, które kiedyś wypełniała biała masa, więc wyraźnie odcinały się od ciemnego tła. Widać wśród nich czterokołowy wóz z dwoma końmi. Voss pisał, że to pierwsze takie przedstawienie znane z tych stron. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864)
 
@@ -444,7 +444,7 @@ Około 1900 roku geolog Günther Maas sfotografował pole głazów między Olsz
 
 Najstarsza znana nam fotografia z okolic wsi. Głazy między Olszanowem a Zalesiem. Fot. Günther Maas. [48](https://archive.org/details/jahrbuchderkoyn21koyn/page/n671/mode/1up)
 
-Praca była niebezpieczna. 22 lipca 1914 roku firma z Chojnic rozsadzała w Olszanowie głazy na szosę z Konarzyn do Swornychgaci. Jeden z ładunków wybuchł za wcześnie. Nadzorca Topel, który dawniej miał własną cegielnię, stracił obie ręce i oko. Ranny został też co najmniej jeden robotnik. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069129) Dziesięć dni później Niemcy przystąpiły do wojny.
+Praca była niebezpieczna. 22 lipca 1914 roku firma z Chojnic rozsadzała w Olszanowie głazy na szosę z [Konarzyn](https://adamzorib.github.io/konarzyny/) do Swornychgaci. Jeden z ładunków wybuchł za wcześnie. Nadzorca Topel, który dawniej miał własną cegielnię, stracił obie ręce i oko. Ranny został też co najmniej jeden robotnik. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069129) Dziesięć dni później Niemcy przystąpiły do wojny.
 
 ## 1914–1945 · Od list strat do czołgów pod wsią
 
@@ -742,7 +742,7 @@ Turystów przyciągała woda. Nad Jezioro Olszanowskie przyjeżdżali się kąpa
 
 W lipcu 2004 roku nad Jeziorem Olszanowskim przez dwa tygodnie obozowało prawie trzydziestu harcerzy z Człuchowa. Drużyny nazwały się od greckich wiosek, urządziły igrzyska i teatr. Nadleśnictwo dało teren za darmo. Najtrudniejsze były nocne warty, bo pod namioty podchodziły dziki. [134](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=7)
 
-W 2008 roku przez Olszanowo prowadziły dwa szlaki rowerowe z Człuchowa. Jeden, długi na 35 kilometrów, kończył się w Czarnem. Drugi miał 37 kilometrów i szedł przez Rzeczenicę do Przechlewa. Wśród atrakcji wymieniono głazy w Olszanowie i Grodzisku, kościół i wieżę obserwacyjną w lesie koło Olszanowa. [143](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
+W 2008 roku przez Olszanowo prowadziły dwa szlaki rowerowe z Człuchowa. Jeden, długi na 35 kilometrów, kończył się w Czarnem. Drugi miał 37 kilometrów i szedł przez Rzeczenicę do [Przechlewa](https://adamzorib.github.io/przechlewo/). Wśród atrakcji wymieniono głazy w Olszanowie i Grodzisku, kościół i wieżę obserwacyjną w lesie koło Olszanowa. [143](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
 
 ### Autobus o 7.10
 
@@ -1160,7 +1160,7 @@ Siedziba niemieckiego okręgu urzędowego. Od Łoży nazwano też powojenną gmi
 
 Od 1852 roku w parafii Olszanowo. Tutejszy konsul von Koch oddał do muzeum urnę ze sceną polowania. [Kronika Bińcza](https://adamzorib.github.io/bincze/). [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) [2](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Łoża](https://adamzorib.github.io/loza/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Łoża](https://adamzorib.github.io/loza/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
