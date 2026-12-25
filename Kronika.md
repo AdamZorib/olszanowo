@@ -8,7 +8,7 @@ Olszanowo leży na wzgórzach, między Łożą a [Gwieździnem](https://adamzor
 
 ### Trzy jeziora i ich nazwy
 
-Największe jest Jezioro Olszanowskie, dawniej Großer Zinnsee. Mniejsze, przy szosie do [Bińcza](https://adamzorib.github.io/bincze/), nosi dziś nazwę Trzcinieckie, a na niemieckich mapach Kleiner Zinnsee. Trzecie to Orzechowo, dawniej Wurchausee. [154](https://www.openstreetmap.org/#map=14/53.6912/17.1334) [77](https://igrek.amzp.pl/TK25_2368) Nazwa Zinn jest bardzo stara. W dokumencie z 1376 roku brzmi Czynne. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Największe jest Jezioro Olszanowskie, dawniej Großer Zinnsee. Mniejsze, przy szosie do [Bińcza](https://adamzorib.github.io/bincze/), nosi dziś nazwę Trzcinieckie, a na niemieckich mapach Kleiner Zinnsee. Trzecie to Orzechowo, dawniej Wurchausee. [154](https://www.openstreetmap.org/#map=14/53.6912/17.1334) [77](http://igrek.amzp.pl/TK25_2368) Nazwa Zinn jest bardzo stara. W dokumencie z 1376 roku brzmi Czynne. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Pagórki między jeziorami usypał lądolód. Pod [Grodziskiem](https://adamzorib.github.io/grodzisko/) leży najwyższe wzniesienie powiatu człuchowskiego, ma 223 metry. [155](https://czasopisma.uwm.edu.pl/index.php/pj/article/download/8920/6902/29602) Około 1900 roku obejrzał te wzgórza geolog Günther Maas. Łuk od Grodziska przez Łożę do dzisiejszej Biernatki nazwał jednym z najbardziej typowych w całym paśmie. Opisał labirynt stromych kop, a między nimi plątaninę głębokich kotłów i rynien. Prawie każde wzniesienie to ciasno ułożone głazy. [47](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up) Na zachód od tego łuku krajobraz się zmienia. Leży tam równina z piasku, który naniosła woda z topniejącego lodu. [47](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up)
 
@@ -384,11 +384,11 @@ Ogłoszenie z września 1894 roku. Działki po 20–150 mórg, materiał budow
 
 Tak powstała kolonia Feldmark Elsenau. W 1905 roku miała 34 domy i 209 mieszkańców. W starej wsi żyły wtedy 133 osoby. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
-Kolonia leżała na północ i wschód od wsi. Na mapie z lat trzydziestych widać ją jako kilkadziesiąt zagród rozrzuconych wśród pól. [77](https://igrek.amzp.pl/TK25_2368) Skąd przyjechali osadnicy, żadne ze znanych nam źródeł nie mówi.
+Kolonia leżała na północ i wschód od wsi. Na mapie z lat trzydziestych widać ją jako kilkadziesiąt zagród rozrzuconych wśród pól. [77](http://igrek.amzp.pl/TK25_2368) Skąd przyjechali osadnicy, żadne ze znanych nam źródeł nie mówi.
 
 ![Olszanowo na mapie z lat trzydziestych](assets/mapa.webp)
 
-Wycinek czterech arkuszy w skali 1∶25 000. Widać długą wieś, folwark z podpisem Gut, dwa jeziora Zinn i młyn nad stawem. [77](https://igrek.amzp.pl/TK25_2368)
+Wycinek czterech arkuszy w skali 1∶25 000. Widać długą wieś, folwark z podpisem Gut, dwa jeziora Zinn i młyn nad stawem. [77](http://igrek.amzp.pl/TK25_2368)
 
 ![Spis z 1905 roku, wieś](assets/g1905.webp)
 
@@ -495,7 +495,7 @@ Powstała jedna wieś o obszarze 1260,6 hektara. Miała trzy przysiółki: mły
 
 W grudniu 1932 roku o Olszanowie napisała gazeta z Bydgoszczy. Podczas popisów strzeleckich zginął dziewięcioletni syn miejscowego stelmacha, czyli rzemieślnika od wozów. [190](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74346444)
 
-Wieś miała też strzelnicę. Mapa z lat 1934–1935 pokazuje ją u stóp skarpy, około 350 metrów na południe od folwarku. Tor miał mniej więcej 130 metrów długości. Obok stoi podpis „Schießst.”, skrót od *Schießstand*. Kto tam ćwiczył, mapa nie mówi. Podobna strzelnica była [pod Łożą](https://adamzorib.github.io/loza/#mapa). [77](https://igrek.amzp.pl/TK25_2368)
+Wieś miała też strzelnicę. Mapa z lat 1934–1935 pokazuje ją u stóp skarpy, około 350 metrów na południe od folwarku. Tor miał mniej więcej 130 metrów długości. Obok stoi podpis „Schießst.”, skrót od *Schießstand*. Kto tam ćwiczył, mapa nie mówi. Podobna strzelnica była [pod Łożą](https://adamzorib.github.io/loza/#mapa). [77](http://igrek.amzp.pl/TK25_2368)
 
 ![Po połączeniu wsi z dworem](assets/lex1930.webp)
 
@@ -1122,7 +1122,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Olszanowem. Możesz przeł
 
 ### Olszanowo (Elsenau)
 
-Długa wieś przy jednej drodze. Kościół stoi na jej południowym końcu, obok dawnego folwarku. [77](https://igrek.amzp.pl/TK25_2368)
+Długa wieś przy jednej drodze. Kościół stoi na jej południowym końcu, obok dawnego folwarku. [77](http://igrek.amzp.pl/TK25_2368)
 
 ### Młyn (Elsenauermühle)
 
@@ -1142,7 +1142,7 @@ Stąd pochodzi urna z wozem, opisana w 1878 roku. W 1885 roku w osadzie by
 
 ### Jezioro Krępsko (Kramsker See)
 
-Na półwyspie mapa podpisuje Burgwall, czyli grodzisko. [77](https://igrek.amzp.pl/TK25_2368)
+Na półwyspie mapa podpisuje Burgwall, czyli grodzisko. [77](http://igrek.amzp.pl/TK25_2368)
 
 ### Grodzisko (Rittersberg)
 
@@ -1440,7 +1440,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Reichstelefonbuch 1942](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
    Książka telefoniczna Rzeszy, t. 4, s. 572, centrala Loosen (Kr. Schlochau), obraz 585. — Odczyt ze skanu · XII 2026
 
-77. [Meßtischblatt 1∶25 000, arkusze Ruthenberg, Stegers, Christfelde i Förstenau](https://igrek.amzp.pl/TK25_2368) · DE  
+77. [Meßtischblatt 1∶25 000, arkusze Ruthenberg, Stegers, Christfelde i Förstenau](http://igrek.amzp.pl/TK25_2368) · DE  
    Reichsamt für Landesaufnahme, wydania z lat 1934–1935. Skany w serwisie Mapster. Mapy na tej stronie złożono z czterech arkuszy i wyrównano ich barwy. Arkusz Christfelde ma osobną kolorystykę. — Odczyt ze skanu · XII 2026
 
 78. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-Pomieranskaja nastupatielnaja opieracyja sowietskich wojsk](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
