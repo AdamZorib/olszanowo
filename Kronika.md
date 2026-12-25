@@ -804,9 +804,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1617** — Kościół w Olszanowie w spisie dekanatu w Czarnem. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
 
-**1653** — Wizytator zapisuje kościół jako protestancki. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
-
 **4 X 1645** — Heinrich von Zadow z Olszanowa jest świadkiem testamentu księżnej Jadwigi w Szczecinku. [167](https://www.digitale-sammlungen.de/de/view/bsb11495549?page=18)
+
+**1653** — Wizytator zapisuje kościół jako protestancki. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
 
 **12 VIII 1684** — Zgoda elektora dla Hansa Jürgena von Born, pana na Olszanowie i Raciniewie. [165](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=407)
 
@@ -858,15 +858,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1885** — Spis: 184 osoby we wsi, 124 w obszarze dworskim. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
-**1 XII 1890** — Spis: 161 osób we wsi i 134 w obszarze dworskim. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
-
-**1890** — Książka o robotnikach sezonowych: z Olszanowa trzy osoby wyjeżdżają „na saksy”. [30](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
-
 **1887** — Edwin Krüger uczy 119 dzieci w jednej klasie. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
 **15 XI 1887** — Od tego dnia nauczyciel Krüger chce przygotowywać młodzież do seminarium. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
 
 **XI 1887** — Synod w Gdańsku odrzuca wniosek Olszanowa w sprawie podziału parafii. [181](https://bibliotekacyfrowa.eu/Content/84434/90231.pdf#page=3)
+
+**1 XII 1890** — Spis: 161 osób we wsi i 134 w obszarze dworskim. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+**1890** — Książka o robotnikach sezonowych: z Olszanowa trzy osoby wyjeżdżają „na saksy”. [30](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **VI 1892** — Pani Loewenthal sprzedaje majątek destylatorowi z Berlina za 350 tysięcy marek. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up)
 
