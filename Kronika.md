@@ -604,7 +604,7 @@ W czerwcu 1971 roku przez Garsk poprowadzono trasę pieszej wycieczki wokół 
 
 21 maja 1946 roku od strony Bobolic nadjechali partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Z Bobolic zabrali dwóch ludzi z placówki Urzędu Bezpieczeństwa. Zatrzymali się na krótko między Olszanowem a [Bińczem](https://adamzorib.github.io/bincze/#maj46). Tam z rozkazu podporucznika Zdzisława Badochy „Żelaznego” obu rozstrzelano. Przy ciałach zostawiono kartkę z wyrokiem. [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
-Partyzanci uznali ich za zdrajców. Jedne dokumenty nazywają zabitych referentami, inne wartownikami. Oddział pojechał potem do [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946). [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) W którym dokładnie miejscu to się stało, nie wiemy.
+Partyzanci uznali ich za zdrajców. Jedne źródła nazywają zabitych referentami, inne wartownikami. Oddział pojechał potem do [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946). [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) W którym dokładnie miejscu to się stało, nie wiemy.
 
 ### Dziewięćdziesiąt pięć rodzin
 
