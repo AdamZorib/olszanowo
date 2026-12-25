@@ -440,6 +440,8 @@ W 1907 roku właściciel majątku Bettac ożenił się z Margarete Wietholz, 
 
 Kilka wiadomości z gazet i czasopism pokazuje zwykłe dni. W lipcu 1897 roku gazeta ostrzegła mieszkańców Olszanowa i sąsiednich wsi, że artyleria z Czarnego będzie strzelać w ich stronę ostrą amunicją. Strzelanie wyznaczono na poniedziałek 19 lipca, między ósmą a dziesiątą rano. [59](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
+29 listopada 1906 roku gazeta podała, że nauczyciel Ferdinand Kettlitz z Olszanowa dostał królewskie odznaczenie, Orła Posiadaczy Orderu Domowego Hohenzollernów. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1) Dziesięć dni później ta sama gazeta wymieniła wolne posady. Wśród nich była posada nauczyciela i organisty w Olszanowie. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592522/page/n1) Może to Kettlitz ją zwalniał, ale gazeta tego nie pisze. Uczył tu co najmniej dwanaście lat. W lipcu 1894 roku na zjeździe nauczycieli w Człuchowie mówił o tym, jak uczyć rachunków. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+
 Około 1908 roku, 30 maja, szedł tędy Johann Dietrich Alfken, nauczyciel z Bremy i znawca dzikich pszczół. Z huty przy Bińczu dotarł do Olszanowa, a wrócił brzegiem jeziora Zinnsee. Notował kwiaty na poboczach i zauważył, że trzmieli prawie nie ma. [60](https://archive.org/details/berichtdeswestp311909west/page/n143/mode/1up)
 
 W styczniu 1910 roku robotnik znalazł na polach majątku wielkiego orła przedniego. Ptak leżał na grzbiecie i bił skrzydłami. Dał się spokojnie podnieść i zanieść do dworu, gdzie okazało się, że jest chory. [50](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_013_165038)
@@ -877,6 +879,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 XII 1895** — Spis: 175 osób we wsi i 212 w obszarze dworskim. Pierwszy raz wymieniono kolonię Feldmark. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **1 XII 1905** — Kolonia na polach dworu ma 34 domy i 209 mieszkańców. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
+
+**XI 1906** — Nauczyciel Ferdinand Kettlitz dostaje królewskie odznaczenie. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1)
 
 **1907** — Do dworu wprowadza się pisarka Margarete Wietholz, żona właściciela. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34837_300.132360898/page/n193/mode/1up)
 
@@ -1894,6 +1898,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 219. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX, lista zamawiających: „Die Dorfschule zu Elsenau”. Wiejskie szkoły na s. XXVIII–XXXI. — Odczyt ze skanu · XII 2026
+
+220. [Thorner Zeitung, 29 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1) · DE  
+   Wiadomości osobiste: odznaczenie dla nauczyciela Ferdinanda Kettlitza z Elsenau. — Odczyt ze skanu · XII 2026
+
+221. [Thorner Zeitung, 9 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592522/page/n1) · DE  
+   Lista wolnych posad: nauczyciel i organista w Elsenau, szkoła ewangelicka. — Odczyt ze skanu · XII 2026
+
+222. [Der Gesellige nr 160, 12 VII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2) · DE  
+   Zjazd nauczycieli powiatu w Człuchowie 9 VII 1894, Kettlitz z Elsenau mówi o nauce rachunków. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
