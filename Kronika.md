@@ -10,6 +10,8 @@ Olszanowo leży na wzgórzach, między Łożą a [Gwieździnem](https://adamzor
 
 Największe jest Jezioro Olszanowskie, dawniej Großer Zinnsee. Mniejsze, przy szosie do [Bińcza](https://adamzorib.github.io/bincze/), nosi dziś nazwę Trzcinieckie, a na niemieckich mapach Kleiner Zinnsee. Trzecie to Orzechowo, dawniej Wurchausee. [154](https://www.openstreetmap.org/#map=14/53.6912/17.1334) [77](http://igrek.amzp.pl/TK25_2368) Nazwa Zinn jest bardzo stara. W dokumencie z 1376 roku brzmi Czynne. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+20 sierpnia 1887 roku przyjechał nad te jeziora Robert Caspary, profesor botaniki z Królewca. O dzisiejszym Jeziorze Olszanowskim zapisał, że jest bardzo bogate w ramienice. To rośliny, które tworzą pod wodą gęste łąki. Rosły tu trzy ich gatunki, najgłębiej na siedmiu stopach, czyli ponad dwóch metrach. W Orzechowie znalazł białe grzybienie, zwane liliami wodnymi. 23 sierpnia wrócił, dokończył badania i obejrzał też Trzcinieckie. [217](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
 Pagórki między jeziorami usypał lądolód. Pod [Grodziskiem](https://adamzorib.github.io/grodzisko/) leży najwyższe wzniesienie powiatu człuchowskiego, ma 223 metry. [155](https://czasopisma.uwm.edu.pl/index.php/pj/article/download/8920/6902/29602) Około 1900 roku obejrzał te wzgórza geolog Günther Maas. Łuk od Grodziska przez Łożę do dzisiejszej Biernatki nazwał jednym z najbardziej typowych w całym paśmie. Opisał labirynt stromych kop, a między nimi plątaninę głębokich kotłów i rynien. Prawie każde wzniesienie to ciasno ułożone głazy. [47](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up) Na zachód od tego łuku krajobraz się zmienia. Leży tam równina z piasku, który naniosła woda z topniejącego lodu. [47](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up)
 
 W 1935 roku kalendarz z Wałcza pokazał ten krajobraz na fotografii jako wzór „krajobrazu morenowego”, czyli takiego, który zostawił topniejący lód. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1935_300.172622302/page/n119/mode/1up)
@@ -251,6 +253,12 @@ Wycinek mapy Schroettera, wydanej w 1806 roku. Zobacz podpisy Elsenau, Elsenau
 Po Pflugach przyszedł do Olszanowa Caspar Philipp Fuchs, człowiek z daleka. Urodził się w 1754 roku w Bawarii. Miał osiemnaście lat, gdy przyjechał do Prus Zachodnich wśród kandydatów na nauczycieli, których sprowadził Fryderyk II. Uczył w [Biskupnicy](https://adamzorib.github.io/biskupnica/), prowadził szkołę w Czarnem, a w 1784 roku powołano go na pastora w Olszanowie. Został tu do śmierci, 8 maja 1819 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
 Jego następca wytrwał krótko. Julius Adolph Sietze zaczął na początku 1821 roku, a już w 1823 roku władze kościelne odebrały mu urząd. Powodu źródło nie podaje. W 1826 roku przyszedł Johann Christoph August Agricola ze Wschowy. Miał już sześćdziesiąt lat i został na dwadzieścia następnych. Wcześniej uczył w kilku miastach. W 1801 roku był konrektorem w Brodnicy, od 1804 roku rektorem w Lęborku. Pastorem, w Bukowinie koło Lęborka, został dopiero przed pięćdziesiątką. W 1847 roku zastąpił go Georg Friedrich Wilhelm Born. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Agricola został we wsi i umarł tu 6 kwietnia 1849 roku, w osiemdziesiątym czwartym roku życia. [175](https://www.digitale-sammlungen.de/de/view/bsb10070890?page=1300)
+
+### Pastor Born i jego 30 900 marek
+
+Georg Born był synem poborcy podatków ze Szczecinka. Prowadził parafię od 19 czerwca 1847 do początku 1876 roku, a na emeryturze mieszkał w Charlottenburgu pod Berlinem. Zginął w podróży. 24 sierpnia 1882 roku jego ciało znaleziono w Adydze koło Neumarkt pod Bolzano, w ówczesnym Tyrolu. Przypuszczano, że osiem dni wcześniej zaskoczyła go burza. [216](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n17)
+
+Kościołowi w Szczecinku zapisał 30 900 marek. Miało z nich dostawać stypendia dwóch studentów teologii, synów pastorów z powiatów szczecineckiego, człuchowskiego i chojnickiego, po maturze w Szczecinku albo w Chojnicach. [216](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n17)
 
 ### Pastor w drodze
 
@@ -832,6 +840,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1878** — Albert Voss opisuje urnę z rysunkiem wozu ze wzgórza Görzberg. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864)
 
+**16 VIII 1882** — W podróży po Tyrolu ginie dawny pastor Georg Born, prawdopodobnie w czasie burzy. [216](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n17)
+
 **1 XII 1885** — Spis: 184 osoby we wsi, 124 w obszarze dworskim. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
 **1 XII 1890** — Spis: 161 osób we wsi i 134 w obszarze dworskim. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
@@ -1016,7 +1026,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Johann C. A. Agricola** — Pastor · 1826–1847, zm. 1849
 
-**Georg Friedrich Wilhelm Born** — Pastor · 1847–1875
+**Georg Friedrich Wilhelm Born** — Pastor · 1847–1876, zm. 1882
 
 **Michaelis** — Młynarz · 1858
 
@@ -1856,6 +1866,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 215. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 26, i s. 488–489, nr 114 „Elsenau”: wieś 89 osób, obszar dworski 121, razem 28 domów; w 1867 roku 85 i 114 osób. Obszar dworski stoi na obrazie 502. — Odczyt ze skanu · XII 2026
+
+216. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n17) · DE  
+   S. 16: Georg Friedrich Wilhelm Born w spisie dawnych uczniów (Th. Beyer), z przypisem o jego śmierci i zapisie. — Odczyt ze skanu · XII 2026
+
+217. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   S. 89: 20 VIII 1887, Wurchau-See i Gr. Zinnsee. S. 90: 23 VIII, Kl. Zinnsee i dokończenie badań wielkiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
