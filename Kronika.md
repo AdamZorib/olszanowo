@@ -600,6 +600,12 @@ Obok wsi zapisano Góry Elżanowskie, dawny Gertzberg. [91](https://archive.org/
 
 W czerwcu 1971 roku przez Garsk poprowadzono trasę pieszej wycieczki wokół jezior. Autorka zapisała stare drewniane chaty, często pod strzechą. Za wsią widziała ziemne wały i pomyślała, że to może resztki grodu. [119](https://bibliotekacyfrowa.eu/Content/71033/PDF/77257-0001.pdf#page=5)
 
+### Między Olszanowem a Bińczem
+
+21 maja 1946 roku od strony Bobolic nadjechali partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Z Bobolic zabrali dwóch ludzi z placówki Urzędu Bezpieczeństwa. Zatrzymali się na krótko między Olszanowem a [Bińczem](https://adamzorib.github.io/bincze/#maj46). Tam z rozkazu podporucznika Zdzisława Badochy „Żelaznego” obu rozstrzelano. Przy ciałach zostawiono kartkę z wyrokiem. [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+Partyzanci uznali ich za zdrajców. Jedne dokumenty nazywają zabitych referentami, inne wartownikami. Oddział pojechał potem do [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946). [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) W którym dokładnie miejscu to się stało, nie wiemy.
+
 ### Dziewięćdziesiąt pięć rodzin
 
 14 września 1947 roku starostwo policzyło rodziny w całym powiecie. W Olszanowie były 84 rodziny polskie. W gminie Łoża więcej miała ich tylko Biskupnica. Mieszkało tu także jedenaście rodzin ukraińskich, które wojsko przymusowo wysiedliło z południowo-wschodniej Polski w akcji „Wisła”. [90](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Imion i nazwisk tabela nie podaje. Skąd przyjechała większość polskich osadników, nie wiemy. Majątek podzielono po wojnie między gospodarzy. [191](http://web.archive.org/web/20250611222333/http://www.rzeczenica.pl/asp/pliki/pobierz/plan_olszanowo.pdf)
@@ -891,6 +897,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 VI 1939** — Ochrona krajobrazu obejmuje też Gertzberg. [74](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=194)
 
 **25 II 1945** — Czołgi radzieckie na linii Olszanowo – Biernatka. Wieś zajęta. [78](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [82](https://www.onet.pl/kultura/bellona/gdansk-gdynia-1945-fragment-ksiazki-z-serii-historyczne-bitwy/g2elp1d,30bc1058)
+
+**21 V 1946** — Partyzanci „Łupaszki” rozstrzeliwują dwóch ludzi z Urzędu Bezpieczeństwa między Olszanowem a Bińczem. [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **15 III 1947** — Młyn w „Elsanowie” na liście przedsiębiorstw przejmowanych przez państwo. [205](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
@@ -1872,6 +1880,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 217. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
    S. 89: 20 VIII 1887, Wurchau-See i Gr. Zinnsee. S. 90: 23 VIII, Kl. Zinnsee i dokończenie badań wielkiego. — Odczyt ze skanu · XII 2026
+
+218. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
+   Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017, s. 27: przejazd szwadronu 21 V 1946 roku i śmierć dwóch funkcjonariuszy między Olszanowem a Bińczem. — Opracowanie historyka · odczyt · XII 2026
 
 ## O opracowaniu
 
