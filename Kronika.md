@@ -254,6 +254,12 @@ Po Pflugach przyszedł do Olszanowa Caspar Philipp Fuchs, człowiek z daleka. U
 
 Jego następca wytrwał krótko. Julius Adolph Sietze zaczął na początku 1821 roku, a już w 1823 roku władze kościelne odebrały mu urząd. Powodu źródło nie podaje. W 1826 roku przyszedł Johann Christoph August Agricola ze Wschowy. Miał już sześćdziesiąt lat i został na dwadzieścia następnych. Wcześniej uczył w kilku miastach. W 1801 roku był konrektorem w Brodnicy, od 1804 roku rektorem w Lęborku. Pastorem, w Bukowinie koło Lęborka, został dopiero przed pięćdziesiątką. W 1847 roku zastąpił go Georg Friedrich Wilhelm Born. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Agricola został we wsi i umarł tu 6 kwietnia 1849 roku, w osiemdziesiątym czwartym roku życia. [175](https://www.digitale-sammlungen.de/de/view/bsb10070890?page=1300)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Elsenau”, najpewniej szkoła wiejska w Olszanowie. [219](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) W tym samym roku wieś straciła pastora Sietzego.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [219](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Pastor Born i jego 30 900 marek
 
 Georg Born był synem poborcy podatków ze Szczecinka. Prowadził parafię od 19 czerwca 1847 do początku 1876 roku, a na emeryturze mieszkał w Charlottenburgu pod Berlinem. Zginął w podróży. 24 sierpnia 1882 roku jego ciało znaleziono w Adydze koło Neumarkt pod Bolzano, w ówczesnym Tyrolu. Przypuszczano, że osiem dni wcześniej zaskoczyła go burza. [216](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n17)
@@ -827,6 +833,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1784** — Pastorem zostaje Caspar Philipp Fuchs z Bawarii. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
 **1789** — Goldbeck liczy w Olszanowie 22 domy. [18](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=198)
+
+**1823** — Szkoła w Olszanowie zamawia kronikę wydaną w Królewcu. [219](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1827 i 1852** — Do parafii dochodzą Gockowo i Bińcze, odchodzi Pakotulsko. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
 
@@ -1883,6 +1891,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 218. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
    Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017, s. 27: przejazd szwadronu 21 V 1946 roku i śmierć dwóch funkcjonariuszy między Olszanowem a Bińczem. — Opracowanie historyka · odczyt · XII 2026
+
+219. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX, lista zamawiających: „Die Dorfschule zu Elsenau”. Wiejskie szkoły na s. XXVIII–XXXI. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
