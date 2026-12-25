@@ -180,7 +180,7 @@ W 1772 roku Prusy zajęły Pomorze w pierwszym rozbiorze Polski. Nowy król z
 
 ### Pełnomocnik z Olszanowa
 
-Lista hołdownicza nazywa go „von Manteuffel-Kiełpiński” i przypisuje mu herb Rogala. Upoważnili go między innymi wdowa Maria Przywidzka, dwaj Kleistowie, trzej Wedelstaedtowie, dwaj Dorpowscy i Johann von Born. Był wśród nich także Franz von Manteuffel-Kiełpiński, asesor sądu ziemskiego w Człuchowie. [14](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) Przydomek był rodzinną pamiątką. Według almanachu pradziad Franza Ewalda, Peter Wilke, przeniósł się w 1713 roku do Polski i zaczął nazywać się Kiełpińskim. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up)
+Lista hołdownicza nazywa go „von Manteuffel-Kiełpiński” i przypisuje mu herb Rogala. Upoważnili go między innymi wdowa Maria Przywidzka, dwaj Kleistowie, trzej Wedelstaedtowie, dwaj Dorpowscy i Johann von Born. Był wśród nich także Franz von Manteuffel-Kiełpiński, asesor sądu ziemskiego w [Człuchowie](https://adamzorib.github.io/czluchow/). [14](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) Przydomek był rodzinną pamiątką. Według almanachu pradziad Franza Ewalda, Peter Wilke, przeniósł się w 1713 roku do Polski i zaczął nazywać się Kiełpińskim. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up)
 
 ![Hołd szlachty powiatu człuchowskiego](assets/hold1772.webp)
 
