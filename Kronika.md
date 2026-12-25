@@ -312,6 +312,8 @@ Emil Hüffer sprzedaje pięć tysięcy grubych sosen, pięćset buków i całe 
 
 O kościele pamiętał jeszcze dawny patron. Feodor von Manteuffel, syn Franza Kasimira, podarował w 1876 roku duży dzwon, odlany we Wrocławiu. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Zmarł 11 czerwca tego samego roku. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up)
 
+W testamencie zostawił miastu Hammerstein, dziś Czarnemu, 90 000 marek na dom dla sierot. Miały w nim mieszkać dzieci z miasta i z dworów w całym powiecie. Budowę wolno było zacząć dopiero wtedy, gdy z odsetek zbierze się drugie tyle. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4) [Sierociniec](https://adamzorib.github.io/czarne/miasto/index.html#sierociniec) miał przyjąć pierwsze dzieci 1 października 1898 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_176_259234/page/n4)
+
 ## 1874–1914 · Nowi sąsiedzi za wsią
 
 W ciągu jednego pokolenia Olszanowo zmieniło się bardziej niż przez poprzednie sto lat. Majątek przechodził z rąk do rąk i popadał w długi, a na jego polach stanęło ponad trzydzieści nowych domów.
@@ -365,6 +367,8 @@ Początek opisu parafii i zdanie o kościele macierzystym w Elsenau. Druk z 
 Od 1884 roku pastorem był Ernst Oskar Dieckmann. Pracował tu 27 lat i zmarł na miejscu 13 października 1911 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Nadzorował też wiejskie szkoły. W grudniu 1898 roku ogłoszono, że powierzono mu opiekę nad nową szkołą przy hucie, w dzisiejszej Biernatce. [58](https://archive.org/details/pbc.gda.pl.Nr_39_76082) W samym Olszanowie uczył w 1887 roku Edwin Krüger. Urodził się 15 kwietnia 1865 roku, a seminarium w Malborku skończył rok wcześniej. Miał jedną klasę i 119 dzieci. Patronem szkoły był właściciel majątku, Löwenthal. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
 Jesienią 1887 roku Krüger ogłosił w gazecie, że przygotuje młodych ludzi do egzaminu do seminarium nauczycielskiego. Szukał uczniów od piętnastego roku życia, po dobrej szkole ludowej. Lekcje miały się zacząć 15 listopada, a o warunki należało pytać listownie. Sam miał wtedy 22 lata. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
+
+W lipcu 1898 roku od szkoły w Olszanowie odłączono pobliski dwór Riechenwalde. Miał już własny budynek szkolny. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_175_259233/page/n1)
 
 ![Jedna klasa, 119 uczniów](assets/szk1887.webp)
 
@@ -1907,6 +1911,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 222. [Der Gesellige nr 160, 12 VII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2) · DE  
    Zjazd nauczycieli powiatu w Człuchowie 9 VII 1894, Kettlitz z Elsenau mówi o nauce rachunków. — Odczyt ze skanu · XII 2026
+
+223. [Der Gesellige, nr 33, 9 II 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4) · DE  
+   Wiadomość z Hammersteinu z 7 lutego 1894 roku: testament Feodora v. Manteuffla i pozew spadkobierców. — Odczyt ze skanu · XII 2026
+
+224. [Der Gesellige, nr 176, 30 VII 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_176_259234/page/n4) · DE  
+   Wiadomość z Hammersteinu z 27 lipca 1898 roku: otwarcie sierocińca. — Odczyt ze skanu · XII 2026
+
+225. [Der Gesellige, nr 175, 29 VII 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_175_259233/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 26 lipca 1898 roku: Riechenwalde dostaje własną szkołę. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
