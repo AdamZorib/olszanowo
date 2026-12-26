@@ -728,7 +728,11 @@ Ziemia była tu uboga. Olszanowo miało w 1970 roku 461 hektarów pól. Klasy 
 
 Wody w kranie prawie nikt nie miał. W całej gromadzie Rzeczenica, do której należało Olszanowo, spisano 598 mieszkań. Bieżącą wodę miało 26, a ustęp spłukiwany 19. Na pięć szkół przypadało 689 uczniów i 34 nauczycieli. [34](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
-Z rolnictwem bywało różnie. Latem 1967 roku zespół z Olszanowa skreślono z wojewódzkiego konkursu na najlepiej zadbane łąki, razem z zespołami z Biskupnicy i Grodziska. Powodem były zaniedbania w pracach. [115](https://bibliotekacyfrowa.eu/Content/66702/PDF/72715.pdf#page=3) Byli też gospodarze, których stawiano za wzór. We wrześniu 1972 roku rolnik Jan Borysewicz z Olszanowa dostał Złoty Krzyż Zasługi. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71995) W latach osiemdziesiątych mleczarnia z Debrzna otworzyła we wsi punkt skupu mleka. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3460)
+Z rolnictwem bywało różnie. Latem 1967 roku zespół z Olszanowa skreślono z wojewódzkiego konkursu na najlepiej zadbane łąki, razem z zespołami z Biskupnicy i Grodziska. Powodem były zaniedbania w pracach. [115](https://bibliotekacyfrowa.eu/Content/66702/PDF/72715.pdf#page=3) Byli też gospodarze, których stawiano za wzór. We wrześniu 1972 roku rolnik Jan Borysewicz z Olszanowa dostał Złoty Krzyż Zasługi. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71995)
+
+W kwietniu tego samego roku gazeta opisała spór o sześćdziesiąt arów państwowej ziemi w Olszanowie. Wiosną 1971 roku wiejska komisja przeznaczyła je jednemu rolnikowi. W sierpniu o tę samą działkę poprosił ktoś inny. Urząd nie odmówił mu ziemi, ale jesienią zaproponował inny kawałek, na skraju wsi. Skarga trafiła do redakcji. Dziennikarz przyznał, że żal jest uzasadniony. Umowę z pierwszym rolnikiem podpisano dopiero jesienią, więc komisja mogła jeszcze zmienić zdanie. Nie zgodził się jednak, że państwowa ziemia ma być zapomogą dla słabszych gospodarstw. W województwie dzierżawiło ją wtedy ponad 32 tysiące ludzi, średnio najwyżej po dwa hektary. Jak skończyła się ta sprawa, nie wiemy. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71687)
+
+W latach osiemdziesiątych mleczarnia z Debrzna otworzyła we wsi punkt skupu mleka. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3460)
 
 Życie wsi nadal skupiało się w szkole. W marcu 1971 roku jej drużyna grała w powiatowych mistrzostwach szkół podstawowych w tenisie stołowym. [118](https://bibliotekacyfrowa.eu/Content/70818/PDF/77166-0001.pdf#page=6)
 
@@ -786,9 +790,9 @@ Na polach kamieni nie zabrakło. Sto lat po niemieckich firmach nadal przeszkadz
 
 Zimą 2001 roku sołectwo miało 189 mieszkańców. Latem przyjeżdżali tu goście ze Śląska i z Warszawy, a gospodarze pozwalali im stawiać namioty w ogrodach i na polanach. Rada sołecka urządzała bale karnawałowe, sylwestra i Dzień Dziecka. Za zarobione pieniądze kupowała naczynia i krzesła. Chciała też powiększyć salę, żeby można było robić tu wesela. Najbardziej brakowało pracy, zwłaszcza dla kobiet, i autobusu. Kursował tylko szkolny do Gwieździna, a w ferie i wakacje chodziło się pieszo. [123](https://bibliotekacyfrowa.eu/Content/67571/74027.pdf#page=5)
 
-Turystów przyciągała woda. Nad Jezioro Olszanowskie przyjeżdżali się kąpać mieszkańcy gminy Czarne, bo u siebie jezior prawie nie mają. Tak mówili w 2005 roku powiatowi ratownicy. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959) Mniejsze jezioro wędkarze nazywali Olszanowem Małym. Koła z Czarnego i Człuchowa rozgrywały na nim zawody. [125](https://bibliotekacyfrowa.eu/Content/67608/74216.pdf#page=8) [129](https://bibliotekacyfrowa.eu/Content/74558/81480.pdf#page=11) Latem 2003 roku złowiono tam karpia, który miał 75 centymetrów i ważył 7,7 kilograma. Wyciąganie trwało co najmniej dwadzieścia minut. [131](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=2)
+Turystów przyciągała woda. Nad Jezioro Olszanowskie przyjeżdżali się kąpać mieszkańcy gminy Czarne, bo u siebie jezior prawie nie mają. Tak mówili w 2005 roku powiatowi ratownicy. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959) Mniejsze jezioro wędkarze nazywali Olszanowem Małym. Koła z Czarnego i Człuchowa rozgrywały na nim zawody. [125](https://bibliotekacyfrowa.eu/Content/67608/74216.pdf#page=8) [129](https://bibliotekacyfrowa.eu/Content/74558/81480.pdf#page=11) Latem 2003 roku złowiono tam karpia, który miał 75 centymetrów i ważył 7,7 kilograma. Wyciąganie trwało co najmniej dwadzieścia minut. [131](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=2) Siedem lat później, 4 września 2010 roku, trafił się tam karp dużo cięższy. Ważył 17,04 kilograma i miał 88 centymetrów. Wędkarz walczył z nim prawie pół godziny, a potem wypuścił go do wody. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
-W lipcu 2004 roku nad Jeziorem Olszanowskim przez dwa tygodnie obozowało prawie trzydziestu harcerzy z Człuchowa. Drużyny nazwały się od greckich wiosek, urządziły igrzyska i teatr. Nadleśnictwo dało teren za darmo. Najtrudniejsze były nocne warty, bo pod namioty podchodziły dziki. [134](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=7)
+W lipcu 2004 roku nad Jeziorem Olszanowskim przez dwa tygodnie obozowało prawie trzydziestu harcerzy z Człuchowa. Drużyny nazwały się od greckich wiosek, urządziły igrzyska i teatr. Nadleśnictwo dało teren za darmo. Najtrudniejsze były nocne warty, bo pod namioty podchodziły dziki. [134](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=7)
 
 W 2008 roku przez Olszanowo prowadziły dwa szlaki rowerowe z Człuchowa. Jeden, długi na 35 kilometrów, kończył się w Czarnem. Drugi miał 37 kilometrów i szedł przez Rzeczenicę do [Przechlewa](https://adamzorib.github.io/przechlewo/). Wśród atrakcji wymieniono głazy w Olszanowie i Grodzisku, kościół i wieżę obserwacyjną w lesie koło Olszanowa. [143](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
 
@@ -818,7 +822,9 @@ Woda popłynęła między 1998 a 2001 rokiem. Jesienią 2001 roku gazeta napis
 
 W listopadzie 2008 roku rada gminy przyjęła plan odnowy Olszanowa na lata 2010–2015. Zapisano w nim boisko, plac zabaw, remont drogi i tablice przy miejscach wartych obejrzenia. [144](https://bibliotekacyfrowa.eu/Content/82587/89885.pdf#page=6)
 
-W 2010 roku w całym sołectwie zostało dziesięć gospodarstw rolnych, a autobus przyjeżdżał raz dziennie. [193](http://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=6) Wieś zachowała jednak dawny układ, z domami po obu stronach jednej drogi. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Kto przyjedzie tu na spokojny spacer, zobaczy mały ryglowy kościół, wielki głaz i jezioro, w którym w 1376 roku mógł łowić Herman.
+Z wodą z wodociągu nie wszyscy byli zadowoleni. W marcu 2009 roku część mieszkańców mówiła gazecie, że jest w porządku. Inni skarżyli się, że od ponad roku z kranów leci brudna i śmierdząca. Zakład komunalny odpowiedział, że według badań mętność, zapach i barwa wody w Olszanowie są w normie. Przyznał, że od czasu do czasu kłopot się pojawia, i zapowiedział częstsze płukanie sieci. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82346) Na wodę narzekano wtedy także w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/). Późniejszych wiadomości o tej sprawie nie znaleźliśmy.
+
+W 2010 roku w całym sołectwie zostało dziesięć gospodarstw rolnych, a autobus przyjeżdżał raz dziennie. [193](http://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=6) Wieś zachowała jednak dawny układ, z domami po obu stronach jednej drogi. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Kto przyjedzie tu na spokojny spacer, zobaczy mały ryglowy kościół, wielki głaz i jezioro, w którym w 1376 roku mógł łowić Herman.
 
 ## Kalendarium
 
@@ -982,6 +988,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 X 1971** — Głaz narzutowy znów pomnikiem przyrody. [153](https://www.polskawliczbach.pl/wies_Olszanowo)
 
+**26 IV 1972** — Gazeta opisuje spór o dzierżawę państwowej ziemi w Olszanowie. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71687)
+
 **III 1986** — Uczniowie z Olszanowa dziękują w gazecie kierowcom autobusu do Gwieździna. [120](https://bibliotekacyfrowa.eu/Content/3571/Image001.pdf#page=11)
 
 **1986** — Pożar i remont kościoła. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
@@ -1001,6 +1009,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 2007** — Na głazie z Olszanowa odsłonięto w Człuchowie tablicę pamięci cmentarza żydowskiego. [140](https://bibliotekacyfrowa.eu/Content/82274/89398.pdf#page=14)
 
 **2008** — Remont świetlicy w dawnej szkole. [151](http://bibliotekacyfrowa.eu/Content/82580/89878.pdf#page=6)
+
+**III 2009** — Część mieszkańców skarży się na wodę z kranu. Zakład odpowiada, że badania są w normie. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82346)
 
 **2021** — 157 mieszkańców. [153](https://www.polskawliczbach.pl/wies_Olszanowo)
 
@@ -1985,6 +1995,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 236. [Hallische Nachrichten, 29 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BT6Y7EXCQSLQ5BUDNVZPLZUPUHKYIS4M?issuepage=3) · DE  
    S. 3, wiadomość o burzach w powiatach złotowskim i człuchowskim i o śmierci Hahna z resztówki Elsenau. — Tekst rozpoznany maszynowo · XII 2026
+
+237. [„Głos Koszaliński”, Wspomaganie zupy wodą](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71687) · PL  
+   26 IV 1972, s. 3. Józef Kiełb o sporze o dzierżawę państwowej ziemi w Olszanowie. Szczegóły o mieszkańcach pomijamy. — Tekst rozpoznany maszynowo · XII 2026
+
+238. [„Dziennik Człuchowski”, Mają dość brudnej i śmierdzącej wody](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82346) · PL  
+   20 III 2009, s. 1. Wojciech Piepiorka o wodzie w Gwieździnie i Olszanowie, z odpowiedzią zakładu komunalnego. — Tekst rozpoznany maszynowo · XII 2026
+
+239. [„Dziennik Człuchowski”, Ryba czy wieloryb?](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
+   17 IX 2010, s. 2. Dwa karpie z Jeziora Olszanowskiego Małego. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
