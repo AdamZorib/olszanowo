@@ -30,7 +30,7 @@ Urna była czarna i miała 36 centymetrów wysokości. W środku leżały popi
 
 Tablica do artykułu Alberta Vossa. U góry pokrywa i jej ornament, w środku urna z boku i z góry, na dole powiększony wóz o czterech kołach z dwoma końmi. Rysował W. A. Meyn. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864)
 
-Wóz oglądano potem wiele razy. W 1894 roku dyrektor gdańskiego muzeum Hugo Conwentz wydał barwną tablicę, na której widać białą masę w rowkach. [161](https://archive.org/details/schriftendernatu81natu/page/n666/mode/1up)
+W 1894 roku dyrektor gdańskiego muzeum Hugo Conwentz wydał barwną tablicę z tym wozem. Widać na niej białą masę w rowkach. [161](https://archive.org/details/schriftendernatu81natu/page/n666/mode/1up)
 
 ![Ten sam wóz w barwie](assets/woz1894.webp)
 
@@ -66,7 +66,7 @@ Kości opisał antropolog. Rozpoznał szczątki 21 osób, w tym czworga dzieci
 
 Zimą na przełomie 2002 i 2003 roku zdjęcia z wykopalisk w Olszanowie i Biernatce wisiały na wystawie w człuchowskim muzeum. [128](https://bibliotekacyfrowa.eu/Content/67450/PDF/74159.pdf#page=11) Znaleziska z Olszanowa są tam także na wystawie stałej. W 2007 roku stał przy nich odtworzony grób z kamieni. [138](https://bibliotekacyfrowa.eu/Content/82272/89396.pdf#page=10)
 
-### Gród nad Orzechowem
+### Kurhany i gród nad Orzechowem
 
 W 1881 roku major Kasiski ze Szczecinka opisał trzynaście kurhanów, czyli mogił z ziemi i kamieni, w lesie olszanowskim od strony Gwieździna. [162](https://archive.org/details/beschreibungder00kasigoog/page/n82/mode/1up) Kilka lat wcześniej rozkopał w tutejszej buczynie okrągłe kopce przykryte kamieniami. Pod równo ułożonymi kamieniami była tylko zabarwiona ziemia. Żadnego śladu pochówku nie znalazł. [208](https://archive.org/details/schriftendernatu434natu/page/n191/mode/1up)
 
@@ -150,9 +150,9 @@ Księgi chrztów, ślubów i zgonów zaczynały się w 1691 roku. Obejmowały
 
 Marcin zmarł w 1745 roku. Rok później pastor Buges z Czarnego wprowadził na urząd jego syna, Marcina Gottlieba, urodzonego w 1711 roku w Olszanowie. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Beyer znalazł w księdze kościelnej inną datę, 8 marca 1709 roku. [168](https://www.digitale-sammlungen.de/de/view/bsb11896507?page=32) Według obu wersji rodzina mieszkała we wsi, zanim ojciec, jak chce księga pastorów, dostał tu urząd. Marcin Gottlieb był pastorem do śmierci w 1782 albo 1784 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
-Najstarszy syn pastora, Johann Christoph, urodził się w sierpniu 1705 roku. 15 listopada 1719 roku, jako czternastolatek, wpisał się do szkoły księżnej Jadwigi w Szczecinku. Przy nazwisku zanotowano „Elsenow” i „Polonus”, bo wieś leżała za granicą, w Polsce. Beyer przypisał mu jedną z łacińskich mów o szkole księżnej. [168](https://www.digitale-sammlungen.de/de/view/bsb11896507?page=32)
+Najstarszy syn Marcina Pfluga, Johann Christoph, urodził się w sierpniu 1705 roku. 15 listopada 1719 roku, jako czternastolatek, wpisał się do szkoły księżnej Jadwigi w Szczecinku. Przy nazwisku zanotowano „Elsenow” i „Polonus”, bo wieś leżała za granicą, w Polsce. Beyer przypisał mu jedną z łacińskich mów o szkole księżnej. [168](https://www.digitale-sammlungen.de/de/view/bsb11896507?page=32)
 
-### Manteufflowie i Wieziołowski
+### Od Bornów do Manteufflów
 
 Pod koniec XVII wieku Olszanowo miał ród von Born. 12 sierpnia 1684 roku elektor brandenburski zatwierdził umowę o zastaw innego majątku, którą zawarł Hans Jürgen von Born, pan na „Elsenow und Rautenberg”, czyli na Olszanowie i Raciniewie. W archiwum olszanowskiej parafii przetrwała mowa z wesela Johanna Georga von Born z Anną Sophią Misbach. Ślub odbył się około 1691 roku. Mowa wywodziła imiona młodych z greki i hebrajskiego. Ogłosił ją w 1888 roku miejscowy pastor. [165](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=407) [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
@@ -164,17 +164,17 @@ Kiedy i jak wieś przeszła od Kurnatowskiego do Manteufflów, nie wiemy. W po
 
 Czy był to ten sam Franz Ewald, co w 1756 roku? Raczej nie. Pierwszy był bratem Joachima Ernsta. Drugi, według wykazu wasali i almanachu rodowego, był synem Franza z Łoży i w połowie stulecia miał najwyżej kilkanaście lat. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/122) [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up) Imiona w rodzinie się powtarzały.
 
-### „Z zemsty splądrowane”
-
-W czasie wojny siedmioletniej Olszanowo leżało jeszcze w Polsce, która w tej wojnie nie walczyła. Tuż obok biegła jednak granica z pruskim Pomorzem. 7 kwietnia 1759 roku pod Szczecinek podeszło od polskiej strony trzy tysiące Rosjan, przeważnie konnych. Trzystu pruskich piechurów z czterema armatami i dwustu huzarów odparło ich po pięciu godzinach walki. Poległ dowódca piechoty, kapitan von Wussow. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202)
-
-Kozacy wzięli odwet na wsiach. Splądrowali doszczętnie „polską wieś Elsenow” i Kudde pod Szczecinkiem, czyli dzisiejszą [Gwdę Wielką](https://adamzorib.github.io/gwda-wielka/) albo Gwdę Małą. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202) [171](https://www.digitale-sammlungen.de/de/view/bsb11429405?page=57) Co zabrali i czy ktoś zginął, druki nie podają. W tym samym 1759 roku majątek przeszedł w ręce Wieziołowskiego. Nie wiemy, czy miało to związek z napadem.
+Księga gruntowa zapisuje przy Olszanowie jeszcze jedną nazwę, „Pustkowie Hütten”. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/122) Pustkowiem nazywano samotną osadę poza wsią. Słowo Hütte znaczy huta. Czy wytapiano tam szkło, jak w dawnej Biernatce, żaden ze znanych nam dokumentów nie mówi.
 
 ![Właściciele w księdze gruntowej](assets/baer1273.webp)
 
 Wyciąg Maxa Bära, nr 1273. Majątek zapisano razem z osadą Hütten. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/122)
 
-Księga zapisuje przy Olszanowie jeszcze jedną nazwę, „Pustkowie Hütten”. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/122) Pustkowiem nazywano samotną osadę poza wsią. Słowo Hütte znaczy huta. Czy wytapiano tam szkło, jak w dawnej Biernatce, żaden ze znanych nam dokumentów nie mówi.
+### „Z zemsty splądrowane”
+
+W czasie wojny siedmioletniej Olszanowo leżało jeszcze w Polsce, która w tej wojnie nie walczyła. Tuż obok biegła jednak granica z pruskim Pomorzem. 7 kwietnia 1759 roku pod Szczecinek podeszło od polskiej strony trzy tysiące Rosjan, przeważnie konnych. Trzystu pruskich piechurów z czterema armatami i dwustu huzarów odparło ich po pięciu godzinach walki. Poległ dowódca piechoty, kapitan von Wussow. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202)
+
+Kozacy wzięli odwet na wsiach. Splądrowali doszczętnie „polską wieś Elsenow” i Kudde pod Szczecinkiem, czyli dzisiejszą [Gwdę Wielką](https://adamzorib.github.io/gwda-wielka/) albo Gwdę Małą. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202) [171](https://www.digitale-sammlungen.de/de/view/bsb11429405?page=57) Co zabrali i czy ktoś zginął, druki nie podają. W tym samym 1759 roku majątek przeszedł w ręce Wieziołowskiego. Nie wiemy, czy miało to związek z napadem.
 
 ## 1772–1874 · W imieniu szlachty powiatu
 
@@ -248,7 +248,7 @@ Kartografowie Schroettera zmierzyli okolicę kilka lat później. Na ich mapie, 
 
 Wycinek mapy Schroettera, wydanej w 1806 roku. Zobacz podpisy Elsenau, Elsenauer M. (młyn) i Hütte zu Elsenau. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-### Nauczyciel sprowadzony przez króla
+### Pastorzy od Fuchsa do Agricoli
 
 Po Pflugach przyszedł do Olszanowa Caspar Philipp Fuchs, człowiek z daleka. Urodził się w 1754 roku w Bawarii. Miał osiemnaście lat, gdy przyjechał do Prus Zachodnich wśród kandydatów na nauczycieli, których sprowadził Fryderyk II. Uczył w [Biskupnicy](https://adamzorib.github.io/biskupnica/), prowadził szkołę w Czarnem, a w 1784 roku powołano go na pastora w Olszanowie. Został tu do śmierci, 8 maja 1819 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
@@ -256,7 +256,7 @@ Jego następca wytrwał krótko. Julius Adolph Sietze zaczął na początku 1821
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Elsenau”, najpewniej szkoła wiejska w Olszanowie. [219](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) W tym samym roku wieś straciła pastora Sietzego.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Elsenau”, najpewniej szkoła wiejska w Olszanowie. [219](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [219](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
@@ -268,15 +268,15 @@ Kościołowi w Szczecinku zapisał 30 900 marek. Miało z nich dostawać stype
 
 ### Pastor w drodze
 
-Parafia rosła i zmieniała kształt. W 1827 roku dołączono do niej [Gockowo](https://adamzorib.github.io/gockowo/). Tamtejszy kościół poświęcono 22 sierpnia 1841 roku. W 1852 roku odeszło [Pakotulsko](https://adamzorib.github.io/pakotulsko/), a doszło Bińcze. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Odtąd pastor z Olszanowa obsługiwał pięć kościołów: w Olszanowie, Raciniewie, Gockowie, Grodzisku i Bińczu. W 1888 roku parafia dostała drugiego kaznodzieję. Georg Gottlieb Martin Janke mieszkał w Rzeczenicy, a w 1895 roku został tam pastorem. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
+Parafia rosła i zmieniała kształt. W 1827 roku dołączono do niej [Gockowo](https://adamzorib.github.io/gockowo/). Tamtejszy kościół poświęcono 22 sierpnia 1841 roku. W 1852 roku odeszło [Pakotulsko](https://adamzorib.github.io/pakotulsko/), a doszło Bińcze. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Odtąd pastor z Olszanowa obsługiwał pięć kościołów: w Olszanowie, Raciniewie, Gockowie, Grodzisku i Bińczu. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Przy Bińczu źródła podają też 1853 rok, pisze o tym [Kronika Bińcza](https://adamzorib.github.io/bincze/#parafia19). O podziale z 1894 roku piszemy niżej.
 
-Jak to wyglądało z bliska, opisał ktoś z Pakotulska w lutym 1845 roku. Ewangelicy szli milami do małego, walącego się kościoła. Nabożeństwo odprawiał osiemdziesięcioletni starzec, który „ledwo potrafi wymówić zrozumiałe słowo”. Do komunii brakowało raz chleba, raz wina, a wokół kościoła handlowano. [21](https://www.digitale-sammlungen.de/de/view/bsb10483870?page=52) Nazwiska list nie podaje, ale Agricola miał wtedy 79 lat.
+Ewangelicy z kolonii Görzberg, dzisiejszego Garska, należeli od 1838 roku do parafii w Olszanowie. Pastorowi za każdy przyjazd z posługą dawali szefel owsa, czyli około 55 litrów, albo dziesięć srebrnych groszy. [176](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
 
-Zachowały się też drobne szczegóły. Ewangelicy z kolonii Görzberg, dzisiejszego Garska, należeli od 1838 roku do parafii w Olszanowie. Pastorowi za każdy przyjazd z posługą dawali szefel owsa, czyli około 55 litrów, albo dziesięć srebrnych groszy. [176](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
-
-W 1862 roku C. G. Hintz wydał książkę o zwyczajach w ewangelickich parafiach w Prusach. Z naszych stron znaleźliśmy w niej dwa miejsca. Jedno to Olszanowo. Matka, która po porodzie pierwszy raz przychodziła do kościoła, obchodziła ołtarz i klękała przed nim. Pastor mówił do niej kilka słów napomnienia i pociechy, a potem ją błogosławił. W innych parafiach robiono to inaczej, na przykład w Tarnówce matka obnosiła wokół ołtarza dziecko. Drugie miejsce to Czarne, gdzie dzieci śpiewały na Boże Narodzenie [łacińską pieśń](https://adamzorib.github.io/czarne/miasto/index.html#koleda). [213](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_50_HD_010_219033/page/n42/mode/2up)
+Jak wyglądały nabożeństwa, opisał ktoś z Pakotulska w lutym 1845 roku. Ewangelicy szli milami do małego, walącego się kościoła. Nabożeństwo odprawiał osiemdziesięcioletni starzec, który „ledwo potrafi wymówić zrozumiałe słowo”. Do komunii brakowało raz chleba, raz wina, a wokół kościoła handlowano. [21](https://www.digitale-sammlungen.de/de/view/bsb10483870?page=52) Nazwiska list nie podaje, ale Agricola miał wtedy 79 lat.
 
 Pod koniec 1861 roku dwie osoby z Olszanowa należały do [zboru baptystów w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci). [226](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
+
+W 1862 roku C. G. Hintz wydał książkę o zwyczajach w ewangelickich parafiach w Prusach. Z naszych stron znaleźliśmy w niej dwa miejsca. Jedno to Olszanowo. Matka, która po porodzie pierwszy raz przychodziła do kościoła, obchodziła ołtarz i klękała przed nim. Pastor mówił do niej kilka słów napomnienia i pociechy, a potem ją błogosławił. W innych parafiach robiono to inaczej, na przykład w Tarnówce matka obnosiła wokół ołtarza dziecko. Drugie miejsce to Czarne, gdzie dzieci śpiewały na Boże Narodzenie [łacińską pieśń](https://adamzorib.github.io/czarne/miasto/index.html#koleda). [213](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_50_HD_010_219033/page/n42/mode/2up)
 
 ### Sąd we dworze
 
@@ -296,7 +296,7 @@ W 1858 roku księga adresowa podaje 219 mieszkańców razem z folwarkiem i m
 
 Księga adresowa z 1858 roku. Majątek należy do rodziny v. Manteuffel, pastor nazywa się Born, młynarz Michaelis. [27](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
-Książka wydana dziesięć lat później opisuje wieś dokładniej. Miała 4417 mórg pruskich, około 1130 hektarów. Było tu 39 budynków, w tym 24 domy, i 198 mieszkańców, z czego dziewięciu katolików. Osobno policzono młyn: dwa domy i 14 osób. Najbliższą pocztę wieś miała w Rzeczenicy, sąd w Czarnem. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) W grudniu 1867 roku spis naliczył we wsi i dobrach 199 osób, a cztery lata później 210. [215](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+Książka wydana dziesięć lat później opisuje wieś dokładniej. Miała 4417 mórg pruskich, około 1130 hektarów. Było tu 39 budynków, w tym 24 domy, i 198 mieszkańców, z czego dziewięciu katolików. Osobno policzono młyn: siedem budynków, w tym dwa domy, i 14 osób. Najbliższą pocztę wieś miała w Rzeczenicy, sąd w Czarnem. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) W grudniu 1867 roku spis naliczył we wsi i dobrach 199 osób, a cztery lata później 210. [215](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ![Wieś, majątek i młyn w tabeli z 1868 roku](assets/jac1868.webp)
 
@@ -314,11 +314,11 @@ Emil Hüffer sprzedaje pięć tysięcy grubych sosen, pięćset buków i całe 
 
 Po śmierci Hüffera spadkobiercy chcieli sprzedać majątek. We wrześniu 1877 roku ogłoszenie w berlińskiej gazecie podało dokładne liczby: 952 hektary, w tym 440 roli, 368 lasu, 63 jezior i 60 łąk. Najcenniejszy był las. Same dojrzałe buki i sosny wyceniono na 120 tysięcy talarów, a za całość żądano 155 tysięcy. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAXCH6RII5H6NHQ56N2TCS7APPAI2CPR?issuepage=9)
 
-Kilka lat później działał tu parowy tartak Simonsohna. Stał niespełna rok. W październiku 1884 roku, najpewniej w niedzielę dziewiętnastego, spłonął przy silnym wietrze, razem z kosztowną maszyną ustawioną wiosną i z większością zapasów desek i belek. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FISXSMPJCCJLDZCDUHWJEY2N3OK5DFJW?issuepage=7) Najpewniej ten sam człowiek, Julius Simonsohn, zbankrutował. Sąd zakończył sprawę jego upadłości we wrześniu 1886 roku. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNDDBV5GQ23BDBJFPJYDZEGYXBCMV5RA?issuepage=14) Czy przyczyną był pożar, gazeta nie mówi.
+### Dzwon i dom dla sierot
 
-O kościele pamiętał jeszcze dawny patron. Feodor von Manteuffel, syn Franza Kasimira, podarował w 1876 roku duży dzwon, odlany we Wrocławiu. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Zmarł 11 czerwca tego samego roku. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up)
+Dawny patron, Feodor von Manteuffel, syn Franza Kasimira, podarował kościołowi w 1876 roku duży dzwon, odlany we Wrocławiu. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Zmarł 11 czerwca tego samego roku. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up)
 
-W testamencie zostawił miastu Hammerstein, dziś Czarnemu, 90 000 marek na dom dla sierot. Miały w nim mieszkać dzieci z miasta i z dworów w całym powiecie. Budowę wolno było zacząć dopiero wtedy, gdy z odsetek zbierze się drugie tyle. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4) [Sierociniec](https://adamzorib.github.io/czarne/miasto/index.html#sierociniec) miał przyjąć pierwsze dzieci 1 października 1898 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_176_259234/page/n4)
+W testamencie zostawił miastu Hammerstein, dziś Czarnemu, 90 000 marek na dom dla sierot. Miały w nim mieszkać dzieci z miasta i z dworów w całym powiecie. Budowę wolno było zacząć dopiero wtedy, gdy z odsetek zbierze się drugie tyle. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4) W sierpniu 1888 roku rozmawiano o urządzeniu domu w pałacu majątku Adlig Hammerstein. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_187_153774/page/n1/mode/1up) [Sierociniec](https://adamzorib.github.io/czarne/miasto/index.html#sierociniec) miał przyjąć pierwsze dzieci 1 października 1898 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_176_259234/page/n4)
 
 ## 1874–1914 · Nowi sąsiedzi za wsią
 
@@ -328,19 +328,11 @@ W ciągu jednego pokolenia Olszanowo zmieniło się bardziej niż przez poprzed
 
 Od 18 czerwca 1874 roku Olszanowo należało do okręgu urzędowego Loosen, czyli Łoża. [70](http://www.territorial.de/pommern/schlocha/loosen.htm) Pod jedną nazwą istniały wtedy dwie jednostki. Gmina wiejska miała 276 hektarów i własnego sołtysa. Obszar dworski miał 968 hektarów, a zarządzał nim właściciel majątku. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ten podział trwał do 30 września 1928 roku. [70](http://www.territorial.de/pommern/schlocha/loosen.htm) W marcu 1875 roku do gminy dołączono kolonię Görzberg, dzisiejszy Garsk, która leżała dotąd na terenie lasów państwowych. [177](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=86) Istniała najpóźniej od 1829 roku. Nadleśnictwo wydzierżawiało wtedy na jej polach polowanie na drobną zwierzynę. [104](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
 
-Jesienią 1874 roku przybył jeszcze jeden urząd. Od 1 października narodziny, śluby i zgony zapisywał w Prusach urzędnik. Olszanowo, wieś i dwór, przydzielono do okręgu w Gockowie, razem z Garskiem, Grodziskiem i Zalesiem. Spóźniono się z jednym. Gdy urząd ruszał, przy nazwisku urzędnika wydrukowano tylko: „zostanie podane później”. Znany był już zastępca, Gostkowski z Grodziska. [31](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+Jesienią 1874 roku przybył jeszcze jeden urząd. Od 1 października narodziny, śluby i zgony zapisywał w Prusach urzędnik. Olszanowo, wieś i dwór, przydzielono do okręgu w Gockowie, razem z Garskiem, Grodziskiem i Zalesiem. Gdy urząd ruszał, przy nazwisku urzędnika wydrukowano tylko: „zostanie podane później”. Znany był już zastępca, Gostkowski z Grodziska. [31](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
-W tym samym 1874 roku okolicę mierzyli wojskowi kartografowie. Na ich mapie kościół, cmentarz i dwór leżą blisko siebie na południowym końcu ulicy. Domy wsi stoją dalej na północ. Na strumieniu pracuje młyn, podpisany Elsenauer M. Na zachód od wsi, gdzie później wyrosła kolonia Feldmark, nie ma jeszcze ani jednej zagrody. [105](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#olszanowo).
+W tym samym 1874 roku okolicę mierzyli wojskowi kartografowie. Na ich mapie kościół, cmentarz i dwór leżą blisko siebie na południowym końcu ulicy. Domy wsi stoją dalej na północ. Na strumieniu pracuje młyn, podpisany Elsenauer M. Na zachód od wsi nie ma jeszcze ani jednej zagrody. [105](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#olszanowo).
 
 Spis z 1 grudnia 1885 roku liczy wieś i dwór osobno. We wsi, razem z Görzbergiem i młynem, mieszkały 184 osoby, w obszarze dworskim 124. Prawie wszyscy byli ewangelikami. Przy dworze zapisano też czterech katolików i czterech Żydów. Do majątku należały cegielnia i dwie leśniczówki, Grünhirsch i Rehberg. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
-
-Handlarz Aron Rosenberg z Olszanowa ożenił się najpewniej pod koniec 1887 roku. 18 października podpisał w sądzie w Człuchowie umowę przed ślubem z Henriette Jacks z Bölzig, dzisiejszego [Bielska](https://adamzorib.github.io/bielsko/). Każde miało zachować własny majątek. Zamierzali zamieszkać u niej, w Bölzig. [241](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) Najpewniej byli Żydami.
-
-Pięć lat później, 1 grudnia 1890 roku, we wsi było 161 osób, o dwadzieścia trzy mniej. Przy dworze mieszkały 134, o dziesięć więcej. Katolików spisano siedemnastu: pięcioro we wsi i dwunastu przy dworze. Liczby przedrukował Stefan Ramułt, badacz Kaszubów. Wieś nazwał po polsku Elznowem. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
-
-W ciągu następnych pięciu lat przybyło ludzi przy dworze. 2 grudnia 1895 roku spisano tam 212 osób, a we wsi 175. W tym spisie po raz pierwszy widać kolonię Feldmark. Miała dziewięć domów i 60 mieszkańców. Były też młyn parowy z szesnastoma osobami i cegielnia z siedmioma. Do gminy wiejskiej należały Görzberg z 66 mieszkańcami i stary młyn z dziesięcioma. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
-
-Trzy osoby wyjeżdżały na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Dwie były z gminy, jedna z dworu. Tak podaje książka Karla Kaergera z 1890 roku. Imion w niej nie ma. [30](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Podróż i pracę opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
 
 ![Spis z 1885 roku, wieś](assets/g1885.webp)
 
@@ -350,6 +342,10 @@ Gmina wiejska nr 24. Do 184 mieszkańców wliczono Görzberg i młyn. [29](http
 
 Obszar dworski nr 97, 124 mieszkańców na 968 hektarach. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
+Pięć lat później, 1 grudnia 1890 roku, we wsi było 161 osób, o dwadzieścia trzy mniej. Przy dworze mieszkały 134, o dziesięć więcej. Katolików spisano siedemnastu: pięcioro we wsi i dwunastu przy dworze. Liczby przedrukował Stefan Ramułt, badacz Kaszubów. Wieś nazwał po polsku Elznowem. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+W ciągu następnych pięciu lat przybyło ludzi przy dworze. 2 grudnia 1895 roku spisano tam 212 osób, a we wsi 175. W tym spisie po raz pierwszy widać kolonię Feldmark. Miała dziewięć domów i 60 mieszkańców. Były też młyn parowy z szesnastoma osobami i cegielnia z siedmioma. Do gminy wiejskiej należały Görzberg z 66 mieszkańcami i stary młyn z dziesięcioma. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
 ![Spis z 1895 roku, wieś](assets/g1895.webp)
 
 Gmina wiejska nr 24: 276,3 hektara, 22 domy, 175 osób. Kobiet było o dwadzieścia pięć więcej niż mężczyzn. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
@@ -357,6 +353,10 @@ Gmina wiejska nr 24: 276,3 hektara, 22 domy, 175 osób. Kobiet było o dwadzie
 ![Spis z 1895 roku, dwór](assets/d1895.webp)
 
 Obszar dworski nr 97: 967,7 hektara, 25 domów, 212 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+Według książki Karla Kaergera z 1890 roku trzy osoby wyjeżdżały na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Dwie były z gminy, jedna z dworu. Imion książka nie podaje. [30](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Podróż i pracę opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
+Handlarz Aron Rosenberg z Olszanowa ożenił się najpewniej pod koniec 1887 roku. 18 października podpisał w sądzie w Człuchowie umowę przed ślubem z Henriette Jacks z Bölzig, dzisiejszego [Bielska](https://adamzorib.github.io/bielsko/). Każde miało zachować własny majątek. Zamierzali zamieszkać u niej, w Bölzig. [241](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) Najpewniej byli Żydami.
 
 Znamy też nazwisko dawnego karczmarza. Nazywał się Kollmar. W 1887 roku nie prowadził już gospody w Olszanowie i za 6000 marek kupił grunt w Kaldau, dzisiejszym Kałdowie koło Człuchowa. [179](https://bibliotekacyfrowa.eu/Content/84147/90115.pdf#page=2)
 
@@ -372,33 +372,37 @@ Początek opisu parafii i zdanie o kościele macierzystym w Elsenau. Druk z 
 
 ### Pastor Dieckmann
 
-W latach 1876–1882 pastorem w Olszanowie był Hermann Theodor Krumheuer. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Od 1884 roku był nim Ernst Oskar Dieckmann. Pracował tu 27 lat i zmarł na miejscu 13 października 1911 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Nadzorował też wiejskie szkoły. W grudniu 1898 roku ogłoszono, że powierzono mu opiekę nad nową szkołą przy hucie, w dzisiejszej Biernatce. [58](https://archive.org/details/pbc.gda.pl.Nr_39_76082) Od listopada tego roku był też przewodniczącym wiejskiej kasy oszczędności i pożyczek w [Łoży](https://adamzorib.github.io/loza/#kasa06). [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) W samym Olszanowie uczył w 1887 roku Edwin Krüger. Urodził się 15 kwietnia 1865 roku, a seminarium w Malborku skończył rok wcześniej. Miał jedną klasę i 119 dzieci. Patronem szkoły był właściciel majątku, Löwenthal. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
+W latach 1876–1882 pastorem w Olszanowie był Hermann Theodor Krumheuer. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Od 1884 roku był nim Ernst Oskar Dieckmann. Pracował tu 27 lat i zmarł na miejscu 13 października 1911 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Nadzorował też wiejskie szkoły. W grudniu 1898 roku ogłoszono, że powierzono mu opiekę nad nową szkołą przy hucie, w dzisiejszej Biernatce. [58](https://archive.org/details/pbc.gda.pl.Nr_39_76082) Od listopada tego roku był też przewodniczącym wiejskiej kasy oszczędności i pożyczek w [Łoży](https://adamzorib.github.io/loza/#kasa06). [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32)
 
-Jesienią 1887 roku Krüger ogłosił w gazecie, że przygotuje młodych ludzi do egzaminu do seminarium nauczycielskiego. Szukał uczniów od piętnastego roku życia, po dobrej szkole ludowej. Lekcje miały się zacząć 15 listopada, a o warunki należało pytać listownie. Sam miał wtedy 22 lata. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
+### Szkoła Krügera i Kettlitza
 
-W lipcu 1898 roku od szkoły w Olszanowie odłączono pobliski dwór Riechenwalde. Miał już własny budynek szkolny. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_175_259233/page/n1) W wykazie z listopada 1900 roku Olszanowo i Riechenwalde stoją już osobno. Każde miało jedną posadę nauczyciela. [227](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+W 1887 roku w Olszanowie uczył Edwin Krüger. Urodził się 15 kwietnia 1865 roku, a seminarium w Malborku skończył w 1886 roku. Miał jedną klasę i 119 dzieci. Patronem szkoły był właściciel majątku, Löwenthal. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) Jesienią 1887 roku Krüger ogłosił w gazecie, że przygotuje młodych ludzi do egzaminu do seminarium nauczycielskiego. Szukał uczniów od piętnastego roku życia, po dobrej szkole ludowej. Lekcje miały się zacząć 15 listopada, a o warunki należało pytać listownie. Sam miał wtedy 22 lata. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
 
 ![Jedna klasa, 119 uczniów](assets/szk1887.webp)
 
 Wpis szkoły w Olszanowie w wykazie prowincji. Na końcu liczba uczniów i patron. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
+W lipcu 1898 roku od szkoły w Olszanowie odłączono pobliski dwór Richenwalde, dzisiejsze Zalesie. Miał już własny budynek szkolny. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_175_259233/page/n1) W wykazie z listopada 1900 roku Olszanowo i Zalesie stoją już osobno. Każde miało jedną posadę nauczyciela. [227](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+
+29 listopada 1906 roku gazeta podała, że nauczyciel Ferdinand Kettlitz z Olszanowa dostał królewskie odznaczenie, Orła Posiadaczy Orderu Domowego Hohenzollernów. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1) Dziesięć dni później ta sama gazeta wymieniła wolne posady. Wśród nich była posada nauczyciela i organisty w Olszanowie. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592522/page/n1) Może to Kettlitz ją zwalniał, ale gazeta tego nie pisze. Uczył tu co najmniej dwanaście lat. W lipcu 1894 roku na zjeździe nauczycieli w Człuchowie mówił o tym, jak uczyć rachunków. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+
 ### Parafia się dzieli
 
 O podział parafii proszono już w 1887 roku. W listopadzie w Gdańsku zebrał się synod prowincji, czyli zjazd Kościoła ewangelickiego. Rozdzielał pieniądze z kolekty. Wpłynęło 35 wniosków. Pięć odrzucono, a wśród nich wniosek Olszanowa w sprawie podziału parafii i utworzenia nowej placówki. [181](https://bibliotekacyfrowa.eu/Content/84434/90231.pdf#page=3) Chodziło najpewniej o pieniądze na ten cel.
 
-Jeden pastor nie mógł zdążyć wszędzie. W 1888 roku dostał pomocnika, który mieszkał w Rzeczenicy. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Od 1 listopada 1894 roku Rzeczenica miała własną parafię. Odeszły do niej Grodzisko, Gockowo i Zalesie. [43](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) Przy Olszanowie zostały Raciniewo i Bińcze.
+Jeden pastor nie mógł zdążyć wszędzie. W 1888 roku dostał pomocnika. Georg Gottlieb Martin Janke mieszkał w Rzeczenicy, a w 1895 roku został tam pastorem. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Od 1 listopada 1894 roku Rzeczenica miała własną parafię. Odeszły do niej Grodzisko, Gockowo i Zalesie. [43](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) Przy Olszanowie zostały Raciniewo i Bińcze.
 
 ### Majątek sprzedany do Berlina
 
-W lutym 1888 roku toruńska gazeta zapowiedziała podział majątku. Liczył 3838 mórg, w tym 260 mórg łąk. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205073/page/n1/mode/1up) Wtedy najpewniej nic z tego nie wyszło, bo cztery lata później sprzedawano Olszanowo znowu. W czerwcu 1892 roku pani Loewenthal z Bydgoszczy oddała je berlińskiemu destylatorowi Güntherowi za 350 tysięcy marek. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up) Almanach kościelny jeszcze w 1897 roku podawał panią Löwenthal, już „z Berlina”, jako patronkę kościoła z zawieszonymi prawami. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
+W 1884 roku działał w Olszanowie parowy tartak Simonsohna. Stał niespełna rok. W październiku, najpewniej w niedzielę dziewiętnastego, spłonął przy silnym wietrze, razem z kosztowną maszyną ustawioną wiosną i z większością zapasów desek i belek. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FISXSMPJCCJLDZCDUHWJEY2N3OK5DFJW?issuepage=7) Najpewniej ten sam człowiek, Julius Simonsohn, zbankrutował. Sąd zakończył sprawę jego upadłości we wrześniu 1886 roku. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNDDBV5GQ23BDBJFPJYDZEGYXBCMV5RA?issuepage=14) Czy przyczyną był pożar, gazeta nie mówi.
 
-Właściciele rzadko mieszkali na miejscu. Gospodarowali za nich zarządcy. Jeden z nich, Traun, trafił w 1885 roku do reklamy w bawarskiej gazecie. Prosił o dwie następne butelki syropu „Huste-Nicht”, czyli „Nie Kaszl”, bo jego dzieciom bardzo pomógł na krztusiec. [178](https://www.digitale-sammlungen.de/de/view/bsb11482872?page=91)
+Właściciele rzadko mieszkali na miejscu. Gospodarowali za nich zarządcy. Jeden z nich, Traun, trafił w 1885 roku do reklamy w bawarskiej gazecie. Prosił o dwie następne butelki syropu „Huste-Nicht”, czyli „Nie Kaszl”, bo jego dzieciom bardzo pomógł na krztusiec. [178](https://www.digitale-sammlungen.de/de/view/bsb11482872?page=91) W 1891 roku, jeszcze za Löwenthala, zarządcą był F. Siewert. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
 ![„Huste-Nicht”, syrop na kaszel](assets/traun1885.webp)
 
 Zarządca Traun z Olszanowa poleca syrop w bawarskiej gazecie. [178](https://www.digitale-sammlungen.de/de/view/bsb11482872?page=91)
 
-W tych latach przypomniano też dawny zapis. Jeden z Manteufflów z Olszanowa zostawił w testamencie miastu Czarne dużą sumę na dom dla sierot. W sierpniu 1888 roku rozmawiano o urządzeniu go w pałacu majątku Adlig Hammerstein. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_187_153774/page/n1/mode/1up) Imienia ofiarodawcy gazeta nie podała. Był nim Feodor von Manteuffel, zmarły w 1876 roku. Zapisał miastu 90 000 marek. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4)
+W lutym 1888 roku toruńska gazeta zapowiedziała podział majątku. Liczył 3838 mórg, w tym 260 mórg łąk. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205073/page/n1/mode/1up) Wtedy najpewniej nic z tego nie wyszło, bo cztery lata później sprzedawano Olszanowo znowu. W czerwcu 1892 roku pani Löwenthal z Bydgoszczy oddała je berlińskiemu destylatorowi Güntherowi za 350 tysięcy marek. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up) Almanach kościelny jeszcze w 1897 roku podawał panią Löwenthal, już „z Berlina”, jako patronkę kościoła z zawieszonymi prawami. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
 ### Feldmark Elsenau
 
@@ -408,7 +412,7 @@ Dwa lata po sprzedaży do Berlina ziemię dzielono już naprawdę. We wrześniu 
 
 Ogłoszenie z września 1894 roku. Działki po 20–150 mórg, materiał budowlany na kredyt. Na dole do sprzedania las bukowy. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_219_247758/page/n6/mode/1up)
 
-Tak powstała kolonia Feldmark Elsenau. W 1905 roku miała 34 domy i 209 mieszkańców. W starej wsi żyły wtedy 133 osoby. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
+Tak powstała kolonia Feldmark Elsenau. W 1905 roku miała 34 domy i 209 mieszkańców. W starej wsi żyły wtedy 133 osoby. Na terenie dworu jedna osoba podała język polski, a cztery niemiecki i drugi, którego nie nazwano. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
 Kolonia leżała na północ i wschód od wsi. Na mapie z lat trzydziestych widać ją jako kilkadziesiąt zagród rozrzuconych wśród pól. [77](http://igrek.amzp.pl/TK25_2368) Skąd przyjechali osadnicy, żadne ze znanych nam źródeł nie mówi.
 
@@ -424,7 +428,7 @@ W gminie zostało 133 mieszkańców. [56](https://archive.org/details/dlibra.bi
 
 W obszarze dworskim mieszkały 282 osoby. Przypis wylicza kolonię Feldmark Elsenau, 34 domy i 209 osób. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
-W 1910 roku we wsi mieszkało 128 osób, a w obszarze dworskim razem z kolonią 263. Wszyscy podali język niemiecki. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1905 roku na terenie dworu jedna osoba podała język polski, a cztery niemiecki i drugi, którego nie nazwano. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
+W 1910 roku we wsi mieszkało 128 osób, a w obszarze dworskim razem z kolonią 263. Wszyscy podali język niemiecki. [57](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ![Spis z 1910 roku, wieś](assets/g1910.webp)
 
@@ -436,7 +440,7 @@ Obszar dworski, 263 osoby. Wszyscy podali język niemiecki. [57](https://archive
 
 ### Co zostało z dworu
 
-Dwór z resztą ziemi dalej zmieniał właścicieli. W październiku 1902 roku Caminer z Czarnego sprzedał go Rekowowi, właścicielowi cegielni ze Szczecina, za 112 500 marek. Dziesięć lat wcześniej majątek kosztował trzy razy więcej, ale miał też więcej ziemi. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357369/page/n1/mode/1up) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up) Księga adresowa z 1903 roku podaje jeszcze innego właściciela, Gerloffa, i Ernsta Grotha, zarządcę wyznaczonego przez sąd. Takiego zarządcę, zwanego sekwestrem, ustanawiano zwykle przy długach. [55](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Berlińska gazeta podaje więcej. Majątek Hermanna Gerloffa był pod zarządem przymusowym od 3 października 1901 roku, a na 24 marca 1902 roku sąd wyznaczył jego licytację na miejscu, w Olszanowie. Zostało wtedy niespełna 319 hektarów, z tego 95 lasu. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KXHU6QVM33D5HZCJCLS6KPZOREMYU6E6?issuepage=4) Caminer najpewniej kupił dwór na tej licytacji albo krótko po niej. Księga z 1903 roku najpewniej powtarza dane sprzed sprzedaży, bo podaje pełny dawny obszar 968 hektarów. Wylicza za to dokładnie, co było w oborach: 19 koni, 79 sztuk bydła, 332 owce i 72 świnie. [55](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+Dwór z resztą ziemi dalej zmieniał właścicieli. Na początku XX wieku miał go Hermann Gerloff. Od 3 października 1901 roku majątek był pod zarządem przymusowym, a na 24 marca 1902 roku sąd wyznaczył jego licytację na miejscu, w Olszanowie. Zostało wtedy niespełna 319 hektarów, z tego 95 lasu. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KXHU6QVM33D5HZCJCLS6KPZOREMYU6E6?issuepage=4) Na tej licytacji albo krótko po niej dwór kupił najpewniej Caminer z Czarnego. Już w październiku 1902 roku sprzedał go Rekowowi, właścicielowi cegielni ze Szczecina, za 112 500 marek. Dziesięć lat wcześniej majątek kosztował trzy razy więcej, ale miał też więcej ziemi. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357369/page/n1/mode/1up) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up) Księga adresowa z 1903 roku podaje jeszcze Gerloffa i Ernsta Grotha, zarządcę wyznaczonego przez sąd. Takiego zarządcę, zwanego sekwestrem, ustanawiano zwykle przy długach. Księga najpewniej powtarza dane sprzed sprzedaży, bo podaje pełny dawny obszar 968 hektarów. Wylicza za to dokładnie, co było w oborach: 19 koni, 79 sztuk bydła, 332 owce i 72 świnie. [55](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 ![Majątek w księdze adresowej](assets/gab1903.webp)
 
@@ -452,13 +456,11 @@ W 1907 roku właściciel majątku Bettac ożenił się z Margarete Wietholz, 
 
 Kilka wiadomości z gazet i czasopism pokazuje zwykłe dni. W lipcu 1897 roku gazeta ostrzegła mieszkańców Olszanowa i sąsiednich wsi, że artyleria z Czarnego będzie strzelać w ich stronę ostrą amunicją. Strzelanie wyznaczono na poniedziałek 19 lipca, między ósmą a dziesiątą rano. [59](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
-Trzy lata później artyleria miała znowu strzelać. Na 3 i 5 lipca 1900 roku, od siódmej do dziesiątej rano, zapowiedziano ostre strzelanie dwóch pułków. Olszanowo leżało na skraju zagrożonego terenu. Teren miały zamknąć warty. Kto znalazł pocisk, który nie wybuchł, nie mógł go ruszać. Groził wybuchem nawet przy lekkim dotknięciu. Trzeba było go zgłosić. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
-
 10 czerwca 1898 roku dwaj bracia z Olszanowa sprzedali na targu w Człuchowie prosię. Było oswojone, jadło z ręki. Dzień wcześniej zginęło robotnikom Steinke, najpewniej spod Grodziska. Bracia mówili w sądzie, że to jedno z sześciu prosiąt, które sami kupili. Sąd im nie uwierzył. Dostali po trzy tygodnie więzienia. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) Całą historię opowiada [Kronika Krępska](https://adamzorib.github.io/krepsk/#prosie1898).
 
 W grudniu 1899 roku gazeta podała wyniki polowań w okolicy. W Olszanowie padło dwadzieścia zajęcy i jeden lis. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
 
-29 listopada 1906 roku gazeta podała, że nauczyciel Ferdinand Kettlitz z Olszanowa dostał królewskie odznaczenie, Orła Posiadaczy Orderu Domowego Hohenzollernów. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1) Dziesięć dni później ta sama gazeta wymieniła wolne posady. Wśród nich była posada nauczyciela i organisty w Olszanowie. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592522/page/n1) Może to Kettlitz ją zwalniał, ale gazeta tego nie pisze. Uczył tu co najmniej dwanaście lat. W lipcu 1894 roku na zjeździe nauczycieli w Człuchowie mówił o tym, jak uczyć rachunków. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+Na 3 i 5 lipca 1900 roku, od siódmej do dziesiątej rano, zapowiedziano znowu ostre strzelanie, tym razem dwóch pułków artylerii. Olszanowo leżało na skraju zagrożonego terenu. Teren miały zamknąć warty. Kto znalazł pocisk, który nie wybuchł, nie mógł go ruszać. Groził wybuchem nawet przy lekkim dotknięciu. Trzeba było go zgłosić. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 Około 1908 roku, 30 maja, szedł tędy Johann Dietrich Alfken, nauczyciel z Bremy i znawca dzikich pszczół. Od huty przy Bińczu, czyli z dzisiejszej [Biernatki](https://adamzorib.github.io/biernatka/), dotarł do Olszanowa, a wrócił brzegiem jeziora Zinnsee. Notował kwiaty na poboczach i zauważył, że trzmieli prawie nie ma. [60](https://archive.org/details/berichtdeswestp311909west/page/n143/mode/1up)
 
@@ -478,7 +480,7 @@ Około 1900 roku geolog Günther Maas sfotografował pole głazów między Olsz
 
 Najstarsza znana nam fotografia z okolic wsi. Głazy między Olszanowem a Zalesiem. Fot. Günther Maas. [48](https://archive.org/details/jahrbuchderkoyn21koyn/page/n671/mode/1up)
 
-Praca była niebezpieczna. 22 lipca 1914 roku firma z Chojnic rozsadzała w Olszanowie głazy na szosę z [Konarzyn](https://adamzorib.github.io/konarzyny/) do Swornychgaci. Jeden z ładunków wybuchł za wcześnie. Nadzorca Topel, który dawniej miał własną cegielnię, stracił obie ręce i oko. Ranny został też co najmniej jeden robotnik. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069129) Dziesięć dni później Niemcy przystąpiły do wojny.
+Praca była niebezpieczna. 22 lipca 1914 roku firma z Chojnic rozsadzała w Olszanowie głazy na szosę z [Konarzyn](https://adamzorib.github.io/konarzyny/) do Swornychgaci. Jeden z ładunków wybuchł za wcześnie. Nadzorca Topel, który dawniej miał własną cegielnię, stracił obie ręce i oko. Ranny został też co najmniej jeden robotnik. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069129)
 
 ## 1914–1945 · Od list strat do czołgów pod wsią
 
@@ -511,33 +513,29 @@ Gustav Fahr, Reinhold Nitz, Gustav Pries i Ernst Rudnick. „Gefallen” znaczy
 
 Przy kościele stoi kamienny pomnik poległych. Tablicy z nazwiskami dziś na nim nie ma, więc powyższej listy nie można uznać za spis z pomnika. [66](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/Olszanowo-608+484) Drugą pamiątką był dzwon. Ten z 1876 roku oddano w czasie wojny na metal. Nowy odlali na Wielkanoc 1925 roku bracia Ulrich w Apoldzie. Kosztował 685 marek i 70 fenigów, a gospodarze złożyli się na niego według liczby posiadanych mórg. Napis brzmiał: „Gdy dzwonię na przestrogę, wspominajcie swoich poległych synów”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
-### Ośmiu zbiegów i jedna owca
+### Pryszczyca i zbiegowie z obozu
 
-Wojna dotarła do wsi także inaczej. W Czarnem był wielki obóz jeniecki. W maju 1918 roku kowala Handa, który pasł na łące owce, otoczyło ośmiu Rosjan zbiegłych z niewoli. Chcieli zabrać jedną owcę. Gdy kowal jej bronił, dostał kijem po głowie i upadł. W pościgu brało udział także ośmiu żołnierzy z obozu. O wpół do dwunastej w nocy dali za wygraną. Gospodyni z kolonii skradziono ul z pszczołami, który znalazł się potem w lesie. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_121_170417) Gazeta nazwała zbiegów rabusiami. Byli to jednak ludzie, którzy w obcym kraju musieli sami zdobyć jedzenie.
+Na początku lutego 1917 roku w Olszanowie i w sąsiednim [Grodzisku](https://adamzorib.github.io/grodzisko/) stwierdzono pryszczycę. [245](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) To bardzo zaraźliwa choroba krów, świń i owiec. Ile zwierząt zachorowało, gazeta nie napisała.
 
-Rok wcześniej, na początku lutego 1917 roku, w Olszanowie i w sąsiednim [Grodzisku](https://adamzorib.github.io/grodzisko/) stwierdzono pryszczycę. [245](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) To bardzo zaraźliwa choroba krów, świń i owiec. Ile zwierząt zachorowało, gazeta nie napisała.
+W czasie wojny w Czarnem był wielki obóz jeniecki. W maju 1918 roku kowala Handa, który pasł na łące owce, otoczyło ośmiu Rosjan zbiegłych z niewoli. Chcieli zabrać jedną owcę. Gdy kowal jej bronił, dostał kijem po głowie i upadł. W pościgu brało udział także ośmiu żołnierzy z obozu. O wpół do dwunastej w nocy dali za wygraną. Gospodyni z kolonii skradziono ul z pszczołami, który znalazł się potem w lesie. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_121_170417) Gazeta nazwała zbiegów rabusiami.
 
 ### Koniec dworu
 
-Hermann Bettac miał 319 hektarów, tyle samo w 1912 i w 1922 roku. Gospodarką kierował zarządca. W 1891 roku, jeszcze za Löwenthala, był nim F. Siewert, w 1912 roku Kurt Scheffler, a w 1922 roku Theodor Walter. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) W 1923 roku odbyła się ostatnia parcelacja. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) W 1925 roku na papierze istniał jeszcze obszar dworski z 296 mieszkańcami. [68](https://archive.org/details/zpsl-67) 30 września 1928 roku połączono go z gminą. [70](http://www.territorial.de/pommern/schlocha/loosen.htm)
-
-Po 1923 roku zostało w Olszanowie jeszcze trochę dworskiej ziemi na sprzedaż. Berlińska spółka Landbank kupowała majątki i dzieliła je na gospodarstwa. Jeszcze latem 1927 roku miała też ziemię w Olszanowie. W ciągu następnego roku sprzedała resztówkę „Groß-Elsenau”, a „Klein-Elsenau” wciąż czekało na kupca. [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVLVWM5RWPNO3GERVSMSHQAL2MCH3V5Q?issuepage=9) Która z nich należała potem do Hahna, sprawozdanie nie mówi.
-
-Dwór z kawałkiem ziemi miał jednak nadal właściciela. Był nim Willy Hahn, w czasie wojny lotnik. 27 maja 1929 roku zabił go piorun. W czasie burzy pracował w stodole. Stodoła i stajnia spłonęły, a robotnik, który chciał pomóc, został ciężko ranny. [236](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BT6Y7EXCQSLQ5BUDNVZPLZUPUHKYIS4M?issuepage=3) Hahn miał 32 lata. Zawiadomienie o śmierci podpisała matka z Siemianowic na Śląsku. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012489_1929_083)
+Hermann Bettac miał 319 hektarów, tyle samo w 1912 i w 1922 roku. Gospodarką kierował zarządca. W 1912 roku był nim Kurt Scheffler, a w 1922 roku Theodor Walter. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) W 1923 roku odbyła się ostatnia parcelacja. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) W 1925 roku na papierze istniał jeszcze obszar dworski z 296 mieszkańcami. [68](https://archive.org/details/zpsl-67) 30 września 1928 roku połączono go z gminą. [70](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
 ![Dwór tuż przed likwidacją](assets/zpsl1927.webp)
 
 Ostatni wykaz obszarów dworskich, nr 15 Elsenau, 296 mieszkańców. [68](https://archive.org/details/zpsl-67)
 
-Powstała jedna wieś o obszarze 1260,6 hektara. Miała trzy przysiółki: młyn, kolonię i Gertzberg. Na tym terenie spis z 1925 roku naliczył 468 osób i 96 gospodarstw domowych. [71](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) Na jej polach gospodarowało 58 rolników, z czego 36 miało od dziesięciu do dwudziestu hektarów. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Z wsi podzielonej między dwór i chłopów zrobiła się wieś średnich gospodarstw.
-
-W grudniu 1932 roku o Olszanowie napisała gazeta z Bydgoszczy. Podczas popisów strzeleckich zginął dziewięcioletni syn miejscowego stelmacha, czyli rzemieślnika od wozów. [190](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74346444)
-
-Wieś miała też strzelnicę. Mapa z lat 1934–1935 pokazuje ją u stóp skarpy, około 350 metrów na południe od folwarku. Tor miał mniej więcej 130 metrów długości. Obok stoi podpis „Schießst.”, skrót od *Schießstand*. Kto tam ćwiczył, mapa nie mówi. Podobna strzelnica była [pod Łożą](https://adamzorib.github.io/loza/#mapa). [77](http://igrek.amzp.pl/TK25_2368)
+Powstała jedna wieś o obszarze 1260,6 hektara. Miała trzy przysiółki: młyn, kolonię i Gertzberg, dzisiejszy Garsk. Na tym terenie spis z 1925 roku naliczył 468 osób i 96 gospodarstw domowych. [71](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) Na jej polach gospodarowało 58 rolników, z czego 36 miało od dziesięciu do dwudziestu hektarów. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
 ![Po połączeniu wsi z dworem](assets/lex1930.webp)
 
 Jedna gmina, 1260,6 hektara i cztery osady. [71](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+Po 1923 roku zostało w Olszanowie jeszcze trochę dworskiej ziemi na sprzedaż. Berlińska spółka Landbank kupowała majątki i dzieliła je na gospodarstwa. Jeszcze latem 1927 roku miała też ziemię w Olszanowie. W ciągu następnego roku sprzedała resztówkę „Groß-Elsenau”, a „Klein-Elsenau” wciąż czekało na kupca. [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVLVWM5RWPNO3GERVSMSHQAL2MCH3V5Q?issuepage=9)
+
+Dwór z kawałkiem ziemi miał jednak nadal właściciela. Był nim Willy Hahn, w czasie wojny lotnik. Którą z tych dwóch części kupił, sprawozdanie spółki nie mówi. 27 maja 1929 roku zabił go piorun. W czasie burzy pracował w stodole. Stodoła i stajnia spłonęły, a robotnik, który chciał pomóc, został ciężko ranny. [236](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BT6Y7EXCQSLQ5BUDNVZPLZUPUHKYIS4M?issuepage=3) Hahn miał 32 lata. Zawiadomienie o śmierci podpisała matka z Siemianowic na Śląsku. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012489_1929_083)
 
 ### Rysownik nad jeziorem, 1925
 
@@ -558,6 +556,12 @@ W lipcu 1925 roku gazeta „Der Rottumbote” wydrukowała artykuł o prowincj
 ![Szkoła w liczbach](assets/szk1927.webp)
 
 Dwie klasy i 75 dzieci 1 maja 1927 roku. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+### Strzelnica koło folwarku
+
+W grudniu 1932 roku o Olszanowie napisała gazeta z Bydgoszczy. Podczas popisów strzeleckich zginął dziewięcioletni syn miejscowego stelmacha, czyli rzemieślnika od wozów. [190](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74346444)
+
+Wieś miała własną strzelnicę. Mapa z lat 1934–1935 pokazuje ją u stóp skarpy, około 350 metrów na południe od folwarku. Tor miał mniej więcej 130 metrów długości. Obok stoi podpis „Schießst.”, skrót od *Schießstand*. Kto tam ćwiczył, mapa nie mówi. Podobna strzelnica była [pod Łożą](https://adamzorib.github.io/loza/#mapa). [77](http://igrek.amzp.pl/TK25_2368)
 
 ### Dęby, mury i głaz pod ochroną
 
@@ -581,11 +585,11 @@ Numery 25, 26, 28 i 29 z listy powiatowej: drzewa przy kościele, dąb nad str
 
 13 czerwca starosta podpisał trzecie zarządzenie. Dotyczyło jezior Krępsko i Szczytno oraz kilku mniejszych na wschód od wsi. Obejmowało też osadę Gertzberg, która należała do Olszanowa. Zakazy były podobne. Doszły do nich wysypywanie gruzu i zawieszanie napisów. [74](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=194)
 
-Zarządzenie wydał urząd państwa Hitlera, na podstawie ustawy z 1935 roku. Sama lista jest jednak cennym spisem tego, co wtedy we wsi stało i rosło. Głaz zachował się do dziś. [153](https://www.polskawliczbach.pl/wies_Olszanowo)
+Podstawą zarządzeń była ustawa państwa Hitlera z 1935 roku. Głaz z kwietniowej listy zachował się do dziś. [153](https://www.polskawliczbach.pl/wies_Olszanowo)
 
-### Sześć telefonów
+### Kasa i sześć telefonów
 
-Tuż przed wojną wieś miała własną kasę oszczędności i pożyczek. Była to spółdzielnia, więc należała do swoich członków. Statut takiej kasy spisano w Olszanowie 21 marca 1925 roku. Miała też wspólnie kupować to, czego gospodarze potrzebowali, i sprzedawać ich plony. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CWJSW7GADXWB6A4CCRI7M7CSFI5QEMGK?issuepage=29) To najpewniej ta sama kasa. W 1939 roku podobne działały też w Gwieździnie, Rzeczenicy, Krępsku, Domisławiu i Czarnem. [33](https://archive.org/details/PommerschesAdressbuecher)
+21 marca 1925 roku spisano w Olszanowie statut kasy oszczędności i pożyczek. Była to spółdzielnia, więc należała do swoich członków. Miała też wspólnie kupować to, czego gospodarze potrzebowali, i sprzedawać ich plony. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CWJSW7GADXWB6A4CCRI7M7CSFI5QEMGK?issuepage=29) Najpewniej ta sama kasa działała jeszcze tuż przed wojną. W 1939 roku podobne były też w Gwieździnie, Rzeczenicy, Krępsku, Domisławiu i Czarnem. [33](https://archive.org/details/PommerschesAdressbuecher)
 
 W 1942 roku w Olszanowie było sześć telefonów. Mieli je burmistrz Ernst Manthey, nauczyciel Willi Bleck, parafia ewangelicka, kasa oszczędnościowo-pożyczkowa, Wilhelm Becker i Arnold Rix. Przy nazwisku Beckera książka podaje funkcję „Ortsbauernführer”. Tak nazywano wiejskiego przedstawiciela hitlerowskiej organizacji rolniczej. [76](https://archive.org/details/rtb-1-aach-berlichingen) Manthey był też właścicielem jednego z chronionych murów. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166)
 
@@ -603,7 +607,7 @@ Ofensywa ruszyła 24 lutego. Nocą na 25 lutego jeden z pułków Chudałowa, 24
 
 25 lutego o jedenastej ruszyły czołgi 3. Gwardyjskiego Korpusu Pancernego. Już o czternastej ich czoło stało na linii Olszanowo – majątek Biernatka. Tak podaje studium sztabowe z 1960 roku. [78](http://militera.lib.ru/h/zavialov_kalyadin/04.html) To samo pisze w pamiętnikach marszałek Rokossowski. [79](http://militera.lib.ru/memo/russian/rokossovsky/23.html) Przez Olszanowo na Międzybórz szła 3. Gwardyjska Brygada Pancerna. Wieczorem jej czołówka była już pod Białym Borem. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kompania starszego lejtnanta Borysa Dmitrijewskiego walczyła „na południe od jeziora Elsenau”, a jego czołg miał zniszczyć tam cztery działa. Dmitrijewski zginął dwa tygodnie później. [81](https://warheroes.ru/hero/hero.asp?Hero_id=3117)
 
-W Olszanowie mieścił się wtedy sztab dywizji SS „Charlemagne”. [85](https://search.worldcat.org/search?q=Le+Tissier+SS-Charlemagne+2010) Służyli w niej Francuzi, którzy stanęli po stronie hitlerowskich Niemiec. Opisy walk pisane przez jej weteranów i miłośników są pełne wielkich liczb i nie podają źródeł, dlatego ich nie powtarzamy.
+W Olszanowie mieścił się wtedy sztab dywizji SS „Charlemagne”. [85](https://search.worldcat.org/search?q=Le+Tissier+SS-Charlemagne+2010) Służyli w niej Francuzi, którzy stanęli po stronie hitlerowskich Niemiec.
 
 *Kiedy zajęto Olszanowo? Co mówią źródła*
 
@@ -622,6 +626,12 @@ Najlepiej potwierdzony jest 25 lutego. Jak wyglądał ten dzień dla mieszkańc�
 
 Po wojnie Niemcy musieli odejść, a do ich domów wprowadziły się polskie rodziny. Kościół, szkoła i układ wsi zostały. Nazwę trzeba było wymyślić na nowo.
 
+### Partyzanci „Łupaszki” w maju 1946 roku
+
+21 maja 1946 roku od strony Bobolic nadjechali partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Z Bobolic zabrali dwóch ludzi z placówki Urzędu Bezpieczeństwa. Zatrzymali się na krótko między Olszanowem a [Bińczem](https://adamzorib.github.io/bincze/#maj46). Tam z rozkazu podporucznika Zdzisława Badochy „Żelaznego” obu rozstrzelano. Przy ciałach zostawiono kartkę z wyrokiem. [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+Partyzanci uznali ich za zdrajców. Jedne źródła nazywają zabitych referentami, inne wartownikami. Oddział pojechał potem do [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946). [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) W którym dokładnie miejscu to się stało, nie wiemy.
+
 ### Od Elsenau do Olszanowa
 
 Niemiecką nazwę dawni polscy autorzy spolszczali na Elżanowo. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) W 1920 roku taka nazwa trafiła na polską mapę wojskową Pomorza. W skorowidzu do niej są obok Elznowo i Elzanowo. [32](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) Po wojnie wybrano Olszanowo, ale nie od razu. 15 marca 1947 roku w urzędowym wykazie stoi jeszcze „Elsanowo”. [205](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Najstarszy znany nam polski druk z tą nazwą pochodzi z 28 kwietnia 1947 roku. Jest w nim pomyłka. Przy Olszanowie wpisano niemieckie Eisenhammer, a przy [Rudnikach](https://adamzorib.github.io/rudniki/#numer118a) Elsenau, choć powinno być odwrotnie. [88](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Rozporządzenie z 1 lipca 1947 roku ustaliło nazwę dla całego kraju, już bez błędu. [89](https://eli.gov.pl/api/acts/MP/1947/719/text/I/M19470719.pdf#page=3)
@@ -634,25 +644,15 @@ Kwiecień 1947 roku. Niemieckie nazwy w dwóch wierszach zamieniono miejscami.
 
 Monitor Polski z sierpnia 1947 roku. Olszanowo, powiat człuchowski, dawniej Elsenau. [89](https://eli.gov.pl/api/acts/MP/1947/719/text/I/M19470719.pdf#page=3)
 
-Dawny Gertzberg nazwano najpierw Górami Elżanowskimi. W 1948 roku zapisano go jako majątek w gromadzie Olszanowo. [91](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) Nazwę Garsk ustalono urzędowo w grudniu 1949 roku. Tym samym zarządzeniem dawny młyn, Elsenauer Mühle, nazwano Kłóbką. [212](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) W „Słowniku geograficznym” z 1881 roku to jeszcze Elzanowski młyn. Stał nad małą strugą, tuż przed jej ujściem do jeziora Krępsko. W książce z 1868 roku ma siedem budynków i 14 mieszkańców. [157](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowski_m%C5%82yn) Po wojnie młyn przejęło państwo. Wykaz z marca 1947 roku nazywa go po niemiecku wodnym, a po polsku elektrycznym. Jako dawnego właściciela podaje Gerstmanna. [205](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+Dawny Gertzberg nazwano najpierw Górami Elżanowskimi. W 1948 roku zapisano go jako majątek w gromadzie Olszanowo. [91](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) Nazwę Garsk ustalono urzędowo w grudniu 1949 roku. Tym samym zarządzeniem dawny młyn, Elsenauer Mühle, nazwano Kłóbką. [212](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) W „Słowniku geograficznym” z 1881 roku to jeszcze Elzanowski młyn. Stał nad małą strugą, tuż przed jej ujściem do jeziora Krępsko. [157](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowski_m%C5%82yn) Po wojnie młyn przejęło państwo. Wykaz z marca 1947 roku nazywa go po niemiecku wodnym, a po polsku elektrycznym. Jako dawnego właściciela podaje Gerstmanna. [205](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 ![Gromada numer sześć](assets/gromada48.webp)
 
 Obok wsi zapisano Góry Elżanowskie, dawny Gertzberg. [91](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up)
 
-W czerwcu 1971 roku przez Garsk poprowadzono trasę pieszej wycieczki wokół jezior. Autorka zapisała stare drewniane chaty, często pod strzechą. Za wsią widziała ziemne wały i pomyślała, że to może resztki grodu. [119](https://bibliotekacyfrowa.eu/Content/71033/PDF/77257-0001.pdf#page=5)
-
-### Między Olszanowem a Bińczem
-
-21 maja 1946 roku od strony Bobolic nadjechali partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Z Bobolic zabrali dwóch ludzi z placówki Urzędu Bezpieczeństwa. Zatrzymali się na krótko między Olszanowem a [Bińczem](https://adamzorib.github.io/bincze/#maj46). Tam z rozkazu podporucznika Zdzisława Badochy „Żelaznego” obu rozstrzelano. Przy ciałach zostawiono kartkę z wyrokiem. [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
-
-Partyzanci uznali ich za zdrajców. Jedne źródła nazywają zabitych referentami, inne wartownikami. Oddział pojechał potem do [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946). [218](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) W którym dokładnie miejscu to się stało, nie wiemy.
-
 ### Dziewięćdziesiąt pięć rodzin
 
 14 września 1947 roku starostwo policzyło rodziny w całym powiecie. W Olszanowie były 84 rodziny polskie. W gminie Łoża więcej miała ich tylko Biskupnica. Mieszkało tu także jedenaście rodzin ukraińskich, które wojsko przymusowo wysiedliło z południowo-wschodniej Polski w akcji „Wisła”. [90](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) Imion i nazwisk tabela nie podaje. Skąd przyjechała większość polskich osadników, nie wiemy. Majątek podzielono po wojnie między gospodarzy. [191](http://web.archive.org/web/20250611222333/http://www.rzeczenica.pl/asp/pliki/pobierz/plan_olszanowo.pdf)
-
-Nowe władze układały też codzienne sprawy. Latem 1947 roku wojewoda podzielił powiat na cztery okręgi kominiarskie. Olszanowo przydzielono do drugiego, razem z Łożą, Wyczechami, Raciniewem i miastami Debrzno i [Lędyczek](https://adamzorib.github.io/ledyczek/). [44](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
 
 ![Rodziny we wrześniu 1947 roku](assets/wisla47.webp)
 
@@ -662,35 +662,39 @@ Drogę jednego z osadników znamy z jego własnej opowieści. Adam Kumiszcza u
 
 Inny osadnik z Wileńszczyzny mieszkał w Olszanowie z bratem i prowadził gospodarstwo. Miał 28 lat i chciał założyć rodzinę. Kolega powiedział mu, że zna odpowiednią pannę, i pojechali razem do Polnicy. Ona też pochodziła z Wileńszczyzny. Narzeczeństwo trwało od 6 stycznia do 1 kwietnia 1951 roku. Po ślubie młodzi zamieszkali w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#gmina). Opowiedzieli o tym gazecie po pięćdziesięciu latach. [246](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
 
+W pierwszych dniach sierpnia 1952 roku w Olszanowie założono spółdzielnię produkcyjną. Gospodarze mieli w niej łączyć ziemię i pracować razem. W całym województwie powstało wtedy dziewięć takich spółdzielni, a w powiecie człuchowskim druga była w Białej. [116](https://bibliotekacyfrowa.eu/Content/66706/PDF/72719.pdf#page=6) Jak długo działała, nie wiemy.
+
 ### Pod czyim urzędem
 
 Olszanowo kilka razy zmieniało przynależność. Najpierw należało do gminy Łoża, której urząd mieścił się w Biskupnicy. [91](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) W 1954 roku razem z Biernatką znalazło się w gromadzie Bińcze. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Z końcem 1959 roku drogi wsi się rozeszły. Biernatkę przyłączono do Wyczech, a Olszanowo do Rzeczenicy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977/page/n1/mode/1up) Od 1973 roku jest sołectwem w gminie Rzeczenica. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) Do sołectwa należą też Garsk i Grodzisko. [198](https://edziennik.gdansk.uw.gov.pl/eli/POL_WOJ_PM/2022/2901/ogl/pol/pdf#page=14)
 
-W pierwszych dniach sierpnia 1952 roku w Olszanowie założono spółdzielnię produkcyjną. Gospodarze mieli w niej łączyć ziemię i pracować razem. W całym województwie powstało wtedy dziewięć takich spółdzielni, a w powiecie człuchowskim druga była w Białej. [116](https://bibliotekacyfrowa.eu/Content/66706/PDF/72719.pdf#page=6) Jak długo działała, nie wiemy.
+Latem 1947 roku wojewoda podzielił powiat na cztery okręgi kominiarskie. Olszanowo przydzielono do drugiego, razem z Łożą, Wyczechami, Raciniewem i miastami Debrzno i [Lędyczek](https://adamzorib.github.io/ledyczek/). [44](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
 
-Grodzisko było dawniej osobnym majątkiem i nazywało się Rittersberg. W 1648 roku szlachcic Żychcki płacił stąd podatek od dwóch włók i trzech ogrodników. W 1858 roku właścicielem był Demiński. W 1885 roku majątek miał 636 hektarów, dziesięć domów i 112 mieszkańców. W tym samym roku kupił go Oskar Julius von Livonius z Chojnic. Zapłacił 126 tysięcy marek. [158](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/643) W 1895 roku mieszkało tu 108 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dzwon był mały i stary. Odlał go w 1778 roku Ernst Friedrich Koch ze Szczecinka. Ważył około 60 kilogramów, wisiał w osobnej dzwonnicy i miał niemiecki napis: „Bogu jedynemu chwała”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
-
-Przed drugą wojną Grodzisko z osadą Adlig Hütten miało 635 hektarów, 86 mieszkańców i siedemnaście gospodarstw domowych. Trzy czwarte ziemi należało do dwóch majątków. Obok nich gospodarowało pięciu rolników. Pagórki wokół wsi nazywano Rittersberger Höhen, czyli Wzgórzami Grodziskimi. Najwyższy, o wysokości 223 metrów, to Turmberg, po polsku Wieżowa Góra. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Przez wieś prowadzi [trasa z Gwieździna do Bińcza](https://adamzorib.github.io/czarne/trasa.html).
+W sąsiedniej Rzeczenicy urząd gminy zakładał wiosną 1945 roku Jan Grugiel. Opowiada o tym [Kronika Rzeczenicy](https://adamzorib.github.io/rzeczenica/#grugiel). [197](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=135)
 
 W niedzielę 13 stycznia 2002 roku w gminie Rzeczenica głosowano nad odwołaniem rady. W Olszanowie do urny poszła jedna osoba. W sąsiednim Gwieździnie frekwencja była bardzo wysoka. W całej gminie głosów było za mało i rada została. [150](https://bibliotekacyfrowa.eu/Content/67379/PDF/74110.pdf#page=1)
 
-Jak wyglądały początki urzędu w sąsiedniej Rzeczenicy, opowiedział Jan Grugiel. Wiosną 1945 roku przyjechał tam na rowerze z nowym wójtem. Dostali pusty dom z jednym bufetem. Wójt po nieudanej prośbie o krowę wrócił do Człuchowa, a Grugiel został z urzędem sam. [197](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=135) Olszanowa w tym wspomnieniu nie ma, ale początki w okolicznych wsiach musiały być podobne.
+### Grodzisko, dawny Rittersberg
+
+Grodzisko było dawniej osobnym majątkiem i nazywało się Rittersberg. W 1648 roku szlachcic Żychcki płacił stąd podatek od dwóch włók i trzech ogrodników. W 1858 roku właścicielem był Demiński. W 1885 roku majątek miał 636 hektarów, dziesięć domów i 112 mieszkańców. W tym samym roku kupił go Oskar Julius von Livonius z Chojnic. Zapłacił 126 tysięcy marek. [158](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/643) W 1895 roku mieszkało tu 108 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dzwon kościoła w Grodzisku był mały i stary. Odlał go w 1778 roku Ernst Friedrich Koch ze Szczecinka. Ważył około 60 kilogramów, wisiał w osobnej dzwonnicy i miał niemiecki napis: „Bogu jedynemu chwała”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
+
+Przed drugą wojną Grodzisko z osadą Adlig Hütten miało 635 hektarów, 86 mieszkańców i siedemnaście gospodarstw domowych. Trzy czwarte ziemi należało do dwóch majątków. Obok nich gospodarowało pięciu rolników. Pagórki wokół wsi nazywano Rittersberger Höhen, czyli Wzgórzami Grodziskimi. Najwyższy, o wysokości 223 metrów, to Turmberg, po polsku Wieżowa Góra. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Przez wieś prowadzi [trasa z Gwieździna do Bińcza](https://adamzorib.github.io/czarne/trasa.html).
 
 ### Święty Franciszek
 
-Dawny kościół ewangelicki przejęli katolicy. Poświęcono go 27 kwietnia 1947 roku. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Wiosną 1949 roku opiekę nad wsią powierzono dodatkowo księdzu Franciszkowi Giecołdowi, misjonarzowi Świętej Rodziny. Po wojnie pola ścian otynkowano, a na stare belki nabito deski. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Ciemne pasy na zdjęciach z lat osiemdziesiątych to więc najpewniej właśnie te deski. Prawdziwy szkielet kryje się pod nimi. [99](http://bibliotekacyfrowa.eu/dlibra/publication/edition/80675)
+Dawny kościół ewangelicki przejęli katolicy. Poświęcono go 27 kwietnia 1947 roku. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Wiosną 1949 roku opiekę nad wsią powierzono dodatkowo księdzu Franciszkowi Giecołdowi, misjonarzowi Świętej Rodziny. Po wojnie pola ścian otynkowano, a na stare belki nabito deski. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Ciemne pasy na zdjęciach z lat osiemdziesiątych to więc najpewniej właśnie te deski. Prawdziwy szkielet kryje się pod nimi. [99](http://bibliotekacyfrowa.eu/dlibra/publication/edition/80675) Od 5 kwietnia 1960 roku budynek jest w rejestrze zabytków pod numerem A-175. [98](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf#page=14)
 
 ![Kościół w 1986 roku](assets/kosciol86.webp)
 
 Slajd Elżbiety Szalewskiej, Bałtycka Biblioteka Cyfrowa, licencja CC BY-NC 4.0. [99](http://bibliotekacyfrowa.eu/dlibra/publication/edition/80675)
 
-W 1982 roku naprawiano ołtarz. Cztery lata później w kościele wybuchł pożar. Nadpalił ołtarz i część podłogi, a od żaru popękały szyby. Remont zrobiono od razu, we wrześniu i październiku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Zakrystię dobudowano rok wcześniej. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) W 2009 roku zapowiedziano odnowienie ambony z pieniędzy unijnych. [192](http://bibliotekacyfrowa.eu/Content/82420/89579.pdf#page=6) Czy i kiedy to zrobiono, nie ustaliliśmy. W latach 2024–2025 wyremontowano wieżę. Te prace kosztowały ponad 155 tysięcy złotych. [200](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/648/zarzadzenie-35-2026-2026-03-30.pdf#page=95) Na trawniku przy kościele stoi drewniana figura świętego Franciszka pod daszkiem z dachówek. [196](https://www.williamremus.com/genes/WPrussia/Elsenau/home.htm) Od 5 kwietnia 1960 roku budynek jest w rejestrze zabytków pod numerem A-175. [98](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf#page=14) Kościół należy do parafii w Gwieździnie, a odpust przypada 4 października. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf)
+W 1982 roku naprawiano ołtarz. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) W 1985 roku dobudowano zakrystię. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Rok później w kościele wybuchł pożar. Nadpalił ołtarz i część podłogi, a od żaru popękały szyby. Remont zrobiono od razu, we wrześniu i październiku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Na trawniku przy kościele stoi drewniana figura świętego Franciszka pod daszkiem z dachówek. [196](https://www.williamremus.com/genes/WPrussia/Elsenau/home.htm) Kościół należy do parafii w Gwieździnie, a odpust przypada 4 października. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf)
 
 ![Rok po pożarze i remoncie](assets/kosciol87.webp)
 
 Slajd Elżbiety Szalewskiej z 1987 roku, licencja CC BY-NC 4.0. [99](http://bibliotekacyfrowa.eu/dlibra/publication/edition/80675)
 
-Pieniądze z Unii miały pójść na jedenaście kościołów w powiecie. Sprawa utknęła, bo izba rachunkowa nie zgadzała się, żeby gminy płaciły za remont cudzych budynków. W czerwcu 2010 roku Naczelny Sąd Administracyjny przyznał rację gminom. [147](https://bibliotekacyfrowa.eu/Content/82631/89626.pdf#page=3) Prace konserwatorskie w Olszanowie zapowiedziano na lata 2011–2012. [149](https://bibliotekacyfrowa.eu/Content/82642/89812.pdf#page=11)
+W 2009 roku zapowiedziano odnowienie ambony z pieniędzy unijnych. [192](http://bibliotekacyfrowa.eu/Content/82420/89579.pdf#page=6) Te pieniądze miały pójść na jedenaście kościołów w powiecie. Sprawa utknęła, bo izba rachunkowa nie zgadzała się, żeby gminy płaciły za remont cudzych budynków. W czerwcu 2010 roku Naczelny Sąd Administracyjny przyznał rację gminom. [147](https://bibliotekacyfrowa.eu/Content/82631/89626.pdf#page=3) Prace konserwatorskie w Olszanowie zapowiedziano na lata 2011–2012. [149](https://bibliotekacyfrowa.eu/Content/82642/89812.pdf#page=11) Czy i kiedy je zrobiono, nie ustaliliśmy. W latach 2024–2025 wyremontowano wieżę. Te prace kosztowały ponad 155 tysięcy złotych. [200](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/648/zarzadzenie-35-2026-2026-03-30.pdf#page=95)
 
 ### Dwa stare cmentarze
 
@@ -734,23 +738,25 @@ Reporter zapisał też zacieki na ścianach szkoły. Większego remontu nigdy ni
 
 Gazeta zaokrągliła liczbę mieszkańców. Według gminnego planu odnowy było ich w 1970 roku 278. [191](http://web.archive.org/web/20250611222333/http://www.rzeczenica.pl/asp/pliki/pobierz/plan_olszanowo.pdf)
 
-Ziemia była tu uboga. Olszanowo miało w 1970 roku 461 hektarów pól. Klasy III ani IVa nie znaleziono nigdzie. Najlepsze kawałki miały klasę IVb, razem 79 hektarów. Reszta, osiem hektarów z każdych dziesięciu, to klasy V i VI. Rolnicy uprawiali 262 hektary. [34](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Pasuje do tego opis z 1890 roku. O dwudziestu hektarach, z których żył tutejszy pastor, Harnoch napisał jednym słowem: zła ziemia. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
+Ziemia była tu uboga. Olszanowo miało w 1970 roku 461 hektarów pól. Klasy III ani IVa nie znaleziono nigdzie. Najlepsze kawałki miały klasę IVb, razem 79 hektarów. Reszta, osiem hektarów z każdych dziesięciu, to klasy V i VI. Rolnicy uprawiali 262 hektary. [34](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Już w 1890 roku Harnoch nazwał złą ziemię tutejszego pastora. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
 
 Wody w kranie prawie nikt nie miał. W całej gromadzie Rzeczenica, do której należało Olszanowo, spisano 598 mieszkań. Bieżącą wodę miało 26, a ustęp spłukiwany 19. Na pięć szkół przypadało 689 uczniów i 34 nauczycieli. [34](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
+W marcu 1971 roku drużyna olszanowskiej szkoły grała w powiatowych mistrzostwach szkół podstawowych w tenisie stołowym. [118](https://bibliotekacyfrowa.eu/Content/70818/PDF/77166-0001.pdf#page=6)
+
+W czerwcu 1971 roku przez Garsk poprowadzono trasę pieszej wycieczki wokół jezior. Autorka zapisała stare drewniane chaty, często pod strzechą. Za wsią widziała ziemne wały i pomyślała, że to może resztki grodu. [119](https://bibliotekacyfrowa.eu/Content/71033/PDF/77257-0001.pdf#page=5)
+
 Z rolnictwem bywało różnie. Latem 1967 roku zespół z Olszanowa skreślono z wojewódzkiego konkursu na najlepiej zadbane łąki, razem z zespołami z Biskupnicy i Grodziska. Powodem były zaniedbania w pracach. [115](https://bibliotekacyfrowa.eu/Content/66702/PDF/72715.pdf#page=3) Byli też gospodarze, których stawiano za wzór. We wrześniu 1972 roku rolnik Jan Borysewicz z Olszanowa dostał Złoty Krzyż Zasługi. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71995)
 
-W kwietniu tego samego roku gazeta opisała spór o sześćdziesiąt arów państwowej ziemi w Olszanowie. Wiosną 1971 roku wiejska komisja przeznaczyła je jednemu rolnikowi. W sierpniu o tę samą działkę poprosił ktoś inny. Urząd nie odmówił mu ziemi, ale jesienią zaproponował inny kawałek, na skraju wsi. Skarga trafiła do redakcji. Dziennikarz przyznał, że żal jest uzasadniony. Umowę z pierwszym rolnikiem podpisano dopiero jesienią, więc komisja mogła jeszcze zmienić zdanie. Nie zgodził się jednak, że państwowa ziemia ma być zapomogą dla słabszych gospodarstw. W województwie dzierżawiło ją wtedy ponad 32 tysiące ludzi, średnio najwyżej po dwa hektary. Jak skończyła się ta sprawa, nie wiemy. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71687)
+W kwietniu 1972 roku gazeta opisała spór o sześćdziesiąt arów państwowej ziemi w Olszanowie. Wiosną 1971 roku wiejska komisja przeznaczyła je jednemu rolnikowi. W sierpniu o tę samą działkę poprosił ktoś inny. Urząd nie odmówił mu ziemi, ale jesienią zaproponował inny kawałek, na skraju wsi. Skarga trafiła do redakcji. Dziennikarz przyznał, że żal jest uzasadniony. Umowę z pierwszym rolnikiem podpisano dopiero jesienią, więc komisja mogła jeszcze zmienić zdanie. Nie zgodził się jednak, że państwowa ziemia ma być zapomogą dla słabszych gospodarstw. W województwie dzierżawiło ją wtedy ponad 32 tysiące ludzi, średnio najwyżej po dwa hektary. Jak skończyła się ta sprawa, nie wiemy. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71687)
 
 W latach osiemdziesiątych mleczarnia z Debrzna otworzyła we wsi punkt skupu mleka. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3460)
 
-Życie wsi nadal skupiało się w szkole. W marcu 1971 roku jej drużyna grała w powiatowych mistrzostwach szkół podstawowych w tenisie stołowym. [118](https://bibliotekacyfrowa.eu/Content/70818/PDF/77166-0001.pdf#page=6)
-
 Biblioteka przetrwała dłużej niż sama szkoła. Na początku 1989 roku punkt biblioteczny miał 250 tomów, więcej niż w większości wsi gminy. Prowadziła go Mariola Dudek. W całej gminie najchętniej czytano Kraszewskiego, Dumasa, Bunscha i Nienackiego. [121](https://bibliotekacyfrowa.eu/Content/3909/Image001.pdf#page=8)
 
-### Szkoda szkoły
+### Koniec szkoły i świetlica
 
-Według gminnego planu odnowy wsi izbę szkolną zniszczył w 1945 roku pocisk, a po roku ją odremontowano. [191](http://web.archive.org/web/20250611222333/http://www.rzeczenica.pl/asp/pliki/pobierz/plan_olszanowo.pdf) Na początku 1949 roku Olszanowo figuruje w wykazie trzyletnich szkół przysposobienia rolniczego. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) W 1966 roku uczyło w niej co najmniej troje nauczycieli. [113](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7) Szkoła podstawowa miała najpierw osiem klas, później tylko cztery najmłodsze, a w końcu została bez uczniów. W lipcu 1992 roku tygodnik „Zbliżenia” napisał, że dzieci dojeżdżały dziewięć kilometrów do Gwieździna, a w „pięknym, chociaż niszczejącym budynku” został punkt biblioteczny i kilka mieszkań. [102](http://bibliotekacyfrowa.eu/Content/2331/Image001.pdf#page=4)
+Według gminnego planu odnowy wsi izbę szkolną zniszczył w 1945 roku pocisk, a po roku ją odremontowano. [191](http://web.archive.org/web/20250611222333/http://www.rzeczenica.pl/asp/pliki/pobierz/plan_olszanowo.pdf) Na początku 1949 roku Olszanowo figuruje w wykazie trzyletnich szkół przysposobienia rolniczego. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) W 1966 roku w olszanowskiej szkole uczyło co najmniej troje nauczycieli. [113](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7) Szkoła podstawowa miała najpierw osiem klas, później tylko cztery najmłodsze, a w końcu została bez uczniów. W lipcu 1992 roku tygodnik „Zbliżenia” napisał, że dzieci dojeżdżały dziewięć kilometrów do Gwieździna, a w „pięknym, chociaż niszczejącym budynku” został punkt biblioteczny i kilka mieszkań. [102](http://bibliotekacyfrowa.eu/Content/2331/Image001.pdf#page=4)
 
 ![„Szkoda dzieci, szkoda szkoły!”](assets/szkola92.webp)
 
@@ -760,19 +766,17 @@ Notatka z tygodnika Zbliżenia, 16 lipca 1992 roku. [102](http://bibliotekacyf
 
 Zdjęcie VManteuffel, Wikimedia Commons, licencja CC BY-SA 4.0. [100](https://commons.wikimedia.org/wiki/Category:Olszanowo)
 
-Do Gwieździna woził je autobus PKS. W marcu 1986 roku uczniowie podziękowali w gazecie kierowcom z Człuchowa: Marianowi Kieliszkowi, Kazimierzowi Piesikowi, Sławomirowi Tytańcowi i Władysławowi Grysie. Napisali, że kierowcy nigdy się nie spóźnili i pomagali każdemu dziecku. [120](https://bibliotekacyfrowa.eu/Content/3571/Image001.pdf#page=11)
+Dzieci z Olszanowa woził do Gwieździna autobus PKS. W marcu 1986 roku uczniowie podziękowali w gazecie kierowcom z Człuchowa: Marianowi Kieliszkowi, Kazimierzowi Piesikowi, Sławomirowi Tytańcowi i Władysławowi Grysie. Napisali, że kierowcy nigdy się nie spóźnili i pomagali każdemu dziecku. [120](https://bibliotekacyfrowa.eu/Content/3571/Image001.pdf#page=11)
 
-Kiedy dokładnie szkołę zamknięto? Sekretarz gminy powiedział w 2008 roku, że na przełomie lat sześćdziesiątych i siedemdziesiątych. [151](http://bibliotekacyfrowa.eu/Content/82580/89878.pdf#page=6) Mówił z pamięci, a gazety pokazują, że trwało to trochę dłużej. W lutym 1970 roku i w marcu 1971 roku szkoła jeszcze działała. [117](https://bibliotekacyfrowa.eu/Content/70237/PDF/75036.pdf#page=3) [118](https://bibliotekacyfrowa.eu/Content/70818/PDF/77166-0001.pdf#page=6) Dokumentu o zamknięciu nie znaleźliśmy. Budynek dostał jednak drugie życie. Jesienią 2008 roku gmina odnawiała w nim dwie sale świetlicy, co miało kosztować 30 tysięcy złotych. [151](http://bibliotekacyfrowa.eu/Content/82580/89878.pdf#page=6) Następnego lata przyszły pieniądze z Unii. Na świetlice w Olszanowie i [Międzyborzu](https://adamzorib.github.io/miedzyborz/) gmina dostała 353 tysiące złotych, a oba remonty z wyposażeniem miały kosztować 574 tysiące. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) Latem 2010 roku studenci wolontariusze prowadzili półkolonie dla dzieci z Olszanowa i dwóch innych wsi gminy. [152](http://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) W świetlicy działał zespół taneczny „Sweet” i nowe koło gospodyń. [193](http://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=6) W sierpniu 2009 roku Olszanowo gościło turniej sołectw. Rywalizowało pięć drużyn, między innymi w rzucie wałkiem do sołtysa. [204](http://bibliotekacyfrowa.eu/Content/82452/89582.pdf#page=6)
+Kiedy dokładnie szkołę zamknięto? Sekretarz gminy powiedział w 2008 roku, że na przełomie lat sześćdziesiątych i siedemdziesiątych. [151](http://bibliotekacyfrowa.eu/Content/82580/89878.pdf#page=6) Mówił z pamięci, a gazety pokazują, że trwało to trochę dłużej. W lutym 1970 roku i w marcu 1971 roku szkoła jeszcze działała. [117](https://bibliotekacyfrowa.eu/Content/70237/PDF/75036.pdf#page=3) [118](https://bibliotekacyfrowa.eu/Content/70818/PDF/77166-0001.pdf#page=6) Dokumentu o zamknięciu nie znaleźliśmy. Budynek dostał jednak drugie życie. Jesienią 2008 roku gmina odnawiała w nim dwie sale świetlicy, co miało kosztować 30 tysięcy złotych. [151](http://bibliotekacyfrowa.eu/Content/82580/89878.pdf#page=6) Następnego lata przyszły pieniądze z Unii. Na świetlice w Olszanowie i [Międzyborzu](https://adamzorib.github.io/miedzyborz/) gmina dostała 353 tysiące złotych, a oba remonty z wyposażeniem miały kosztować 574 tysiące. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) W 2010 roku w świetlicy działał zespół taneczny „Sweet” i nowe koło gospodyń. [193](http://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=6)
 
 ### Wóz strażacki na festynie
-
-Ludzie spotykali się w Olszanowie na zabawach, festynach i tańcach.
 
 Zimą 2001 roku na zabawie karnawałowej sprzedawano „serduszka nadziei”, zrobione przez uczniów z Gwieździna. Zebrano 324 złote na leczenie chorej dziewczynki. [124](https://bibliotekacyfrowa.eu/Content/67576/74032.pdf#page=2)
 
 W czerwcu 2003 roku urządzono w Olszanowie Turniej Rodzinny. Dzień Matki, Ojca i Dziecka świętowano za jednym razem. Konkursy prowadziła Katarzyna Brzeźniak. Niespodzianką był wóz strażacki z Rzeczenicy, który wjechał na plac na sygnale. Dzieci i dorośli strącali pachołki strumieniem wody, a sąsiedzi na czas przebierali się w strażackie mundury. [130](https://bibliotekacyfrowa.eu/Content/74562/81482.pdf#page=7)
 
-Od 22 do 27 czerwca 2009 roku grupa studentów z Uniwersytetu Warmińsko-Mazurskiego w Olsztynie zajmowała się dziećmi z Olszanowa przez pięć godzin dziennie. [145](https://bibliotekacyfrowa.eu/Content/82416/89575.pdf#page=6)
+Od 22 do 27 czerwca 2009 roku grupa studentów z Uniwersytetu Warmińsko-Mazurskiego w Olsztynie zajmowała się dziećmi z Olszanowa przez pięć godzin dziennie. [145](https://bibliotekacyfrowa.eu/Content/82416/89575.pdf#page=6) W sierpniu tego samego roku Olszanowo gościło turniej sołectw. Rywalizowało pięć drużyn, między innymi w rzucie wałkiem do sołtysa. [204](http://bibliotekacyfrowa.eu/Content/82452/89582.pdf#page=6) Latem 2010 roku studenci wolontariusze prowadzili półkolonie dla dzieci z Olszanowa i dwóch innych wsi gminy. [152](http://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
 
 W sierpniu 2010 roku na placu przy świetlicy zapowiedziano „Letnie impresje taneczne”. Miały wystąpić zespoły „Sweet”, „Serenada” i „Zadry”, a potem zabawa do drugiej w nocy. [148](https://bibliotekacyfrowa.eu/Content/82640/89810.pdf#page=12)
 
@@ -780,7 +784,7 @@ W sierpniu 2010 roku na placu przy świetlicy zapowiedziano „Letnie impresje
 
 Głaz narzutowy przy dawnym dworze przywlókł lądolód ze Skandynawii. Ma 21 metrów w obwodzie i wystaje z ziemi na 1,8 metra. Słownik z 1998 roku nazwał go największym głazem w ówczesnym województwie słupskim. [7](http://bibliotekacyfrowa.eu/dlibra/publication/12)
 
-Głaz mógł skończyć jako tłuczeń na szosie. W 1908 roku gazety napisały, że powiat człuchowski chce go kupić, żeby nikt go nie wysadził. [185](https://archive.org/details/die-umschau.-wochenschrift-uber-die-fortschritte-in-wissenschaft-und-technik.-band-12.1908) Według berlińskiej gazety miał trzydzieści kroków w obwodzie i tylko w jednej trzeciej wystawał z ziemi. Pisała też o trzydziestu morgach starych sosen, które rosły na cienkiej warstwie ziemi, a pod nią leżały same kamienie. Tłuczniarnia miałaby przy nich pracę na dziesięć lat. W żwirze trafiały się skamieniałości, a kilka dni wcześniej znaleziono krzemienny grot włóczni. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZARMGNLKZXCT4O7KQE7VVUWVY4EHJLOD?issuepage=9) W 1910 roku powiat kupował głaz razem z gruntem, a pomagały mu władze prowincji i stowarzyszenie miłośników przyrody. [186](https://archive.org/details/pbc.gda.pl.1910/page/n9/mode/1up) W 1939 roku kamień był już własnością powiatu. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Polskie władze objęły go ochroną 20 października 1971 roku. [153](https://www.polskawliczbach.pl/wies_Olszanowo) Rejestr ochrony przyrody wspomina o nim też w opisie obszaru chronionego krajobrazu wokół jezior Krępsko i Szczytno, utworzonego w 1981 roku. Wieś zapisano tam jako „Olszanów”. [214](https://crfop.gdos.gov.pl/CRFOP/widok/viewobszarchronionegokrajobrazu.jsf?fop=PL.ZIPOP.1393.OCHK.427) W czerwcu 1997 roku trafił na pierwszą stronę „Głosu Pomorza”, który nazwał go „słynnym na całe województwo”. [103](http://bibliotekacyfrowa.eu/Content/11515/outimg-0001.pdf#page=1) Dwa lata wcześniej ta sama gazeta zaprosiła czytelników na wycieczkę do Olszanowa i podała, że kamień leży na łące obok zagrody Stanisława Narlocha. [194](https://bibliotekacyfrowa.eu/Content/13240/outimg-0001.pdf#page=10) Miesiąc później opis tej trasy powtórzył niemiecki „Das Ostpreußenblatt”. [195](https://archiv.preussische-allgemeine.de/1995/1995_07_29_30.pdf#page=11) Leży przy prywatnej zagrodzie, więc jeśli chcesz go obejrzeć z bliska, zapytaj gospodarzy.
+Głaz mógł skończyć jako tłuczeń na szosie. W 1908 roku gazety napisały, że powiat człuchowski chce go kupić, żeby nikt go nie wysadził. [185](https://archive.org/details/die-umschau.-wochenschrift-uber-die-fortschritte-in-wissenschaft-und-technik.-band-12.1908) Według berlińskiej gazety miał trzydzieści kroków w obwodzie i tylko w jednej trzeciej wystawał z ziemi. Pisała też o trzydziestu morgach starych sosen, które rosły na cienkiej warstwie ziemi, a pod nią leżały same kamienie. Tłuczniarnia miałaby przy nich pracę na dziesięć lat. W żwirze trafiały się skamieniałości, a kilka dni wcześniej znaleziono krzemienny grot włóczni. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZARMGNLKZXCT4O7KQE7VVUWVY4EHJLOD?issuepage=9) W 1910 roku powiat kupował głaz razem z gruntem, a pomagały mu władze prowincji i stowarzyszenie miłośników przyrody. [186](https://archive.org/details/pbc.gda.pl.1910/page/n9/mode/1up) W 1939 roku kamień był już własnością powiatu. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Polskie władze objęły go ochroną 20 października 1971 roku. [153](https://www.polskawliczbach.pl/wies_Olszanowo) Rejestr ochrony przyrody wspomina o nim też w opisie obszaru chronionego krajobrazu wokół jezior Krępsko i Szczytno, utworzonego w 1981 roku. Wieś zapisano tam jako „Olszanów”. [214](https://crfop.gdos.gov.pl/CRFOP/widok/viewobszarchronionegokrajobrazu.jsf?fop=PL.ZIPOP.1393.OCHK.427) W czerwcu 1995 roku „Głos Pomorza” zaprosił czytelników na wycieczkę do Olszanowa i podał, że kamień leży na łące obok zagrody Stanisława Narlocha. [194](https://bibliotekacyfrowa.eu/Content/13240/outimg-0001.pdf#page=10) Miesiąc później opis tej trasy powtórzył niemiecki „Das Ostpreußenblatt”. [195](https://archiv.preussische-allgemeine.de/1995/1995_07_29_30.pdf#page=11) W czerwcu 1997 roku „Głos Pomorza” nazwał głaz „słynnym na całe województwo”. [103](http://bibliotekacyfrowa.eu/Content/11515/outimg-0001.pdf#page=1) Kamień leży przy prywatnej zagrodzie, więc jeśli chcesz go obejrzeć z bliska, zapytaj gospodarzy.
 
 ![„Olszanowskie okazy”](assets/glos1995.webp)
 
@@ -798,7 +802,7 @@ Na polach kamieni nie zabrakło. Sto lat po niemieckich firmach nadal przeszkadz
 
 ### Raj dla turystów
 
-Zimą 2001 roku sołectwo miało 189 mieszkańców. Latem przyjeżdżali tu goście ze Śląska i z Warszawy, a gospodarze pozwalali im stawiać namioty w ogrodach i na polanach. Rada sołecka urządzała bale karnawałowe, sylwestra i Dzień Dziecka. Za zarobione pieniądze kupowała naczynia i krzesła. Chciała też powiększyć salę, żeby można było robić tu wesela. Najbardziej brakowało pracy, zwłaszcza dla kobiet, i autobusu. Kursował tylko szkolny do Gwieździna, a w ferie i wakacje chodziło się pieszo. [123](https://bibliotekacyfrowa.eu/Content/67571/74027.pdf#page=5)
+Zimą 2001 roku tygodnik powiatowy nazwał Olszanowo „rajem dla turystów”. Sołectwo miało 189 mieszkańców. Latem przyjeżdżali tu goście ze Śląska i z Warszawy, a gospodarze pozwalali im stawiać namioty w ogrodach i na polanach. Rada sołecka urządzała bale karnawałowe, sylwestra i Dzień Dziecka. Za zarobione pieniądze kupowała naczynia i krzesła. Chciała też powiększyć salę, żeby można było robić tu wesela. Najbardziej brakowało pracy, zwłaszcza dla kobiet, i autobusu. Kursował tylko szkolny do Gwieździna, a w ferie i wakacje chodziło się pieszo. [123](https://bibliotekacyfrowa.eu/Content/67571/74027.pdf#page=5)
 
 Turystów przyciągała woda. Nad Jezioro Olszanowskie przyjeżdżali się kąpać mieszkańcy gminy Czarne, bo u siebie jezior prawie nie mają. Tak mówili w 2005 roku powiatowi ratownicy. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959) Mniejsze jezioro wędkarze nazywali Olszanowem Małym. Koła z Czarnego i Człuchowa rozgrywały na nim zawody. [125](https://bibliotekacyfrowa.eu/Content/67608/74216.pdf#page=8) [129](https://bibliotekacyfrowa.eu/Content/74558/81480.pdf#page=11) Latem 2003 roku złowiono tam karpia, który miał 75 centymetrów i ważył 7,7 kilograma. Wyciąganie trwało co najmniej dwadzieścia minut. [131](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=2) Siedem lat później, 4 września 2010 roku, trafił się tam karp dużo cięższy. Ważył 17,04 kilograma i miał 88 centymetrów. Wędkarz walczył z nim prawie pół godziny, a potem wypuścił go do wody. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
@@ -806,7 +810,7 @@ W lipcu 2004 roku nad Jeziorem Olszanowskim przez dwa tygodnie obozowało prawi
 
 W 2008 roku przez Olszanowo prowadziły dwa szlaki rowerowe z Człuchowa. Jeden, długi na 35 kilometrów, kończył się w Czarnem. Drugi miał 37 kilometrów i szedł przez Rzeczenicę do [Przechlewa](https://adamzorib.github.io/przechlewo/). Wśród atrakcji wymieniono głazy w Olszanowie i Grodzisku, kościół i wieżę obserwacyjną w lesie koło Olszanowa. [143](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
 
-### Autobus o 7.10
+### Autobus, poczta i gazeta
 
 Do pracy, lekarza i urzędu trzeba było z Olszanowa jechać. W 1966 roku obiecano autobus na maj. [113](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7) Zimą 2001 roku znów go nie było. [123](https://bibliotekacyfrowa.eu/Content/67571/74027.pdf#page=5)
 
@@ -816,6 +820,16 @@ Na pocztę jeździło się do Bińcza. Okienko było czynne trzy godziny dzienni
 
 Gazetę przywozili uczniowie. W 2000 roku dwudziestu pierwszoklasistów z gimnazjum w Rzeczenicy sprzedawało „Dziennik Człuchowski”, także w Olszanowie. Rozchodziło się około dwustu egzemplarzy tygodniowo. Mówili, że muszą dbać o czytelników tam, gdzie nie ma kiosku. [122](https://bibliotekacyfrowa.eu/Content/59849/66507.pdf#page=6)
 
+### Wodociąg i kanalizacja
+
+Wieś sprzed wodociągu pokazuje mapa ze stanem na 1986 rok. Mieszkało tu około 140 osób. W przeciwieństwie do większości sąsiednich wsi nie ma przy niej podpisu PGR ani znaku studni głębinowej. [106](https://www.geoportal.gov.pl/pl/dane/mapy/) [Mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/rok-1986.html#olszanowo).
+
+Na wodociąg wieś czekała długo. Jeszcze w czerwcu 1996 roku gmina szukała firmy, która wywierci otwór badawczy pod ujęcie wody dla Olszanowa. [206](http://bibliotekacyfrowa.eu/Content/5257/Image001.pdf#page=14) Studnię wywiercono w 1997 roku. Ma 104 metry, a woda stoi w niej ponad trzydzieści metrów pod ziemią. Dawny majątek miał własną studnię, głęboką na 34,5 metra, ale jej daty nie znamy. W Garsku w 1995 roku wiercił zakład masarski, na 106 metrów. [107](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
+
+Woda popłynęła między 1998 a 2001 rokiem. Jesienią 2001 roku gazeta napisała, że wodociąg do Olszanowa jest gotowy i czas na Garsk. [126](https://bibliotekacyfrowa.eu/Content/67611/74222.pdf#page=3) Rok później woda była w obu miejscowościach. Zasługę przypisano radnemu z Olszanowa, Jerzemu Nowakowi, właścicielowi zakładów mięsnych. [127](https://bibliotekacyfrowa.eu/Content/67419/PDF/74147.pdf#page=7) W 2006 roku zbudowano kanalizację dla Breńska, Gockowa, Zalesia, Olszanowa i Garska. Ułożono ponad 22 kilometry rur za prawie 3,9 miliona złotych, w większości z funduszy unijnych. [137](https://bibliotekacyfrowa.eu/Content/81638/89250.pdf#page=28) [136](https://bibliotekacyfrowa.eu/Content/81564/89209.pdf#page=3)
+
+Z wodą z wodociągu nie wszyscy byli zadowoleni. W marcu 2009 roku część mieszkańców mówiła gazecie, że jest w porządku. Inni skarżyli się, że od ponad roku z kranów leci brudna i śmierdząca. Zakład komunalny odpowiedział, że według badań mętność, zapach i barwa wody w Olszanowie są w normie. Przyznał, że od czasu do czasu kłopot się pojawia, i zapowiedział częstsze płukanie sieci. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82346) Na wodę narzekano wtedy także w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/). Późniejszych wiadomości o tej sprawie nie znaleźliśmy.
+
 ### Sześćset pięćdziesiąt lat
 
 W 2026 roku Olszanowo, Rzeczenica i Gwieździn świętowały wspólnie 650 lat od pierwszych zapisów. 25 marca zebrała się uroczysta sesja rady gminy. Pod szkołą w Rzeczenicy zakopano kapsułę czasu. Włożono do niej książki, fotografie miejscowości, monety, flagę, akt jubileuszowy, aktualną gazetę i bociana Klemensa, maskotkę gminy. [201](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto) 18 i 19 lipca odbyło się dwudniowe święto na stadionie w Rzeczenicy. [202](https://www.serwissamorzadowy.eu/swieto-gminy-rzeczenica-juz-za-nami-2/)
@@ -824,17 +838,9 @@ W 2026 roku Olszanowo, Rzeczenica i Gwieździn świętowały wspólnie 650 la
 
 Wieś się wyludnia. W 1970 roku mieszkało w niej 278 osób, [191](http://web.archive.org/web/20250611222333/http://www.rzeczenica.pl/asp/pliki/pobierz/plan_olszanowo.pdf) w 2002 roku 175, w 2021 roku 157. [153](https://www.polskawliczbach.pl/wies_Olszanowo) Według rejestru gminy na koniec 2025 roku w Olszanowie było 110 mieszkańców, w Garsku 24, w Grodzisku 13. [199](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf) Przed drugą wojną w całej ówczesnej gminie, razem z kolonią i młynem, mieszkało 388 osób. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
-Na wodociąg wieś czekała długo. Jeszcze w czerwcu 1996 roku gmina szukała firmy, która wywierci otwór badawczy pod ujęcie wody dla Olszanowa. [206](http://bibliotekacyfrowa.eu/Content/5257/Image001.pdf#page=14) Studnię wywiercono w 1997 roku. Ma 104 metry, a woda stoi w niej ponad trzydzieści metrów pod ziemią. Dawny majątek miał własną studnię, głęboką na 34,5 metra, ale jej daty nie znamy. W Garsku w 1995 roku wiercił zakład masarski, na 106 metrów. [107](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
-
-Wieś sprzed wodociągu pokazuje mapa ze stanem na 1986 rok. Mieszkało tu około 140 osób. W przeciwieństwie do większości sąsiednich wsi nie ma przy niej podpisu PGR ani znaku studni głębinowej. [106](https://www.geoportal.gov.pl/pl/dane/mapy/) [Mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/rok-1986.html#olszanowo).
-
-Woda popłynęła między 1998 a 2001 rokiem. Jesienią 2001 roku gazeta napisała, że wodociąg do Olszanowa jest gotowy i czas na Garsk. [126](https://bibliotekacyfrowa.eu/Content/67611/74222.pdf#page=3) Rok później woda była w obu miejscowościach. Zasługę przypisano radnemu z Olszanowa, Jerzemu Nowakowi, właścicielowi zakładów mięsnych. [127](https://bibliotekacyfrowa.eu/Content/67419/PDF/74147.pdf#page=7) W 2006 roku zbudowano kanalizację dla Breńska, Gockowa, Zalesia, Olszanowa i Garska. Ułożono ponad 22 kilometry rur za prawie 3,9 miliona złotych, w większości z funduszy unijnych. [137](https://bibliotekacyfrowa.eu/Content/81638/89250.pdf#page=28) [136](https://bibliotekacyfrowa.eu/Content/81564/89209.pdf#page=3)
-
 W listopadzie 2008 roku rada gminy przyjęła plan odnowy Olszanowa na lata 2010–2015. Zapisano w nim boisko, plac zabaw, remont drogi i tablice przy miejscach wartych obejrzenia. [144](https://bibliotekacyfrowa.eu/Content/82587/89885.pdf#page=6)
 
-Z wodą z wodociągu nie wszyscy byli zadowoleni. W marcu 2009 roku część mieszkańców mówiła gazecie, że jest w porządku. Inni skarżyli się, że od ponad roku z kranów leci brudna i śmierdząca. Zakład komunalny odpowiedział, że według badań mętność, zapach i barwa wody w Olszanowie są w normie. Przyznał, że od czasu do czasu kłopot się pojawia, i zapowiedział częstsze płukanie sieci. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82346) Na wodę narzekano wtedy także w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/). Późniejszych wiadomości o tej sprawie nie znaleźliśmy.
-
-W 2010 roku w całym sołectwie zostało dziesięć gospodarstw rolnych, a autobus przyjeżdżał raz dziennie. [193](http://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=6) Wieś zachowała jednak dawny układ, z domami po obu stronach jednej drogi. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf) Kto przyjedzie tu na spokojny spacer, zobaczy mały ryglowy kościół, wielki głaz i jezioro, w którym w 1376 roku mógł łowić Herman.
+W 2010 roku w całym sołectwie zostało dziesięć gospodarstw rolnych, a autobus przyjeżdżał raz dziennie. [193](http://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=6) Wieś zachowała jednak dawny układ, z domami po obu stronach jednej drogi. [6](https://edziennik.gdansk.uw.gov.pl/WDU_G/2020/3530/akt.pdf)
 
 ## Kalendarium
 
@@ -860,10 +866,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1699** — Johann Georg von Born sprzedaje Olszanowo Janowi Kurnatowskiemu z Bytynia. [169](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=447)
 
-**22 XII 1700** — Dorota Bzowska z domu Born skarży męża o posag wypłacony z Olszanowa. [166](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=450)
-
-**15 XI 1719** — Syn pastora, Johann Christoph Pflug, wpisuje się do szkoły w Szczecinku. [168](https://www.digitale-sammlungen.de/de/view/bsb11896507?page=32)
-
 **1756** — Majątek po ojcu obejmuje Joachim Ernst von Manteuffel. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/122)
 
 **IV 1759** — Kozacy plądrują wieś po przegranej potyczce pod Szczecinkiem. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202) [171](https://www.digitale-sammlungen.de/de/view/bsb11429405?page=57)
@@ -878,23 +880,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — Goldbeck liczy w Olszanowie 22 domy. [18](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=198)
 
-**1823** — Szkoła w Olszanowie zamawia kronikę wydaną w Królewcu. [219](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
-
 **1827 i 1852** — Do parafii dochodzą Gockowo i Bińcze, odchodzi Pakotulsko. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
-
-**6 IV 1849** — Umiera dawny pastor Agricola, w 84. roku życia. [175](https://www.digitale-sammlungen.de/de/view/bsb10070890?page=1300)
 
 **3 VII 1854** — Termin licytacji majątku Karla Reichmanna. [23](https://www.digitale-sammlungen.de/de/view/bsb10486466?page=1048)
 
 **XII 1870** — Emil Hüffer sprzedaje las: pięć tysięcy sosen i pięćset buków. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604922/page/n5/mode/1up)
-
-**1874** — Wieś, dwór i młyn na mapie sztabowej. Kolonii jeszcze nie ma. [105](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **18 VI 1874** — Wieś i dwór wchodzą do okręgu urzędowego w Łoży. [70](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1 X 1874** — Urząd stanu cywilnego dla Olszanowa powstaje w Gockowie. [31](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 **4 III 1875** — Kolonia Görzberg, dziś Garsk, dołączona do gminy. [177](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=86)
+
+**11 VI 1876** — Umiera Feodor von Manteuffel. Zostawia Czarnemu 90 000 marek na dom dla sierot. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up) [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4)
 
 **20 IX 1877** — Ogłoszenie: spadkobiercy sprzedają majątek, 952 hektary. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAXCH6RII5H6NHQ56N2TCS7APPAI2CPR?issuepage=9)
 
@@ -908,17 +906,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Edwin Krüger uczy 119 dzieci w jednej klasie. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
-**18 X 1887** — Handlarz Aron Rosenberg podpisuje umowę przed ślubem. [241](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640)
-
-**15 XI 1887** — Od tego dnia nauczyciel Krüger chce przygotowywać młodzież do seminarium. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
-
-**XI 1887** — Synod w Gdańsku odrzuca wniosek Olszanowa w sprawie podziału parafii. [181](https://bibliotekacyfrowa.eu/Content/84434/90231.pdf#page=3)
-
 **1 XII 1890** — Spis: 161 osób we wsi i 134 w obszarze dworskim. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
-**1890** — Książka o robotnikach sezonowych: z Olszanowa trzy osoby wyjeżdżają „na saksy”. [30](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
-
-**VI 1892** — Pani Loewenthal sprzedaje majątek destylatorowi z Berlina za 350 tysięcy marek. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up)
+**VI 1892** — Pani Löwenthal sprzedaje majątek destylatorowi z Berlina za 350 tysięcy marek. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up)
 
 **1894** — Działki na sprzedaż. Zaczyna się kolonia na polach dworu. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_219_247758/page/n6/mode/1up)
 
@@ -926,19 +916,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1895** — Spis: 175 osób we wsi i 212 w obszarze dworskim. Pierwszy raz wymieniono kolonię Feldmark. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-**10 VI 1898** — Dwaj bracia z Olszanowa sprzedają na targu cudze prosię. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
-
-**27 XI 1898** — Pastor Dieckmann przewodniczy nowej kasie w Łoży. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32)
-
-**XII 1899** — Na polowaniu pada dwadzieścia zajęcy i lis. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
-
-**3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
-
 **24 III 1902** — Termin licytacji majątku Hermanna Gerloffa. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KXHU6QVM33D5HZCJCLS6KPZOREMYU6E6?issuepage=4)
 
 **1 XII 1905** — Kolonia na polach dworu ma 34 domy i 209 mieszkańców. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
-
-**XI 1906** — Nauczyciel Ferdinand Kettlitz dostaje królewskie odznaczenie. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1)
 
 **1907** — Do dworu wprowadza się pisarka Margarete Wietholz, żona właściciela. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34837_300.132360898/page/n193/mode/1up)
 
@@ -954,23 +934,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1918** — Co najmniej dziesięciu poległych i zmarłych. [64](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-**II 1917** — Pryszczyca w Olszanowie i Grodzisku. [245](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5)
-
 **1923** — Ostatnia parcelacja majątku. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
 **1925** — Nowy dzwon ku pamięci poległych. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
 **21 III 1925** — Statut kasy oszczędności i pożyczek. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CWJSW7GADXWB6A4CCRI7M7CSFI5QEMGK?issuepage=29)
 
-**16 VII 1925** — Gazeta drukuje rysunki kościoła i jeziora Orzechowo. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
-
 **30 IX 1928** — Obszar dworski połączono z gminą. [70](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **27 V 1929** — Piorun zabija właściciela dworu, Willy’ego Hahna. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012489_1929_083)
 
 **III–IV 1939** — Ochrona trzech jezior i dziewięciu pomników przyrody. [73](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=138) [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166)
-
-**13 VI 1939** — Ochrona krajobrazu obejmuje też Gertzberg. [74](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=194)
 
 **25 II 1945** — Czołgi radzieckie na linii Olszanowo – Biernatka. Wieś zajęta. [78](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [82](https://www.onet.pl/kultura/bellona/gdansk-gdynia-1945-fragment-ksiazki-z-serii-historyczne-bitwy/g2elp1d,30bc1058)
 
@@ -986,35 +960,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 XII 1949** — Garsk i Kłóbka nazwami urzędowymi. [212](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12)
 
-**IV 1951** — Osadnik z Olszanowa żeni się z panną, którą poznał przez kolegę w Polnicy. [246](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
-
 **VIII 1952** — Chłopi z Olszanowa zakładają spółdzielnię produkcyjną. [116](https://bibliotekacyfrowa.eu/Content/66706/PDF/72719.pdf#page=6)
+
+**1954** — Olszanowo w gromadzie Bińcze, razem z Biernatką. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **31 XII 1959** — Olszanowo przechodzi do gromady Rzeczenica. [94](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977/page/n1/mode/1up)
 
 **5 IV 1960** — Kościół w rejestrze zabytków. [98](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf#page=14)
 
-**28 I 1965** — Olszanowo chwalone na naradzie wiejskich klubów sportowych za własnoręcznie zbudowane boisko i tor saneczkowy. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65966)
-
 **20 XII 1965** — Dwór w rejestrze zabytków. Dziś już nie istnieje. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038477_106116375/page/n2/mode/1up)
 
 **16–17 IV 1966** — Reportaż „Na uboczu” w „Głosie Słupskim”: około dwustu mieszkańców, biblioteka i teatr w szkole. [113](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7)
 
-**VI 1966** — Teatr z Olszanowa gra „Matkę” Szaniawskiego z piosenkami. [114](https://bibliotekacyfrowa.eu/Content/66246/PDF/72359-0001.pdf#page=5)
-
-**31 XII 1966** — Pięć dróg lokalnych z Olszanowa w urzędowym spisie. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
-
 **25 II 1970** — „Głos Słupski” o Olszanowie: 300 mieszkańców, szkoła, harcerze i próby teatru w klasach. [117](https://bibliotekacyfrowa.eu/Content/70237/PDF/75036.pdf#page=3)
-
-**1970** — Wieś ma 461 hektarów pól, prawie same słabe. Rolnicy uprawiają 262. [34](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
-
-**29 VI 1971** — Garsk na trasie wycieczki w „Głosie Słupskim”: drewniane chaty pod strzechą i ziemne wały. [119](https://bibliotekacyfrowa.eu/Content/71033/PDF/77257-0001.pdf#page=5)
 
 **20 X 1971** — Głaz narzutowy znów pomnikiem przyrody. [153](https://www.polskawliczbach.pl/wies_Olszanowo)
 
-**26 IV 1972** — Gazeta opisuje spór o dzierżawę państwowej ziemi w Olszanowie. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71687)
-
-**III 1986** — Uczniowie z Olszanowa dziękują w gazecie kierowcom autobusu do Gwieździna. [120](https://bibliotekacyfrowa.eu/Content/3571/Image001.pdf#page=11)
+**1973** — Olszanowo sołectwem w gminie Rzeczenica. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 **1986** — Pożar i remont kościoła. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
 
@@ -1033,8 +995,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 2007** — Na głazie z Olszanowa odsłonięto w Człuchowie tablicę pamięci cmentarza żydowskiego. [140](https://bibliotekacyfrowa.eu/Content/82274/89398.pdf#page=14)
 
 **2008** — Remont świetlicy w dawnej szkole. [151](http://bibliotekacyfrowa.eu/Content/82580/89878.pdf#page=6)
-
-**III 2009** — Część mieszkańców skarży się na wodę z kranu. Zakład odpowiada, że badania są w normie. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82346)
 
 **2021** — 157 mieszkańców. [153](https://www.polskawliczbach.pl/wies_Olszanowo)
 
@@ -1134,7 +1094,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Edwin Krüger** — Nauczyciel · 1887
 
-**Loewenthal** — Właścicielka z Bydgoszczy · do 1892
+**Löwenthal** — Właścicielka z Bydgoszczy · do 1892
 
 **Traun** — Zarządca majątku · 1885
 
