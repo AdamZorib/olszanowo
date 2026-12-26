@@ -370,7 +370,7 @@ Od 1884 roku pastorem był Ernst Oskar Dieckmann. Pracował tu 27 lat i zmarł
 
 Jesienią 1887 roku Krüger ogłosił w gazecie, że przygotuje młodych ludzi do egzaminu do seminarium nauczycielskiego. Szukał uczniów od piętnastego roku życia, po dobrej szkole ludowej. Lekcje miały się zacząć 15 listopada, a o warunki należało pytać listownie. Sam miał wtedy 22 lata. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
 
-W lipcu 1898 roku od szkoły w Olszanowie odłączono pobliski dwór Riechenwalde. Miał już własny budynek szkolny. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_175_259233/page/n1)
+W lipcu 1898 roku od szkoły w Olszanowie odłączono pobliski dwór Riechenwalde. Miał już własny budynek szkolny. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_175_259233/page/n1) W wykazie z listopada 1900 roku Olszanowo i Riechenwalde stoją już osobno. Każde miało jedną posadę nauczyciela. [227](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ![Jedna klasa, 119 uczniów](assets/szk1887.webp)
 
@@ -1925,6 +1925,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 226. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
    S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym dwie w Elsenau. — Odczyt ze skanu · XII 2026
+
+227. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900), s. 483, nr 26: Elsenau, i s. 484, nr 96: „Richenwalde”, powiat Schlochau. Oba wiersze: wyznanie ewangelickie, jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
