@@ -1030,7 +1030,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 43 | Tylko majątek, dziesięć domów. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) |
 | 1858 | 219 | Majątek, folwark i młyn. [27](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
-| przed 1867 | 212 | Wieś i majątek 198, młyn 14. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1864 | 212 | Wieś i majątek 198, młyn 14. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [28](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1867 | 199 | Wieś 85, obszar dworski 114. [215](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 210 | 28 domów. Wieś 89, obszar dworski 121. [215](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 308 | Wieś 184, obszar dworski 124. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
