@@ -660,6 +660,8 @@ Litery A, B i C to kategorie, na które władze dzieliły wysiedlone rodziny. [
 
 Drogę jednego z osadników znamy z jego własnej opowieści. Adam Kumiszcza urodził się w wigilię 1907 roku na Wileńszczyźnie. W 1929 roku służył w pułku ułanów. W czasie wojny trafił do niewoli, a potem pracował u niemieckiego rolnika i w kopalni brykietu. Po wojnie przez Szczecin dojechał do Człuchowa, dostał pod Olszanowem kilkanaście hektarów i ściągnął rodzinę. Gdy skończył sto lat, nadal mieszkał we wsi we własnym domu. [203](http://bibliotekacyfrowa.eu/Content/82493/89843.pdf#page=6)
 
+Inny osadnik z Wileńszczyzny mieszkał w Olszanowie z bratem i prowadził gospodarstwo. Miał 28 lat i chciał założyć rodzinę. Kolega powiedział mu, że zna odpowiednią pannę, i pojechali razem do Polnicy. Ona też pochodziła z Wileńszczyzny. Narzeczeństwo trwało od 6 stycznia do 1 kwietnia 1951 roku. Po ślubie młodzi zamieszkali w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#gmina). Opowiedzieli o tym gazecie po pięćdziesięciu latach. [246](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
+
 ### Pod czyim urzędem
 
 Olszanowo kilka razy zmieniało przynależność. Najpierw należało do gminy Łoża, której urząd mieścił się w Biskupnicy. [91](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120/page/n17/mode/1up) W 1954 roku razem z Biernatką znalazło się w gromadzie Bińcze. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Z końcem 1959 roku drogi wsi się rozeszły. Biernatkę przyłączono do Wyczech, a Olszanowo do Rzeczenicy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977/page/n1/mode/1up) Od 1973 roku jest sołectwem w gminie Rzeczenica. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) Do sołectwa należą też Garsk i Grodzisko. [198](https://edziennik.gdansk.uw.gov.pl/eli/POL_WOJ_PM/2022/2901/ogl/pol/pdf#page=14)
@@ -983,6 +985,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IX 1947** — 84 rodziny polskie i 11 ukraińskich. [90](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
 **15 XII 1949** — Garsk i Kłóbka nazwami urzędowymi. [212](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12)
+
+**IV 1951** — Osadnik z Olszanowa żeni się z panną, którą poznał przez kolegę w Polnicy. [246](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
 
 **VIII 1952** — Chłopi z Olszanowa zakładają spółdzielnię produkcyjną. [116](https://bibliotekacyfrowa.eu/Content/66706/PDF/72719.pdf#page=6)
 
@@ -2042,6 +2046,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 245. [„Die Presse”, Toruń, nr 29, 4 II 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) · DE  
    Wykaz chorób zwierząt w rejencji: pryszczyca w Elsenau i Rittersbergu, powiat człuchowski. — Odczyt ze skanu · XII 2026
+
+246. [„Dziennik Człuchowski”, Złote wesele](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590) · PL  
+   11 V 2001, nr 19, s. 8. Wspomnienia małżeństwa z Rzeczenicy o początkach w Olszanowie i Gwieździnie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
