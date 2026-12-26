@@ -168,7 +168,7 @@ Czy był to ten sam Franz Ewald, co w 1756 roku? Raczej nie. Pierwszy był bra
 
 W czasie wojny siedmioletniej Olszanowo leżało jeszcze w Polsce, która w tej wojnie nie walczyła. Tuż obok biegła jednak granica z pruskim Pomorzem. 7 kwietnia 1759 roku pod Szczecinek podeszło od polskiej strony trzy tysiące Rosjan, przeważnie konnych. Trzystu pruskich piechurów z czterema armatami i dwustu huzarów odparło ich po pięciu godzinach walki. Poległ dowódca piechoty, kapitan von Wussow. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202)
 
-Kozacy wzięli odwet na wsiach. Splądrowali doszczętnie Kudde pod Szczecinkiem i „polską wieś Elsenow”. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202) [171](https://www.digitale-sammlungen.de/de/view/bsb11429405?page=57) Co zabrali i czy ktoś zginął, druki nie podają. W tym samym 1759 roku majątek przeszedł w ręce Wieziołowskiego. Nie wiemy, czy miało to związek z napadem.
+Kozacy wzięli odwet na wsiach. Splądrowali doszczętnie „polską wieś Elsenow” i Kudde pod Szczecinkiem, czyli dzisiejszą [Gwdę Wielką](https://adamzorib.github.io/gwda-wielka/) albo Gwdę Małą. [170](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=202) [171](https://www.digitale-sammlungen.de/de/view/bsb11429405?page=57) Co zabrali i czy ktoś zginął, druki nie podają. W tym samym 1759 roku majątek przeszedł w ręce Wieziołowskiego. Nie wiemy, czy miało to związek z napadem.
 
 ![Właściciele w księdze gruntowej](assets/baer1273.webp)
 
@@ -326,13 +326,15 @@ W ciągu jednego pokolenia Olszanowo zmieniło się bardziej niż przez poprzed
 
 ### Wieś i dwór osobno
 
-Od 18 czerwca 1874 roku Olszanowo należało do okręgu urzędowego Loosen, czyli Łoża. [70](http://www.territorial.de/pommern/schlocha/loosen.htm) Pod jedną nazwą istniały wtedy dwie jednostki. Gmina wiejska miała 276 hektarów i własnego sołtysa. Obszar dworski miał 968 hektarów, a zarządzał nim właściciel majątku. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) W marcu 1875 roku do gminy dołączono kolonię Görzberg, która leżała dotąd na terenie lasów państwowych. [177](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=86) Istniała najpóźniej od 1829 roku. Nadleśnictwo wydzierżawiało wtedy na jej polach polowanie na drobną zwierzynę. [104](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537) Tak było do 1928 roku.
+Od 18 czerwca 1874 roku Olszanowo należało do okręgu urzędowego Loosen, czyli Łoża. [70](http://www.territorial.de/pommern/schlocha/loosen.htm) Pod jedną nazwą istniały wtedy dwie jednostki. Gmina wiejska miała 276 hektarów i własnego sołtysa. Obszar dworski miał 968 hektarów, a zarządzał nim właściciel majątku. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ten podział trwał do 30 września 1928 roku. [70](http://www.territorial.de/pommern/schlocha/loosen.htm) W marcu 1875 roku do gminy dołączono kolonię Görzberg, dzisiejszy Garsk, która leżała dotąd na terenie lasów państwowych. [177](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=86) Istniała najpóźniej od 1829 roku. Nadleśnictwo wydzierżawiało wtedy na jej polach polowanie na drobną zwierzynę. [104](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
 
 Jesienią 1874 roku przybył jeszcze jeden urząd. Od 1 października narodziny, śluby i zgony zapisywał w Prusach urzędnik. Olszanowo, wieś i dwór, przydzielono do okręgu w Gockowie, razem z Garskiem, Grodziskiem i Zalesiem. Spóźniono się z jednym. Gdy urząd ruszał, przy nazwisku urzędnika wydrukowano tylko: „zostanie podane później”. Znany był już zastępca, Gostkowski z Grodziska. [31](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 W tym samym 1874 roku okolicę mierzyli wojskowi kartografowie. Na ich mapie kościół, cmentarz i dwór leżą blisko siebie na południowym końcu ulicy. Domy wsi stoją dalej na północ. Na strumieniu pracuje młyn, podpisany Elsenauer M. Na zachód od wsi, gdzie później wyrosła kolonia Feldmark, nie ma jeszcze ani jednej zagrody. [105](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#olszanowo).
 
 Spis z 1 grudnia 1885 roku liczy wieś i dwór osobno. We wsi, razem z Görzbergiem i młynem, mieszkały 184 osoby, w obszarze dworskim 124. Prawie wszyscy byli ewangelikami. Przy dworze zapisano też czterech katolików i czterech Żydów. Do majątku należały cegielnia i dwie leśniczówki, Grünhirsch i Rehberg. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+
+Handlarz Aron Rosenberg z Olszanowa ożenił się najpewniej pod koniec 1887 roku. 18 października podpisał w sądzie w Człuchowie umowę przed ślubem z Henriette Jacks z Bölzig, dzisiejszego [Bielska](https://adamzorib.github.io/bielsko/). Każde miało zachować własny majątek. Zamierzali zamieszkać u niej, w Bölzig. [241](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) Najpewniej byli Żydami.
 
 Pięć lat później, 1 grudnia 1890 roku, we wsi było 161 osób, o dwadzieścia trzy mniej. Przy dworze mieszkały 134, o dziesięć więcej. Katolików spisano siedemnastu: pięcioro we wsi i dwunastu przy dworze. Liczby przedrukował Stefan Ramułt, badacz Kaszubów. Wieś nazwał po polsku Elznowem. [36](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
@@ -370,7 +372,7 @@ Początek opisu parafii i zdanie o kościele macierzystym w Elsenau. Druk z 
 
 ### Pastor Dieckmann
 
-Od 1884 roku pastorem był Ernst Oskar Dieckmann. Pracował tu 27 lat i zmarł na miejscu 13 października 1911 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Nadzorował też wiejskie szkoły. W grudniu 1898 roku ogłoszono, że powierzono mu opiekę nad nową szkołą przy hucie, w dzisiejszej Biernatce. [58](https://archive.org/details/pbc.gda.pl.Nr_39_76082) W samym Olszanowie uczył w 1887 roku Edwin Krüger. Urodził się 15 kwietnia 1865 roku, a seminarium w Malborku skończył rok wcześniej. Miał jedną klasę i 119 dzieci. Patronem szkoły był właściciel majątku, Löwenthal. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
+W latach 1876–1882 pastorem w Olszanowie był Hermann Theodor Krumheuer. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Od 1884 roku był nim Ernst Oskar Dieckmann. Pracował tu 27 lat i zmarł na miejscu 13 października 1911 roku. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) Nadzorował też wiejskie szkoły. W grudniu 1898 roku ogłoszono, że powierzono mu opiekę nad nową szkołą przy hucie, w dzisiejszej Biernatce. [58](https://archive.org/details/pbc.gda.pl.Nr_39_76082) Od listopada tego roku był też przewodniczącym wiejskiej kasy oszczędności i pożyczek w [Łoży](https://adamzorib.github.io/loza/#kasa06). [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) W samym Olszanowie uczył w 1887 roku Edwin Krüger. Urodził się 15 kwietnia 1865 roku, a seminarium w Malborku skończył rok wcześniej. Miał jedną klasę i 119 dzieci. Patronem szkoły był właściciel majątku, Löwenthal. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
 Jesienią 1887 roku Krüger ogłosił w gazecie, że przygotuje młodych ludzi do egzaminu do seminarium nauczycielskiego. Szukał uczniów od piętnastego roku życia, po dobrej szkole ludowej. Lekcje miały się zacząć 15 listopada, a o warunki należało pytać listownie. Sam miał wtedy 22 lata. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
 
@@ -396,7 +398,7 @@ Właściciele rzadko mieszkali na miejscu. Gospodarowali za nich zarządcy. Jede
 
 Zarządca Traun z Olszanowa poleca syrop w bawarskiej gazecie. [178](https://www.digitale-sammlungen.de/de/view/bsb11482872?page=91)
 
-W tych latach przypomniano też dawny zapis. Jeden z Manteufflów z Olszanowa zostawił w testamencie miastu Czarne dużą sumę na dom dla sierot. W sierpniu 1888 roku rozmawiano o urządzeniu go w pałacu majątku Adlig Hammerstein. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_187_153774/page/n1/mode/1up) Imienia ofiarodawcy gazeta nie podała.
+W tych latach przypomniano też dawny zapis. Jeden z Manteufflów z Olszanowa zostawił w testamencie miastu Czarne dużą sumę na dom dla sierot. W sierpniu 1888 roku rozmawiano o urządzeniu go w pałacu majątku Adlig Hammerstein. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_187_153774/page/n1/mode/1up) Imienia ofiarodawcy gazeta nie podała. Był nim Feodor von Manteuffel, zmarły w 1876 roku. Zapisał miastu 90 000 marek. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4)
 
 ### Feldmark Elsenau
 
@@ -452,9 +454,13 @@ Kilka wiadomości z gazet i czasopism pokazuje zwykłe dni. W lipcu 1897 rok
 
 Trzy lata później artyleria miała znowu strzelać. Na 3 i 5 lipca 1900 roku, od siódmej do dziesiątej rano, zapowiedziano ostre strzelanie dwóch pułków. Olszanowo leżało na skraju zagrożonego terenu. Teren miały zamknąć warty. Kto znalazł pocisk, który nie wybuchł, nie mógł go ruszać. Groził wybuchem nawet przy lekkim dotknięciu. Trzeba było go zgłosić. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
-29 listopada 1906 roku gazeta podała, że nauczyciel Ferdinand Kettlitz z Olszanowa dostał królewskie odznaczenie, Orła Posiadaczy Orderu Domowego Hohenzollernów. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1) Dziesięć dni później ta sama gazeta wymieniła wolne posady. Wśród nich była posada nauczyciela i organisty w Olszanowie. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592522/page/n1) Może to Kettlitz ją zwalniał, ale gazeta tego nie pisze. Uczył tu co najmniej dwanaście lat. W lipcu 1894 roku na zjeździe nauczycieli w Człuchowie mówił o tym, jak uczyć rachunków. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+10 czerwca 1898 roku dwaj bracia z Olszanowa sprzedali na targu w Człuchowie prosię. Było oswojone, jadło z ręki. Dzień wcześniej zginęło robotnikom Steinke, najpewniej spod Grodziska. Bracia mówili w sądzie, że to jedno z sześciu prosiąt, które sami kupili. Sąd im nie uwierzył. Dostali po trzy tygodnie więzienia. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) Całą historię opowiada [Kronika Krępska](https://adamzorib.github.io/krepsk/#prosie1898).
 
-Około 1908 roku, 30 maja, szedł tędy Johann Dietrich Alfken, nauczyciel z Bremy i znawca dzikich pszczół. Z huty przy Bińczu dotarł do Olszanowa, a wrócił brzegiem jeziora Zinnsee. Notował kwiaty na poboczach i zauważył, że trzmieli prawie nie ma. [60](https://archive.org/details/berichtdeswestp311909west/page/n143/mode/1up)
+W grudniu 1899 roku gazeta podała wyniki polowań w okolicy. W Olszanowie padło dwadzieścia zajęcy i jeden lis. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
+
+29 listopada 1906 roku gazeta podała, że nauczyciel Ferdinand Kettlitz z Olszanowa dostał królewskie odznaczenie, Orła Posiadaczy Orderu Domowego Hohenzollernów. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1) Dziesięć dni później ta sama gazeta wymieniła wolne posady. Wśród nich była posada nauczyciela i organisty w Olszanowie. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592522/page/n1) Może to Kettlitz ją zwalniał, ale gazeta tego nie pisze. Uczył tu co najmniej dwanaście lat. W lipcu 1894 roku na zjeździe nauczycieli w Człuchowie mówił o tym, jak uczyć rachunków. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+
+Około 1908 roku, 30 maja, szedł tędy Johann Dietrich Alfken, nauczyciel z Bremy i znawca dzikich pszczół. Od huty przy Bińczu, czyli z dzisiejszej [Biernatki](https://adamzorib.github.io/biernatka/), dotarł do Olszanowa, a wrócił brzegiem jeziora Zinnsee. Notował kwiaty na poboczach i zauważył, że trzmieli prawie nie ma. [60](https://archive.org/details/berichtdeswestp311909west/page/n143/mode/1up)
 
 W styczniu 1910 roku robotnik znalazł na polach majątku wielkiego orła przedniego. Ptak leżał na grzbiecie i bił skrzydłami. Dał się spokojnie podnieść i zanieść do dworu, gdzie okazało się, że jest chory. [50](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_013_165038)
 
@@ -508,6 +514,8 @@ Przy kościele stoi kamienny pomnik poległych. Tablicy z nazwiskami dziś na n
 ### Ośmiu zbiegów i jedna owca
 
 Wojna dotarła do wsi także inaczej. W Czarnem był wielki obóz jeniecki. W maju 1918 roku kowala Handa, który pasł na łące owce, otoczyło ośmiu Rosjan zbiegłych z niewoli. Chcieli zabrać jedną owcę. Gdy kowal jej bronił, dostał kijem po głowie i upadł. W pościgu brało udział także ośmiu żołnierzy z obozu. O wpół do dwunastej w nocy dali za wygraną. Gospodyni z kolonii skradziono ul z pszczołami, który znalazł się potem w lesie. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_121_170417) Gazeta nazwała zbiegów rabusiami. Byli to jednak ludzie, którzy w obcym kraju musieli sami zdobyć jedzenie.
+
+Rok wcześniej, na początku lutego 1917 roku, w Olszanowie i w sąsiednim [Grodzisku](https://adamzorib.github.io/grodzisko/) stwierdzono pryszczycę. [245](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) To bardzo zaraźliwa choroba krów, świń i owiec. Ile zwierząt zachorowało, gazeta nie napisała.
 
 ### Koniec dworu
 
@@ -658,7 +666,7 @@ Olszanowo kilka razy zmieniało przynależność. Najpierw należało do gminy �
 
 W pierwszych dniach sierpnia 1952 roku w Olszanowie założono spółdzielnię produkcyjną. Gospodarze mieli w niej łączyć ziemię i pracować razem. W całym województwie powstało wtedy dziewięć takich spółdzielni, a w powiecie człuchowskim druga była w Białej. [116](https://bibliotekacyfrowa.eu/Content/66706/PDF/72719.pdf#page=6) Jak długo działała, nie wiemy.
 
-Grodzisko było dawniej osobnym majątkiem i nazywało się Rittersberg. W 1648 roku szlachcic Żychcki płacił stąd podatek od dwóch włók i trzech ogrodników. W 1858 roku właścicielem był Demiński. W 1885 roku majątek miał 636 hektarów, dziesięć domów i 112 mieszkańców. W latach osiemdziesiątych kupił go von Livonius z Chojnic za 126 tysięcy marek. [158](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/643) W 1895 roku mieszkało tu 108 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dzwon był mały i stary. Odlał go w 1778 roku Ernst Friedrich Koch ze Szczecinka. Ważył około 60 kilogramów, wisiał w osobnej dzwonnicy i miał niemiecki napis: „Bogu jedynemu chwała”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
+Grodzisko było dawniej osobnym majątkiem i nazywało się Rittersberg. W 1648 roku szlachcic Żychcki płacił stąd podatek od dwóch włók i trzech ogrodników. W 1858 roku właścicielem był Demiński. W 1885 roku majątek miał 636 hektarów, dziesięć domów i 112 mieszkańców. W tym samym roku kupił go Oskar Julius von Livonius z Chojnic. Zapłacił 126 tysięcy marek. [158](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/643) W 1895 roku mieszkało tu 108 osób. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dzwon był mały i stary. Odlał go w 1778 roku Ernst Friedrich Koch ze Szczecinka. Ważył około 60 kilogramów, wisiał w osobnej dzwonnicy i miał niemiecki napis: „Bogu jedynemu chwała”. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
 Przed drugą wojną Grodzisko z osadą Adlig Hütten miało 635 hektarów, 86 mieszkańców i siedemnaście gospodarstw domowych. Trzy czwarte ziemi należało do dwóch majątków. Obok nich gospodarowało pięciu rolników. Pagórki wokół wsi nazywano Rittersberger Höhen, czyli Wzgórzami Grodziskimi. Najwyższy, o wysokości 223 metrów, to Turmberg, po polsku Wieżowa Góra. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Przez wieś prowadzi [trasa z Gwieździna do Bińcza](https://adamzorib.github.io/czarne/trasa.html).
 
@@ -770,13 +778,13 @@ W sierpniu 2010 roku na placu przy świetlicy zapowiedziano „Letnie impresje
 
 Głaz narzutowy przy dawnym dworze przywlókł lądolód ze Skandynawii. Ma 21 metrów w obwodzie i wystaje z ziemi na 1,8 metra. Słownik z 1998 roku nazwał go największym głazem w ówczesnym województwie słupskim. [7](http://bibliotekacyfrowa.eu/dlibra/publication/12)
 
-Drugi wielki kamień leży w lesie, około 800 metrów na północ od Grodziska, niedaleko leśnej drogi. Ma 14 metrów w obwodzie i dwa metry wysokości. Jest więc mniejszy, ale trochę wyższy od olszanowskiego. Pomnikiem przyrody został w tym samym 1971 roku. Zaznaczały go już niemieckie mapy. [67](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
-
-Mógł skończyć jako tłuczeń na szosie. W 1908 roku gazety napisały, że powiat człuchowski chce go kupić, żeby nikt go nie wysadził. [185](https://archive.org/details/die-umschau.-wochenschrift-uber-die-fortschritte-in-wissenschaft-und-technik.-band-12.1908) Według berlińskiej gazety miał trzydzieści kroków w obwodzie i tylko w jednej trzeciej wystawał z ziemi. Pisała też o trzydziestu morgach starych sosen, które rosły na cienkiej warstwie ziemi, a pod nią leżały same kamienie. Tłuczniarnia miałaby przy nich pracę na dziesięć lat. W żwirze trafiały się skamieniałości, a kilka dni wcześniej znaleziono krzemienny grot włóczni. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZARMGNLKZXCT4O7KQE7VVUWVY4EHJLOD?issuepage=9) W 1910 roku powiat kupował głaz razem z gruntem, a pomagały mu władze prowincji i stowarzyszenie miłośników przyrody. [186](https://archive.org/details/pbc.gda.pl.1910/page/n9/mode/1up) W 1939 roku kamień był już własnością powiatu. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Polskie władze objęły go ochroną 20 października 1971 roku. [153](https://www.polskawliczbach.pl/wies_Olszanowo) Rejestr ochrony przyrody wspomina o nim też w opisie obszaru chronionego krajobrazu wokół jezior Krępsko i Szczytno, utworzonego w 1981 roku. Wieś zapisano tam jako „Olszanów”. [214](https://crfop.gdos.gov.pl/CRFOP/widok/viewobszarchronionegokrajobrazu.jsf?fop=PL.ZIPOP.1393.OCHK.427) W czerwcu 1997 roku trafił na pierwszą stronę „Głosu Pomorza”, który nazwał go „słynnym na całe województwo”. [103](http://bibliotekacyfrowa.eu/Content/11515/outimg-0001.pdf#page=1) Dwa lata wcześniej ta sama gazeta zaprosiła czytelników na wycieczkę do Olszanowa i podała, że kamień leży na łące obok zagrody Stanisława Narlocha. [194](https://bibliotekacyfrowa.eu/Content/13240/outimg-0001.pdf#page=10) Miesiąc później opis tej trasy powtórzył niemiecki „Das Ostpreußenblatt”. [195](https://archiv.preussische-allgemeine.de/1995/1995_07_29_30.pdf#page=11) Leży przy prywatnej zagrodzie, więc jeśli chcesz go obejrzeć z bliska, zapytaj gospodarzy.
+Głaz mógł skończyć jako tłuczeń na szosie. W 1908 roku gazety napisały, że powiat człuchowski chce go kupić, żeby nikt go nie wysadził. [185](https://archive.org/details/die-umschau.-wochenschrift-uber-die-fortschritte-in-wissenschaft-und-technik.-band-12.1908) Według berlińskiej gazety miał trzydzieści kroków w obwodzie i tylko w jednej trzeciej wystawał z ziemi. Pisała też o trzydziestu morgach starych sosen, które rosły na cienkiej warstwie ziemi, a pod nią leżały same kamienie. Tłuczniarnia miałaby przy nich pracę na dziesięć lat. W żwirze trafiały się skamieniałości, a kilka dni wcześniej znaleziono krzemienny grot włóczni. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZARMGNLKZXCT4O7KQE7VVUWVY4EHJLOD?issuepage=9) W 1910 roku powiat kupował głaz razem z gruntem, a pomagały mu władze prowincji i stowarzyszenie miłośników przyrody. [186](https://archive.org/details/pbc.gda.pl.1910/page/n9/mode/1up) W 1939 roku kamień był już własnością powiatu. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Polskie władze objęły go ochroną 20 października 1971 roku. [153](https://www.polskawliczbach.pl/wies_Olszanowo) Rejestr ochrony przyrody wspomina o nim też w opisie obszaru chronionego krajobrazu wokół jezior Krępsko i Szczytno, utworzonego w 1981 roku. Wieś zapisano tam jako „Olszanów”. [214](https://crfop.gdos.gov.pl/CRFOP/widok/viewobszarchronionegokrajobrazu.jsf?fop=PL.ZIPOP.1393.OCHK.427) W czerwcu 1997 roku trafił na pierwszą stronę „Głosu Pomorza”, który nazwał go „słynnym na całe województwo”. [103](http://bibliotekacyfrowa.eu/Content/11515/outimg-0001.pdf#page=1) Dwa lata wcześniej ta sama gazeta zaprosiła czytelników na wycieczkę do Olszanowa i podała, że kamień leży na łące obok zagrody Stanisława Narlocha. [194](https://bibliotekacyfrowa.eu/Content/13240/outimg-0001.pdf#page=10) Miesiąc później opis tej trasy powtórzył niemiecki „Das Ostpreußenblatt”. [195](https://archiv.preussische-allgemeine.de/1995/1995_07_29_30.pdf#page=11) Leży przy prywatnej zagrodzie, więc jeśli chcesz go obejrzeć z bliska, zapytaj gospodarzy.
 
 ![„Olszanowskie okazy”](assets/glos1995.webp)
 
 Głos Pomorza, 28 czerwca 1995 roku, strona 10. [194](https://bibliotekacyfrowa.eu/Content/13240/outimg-0001.pdf#page=10)
+
+Drugi wielki kamień leży w lesie, około 800 metrów na północ od Grodziska, niedaleko leśnej drogi. Ma 14 metrów w obwodzie i dwa metry wysokości. Jest więc mniejszy, ale trochę wyższy od olszanowskiego. Pomnikiem przyrody został w 1971 roku, tak jak głaz przy dworze. Zaznaczały go już niemieckie mapy. [67](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
 
 ### Kamienie w podróży
 
@@ -898,6 +906,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Edwin Krüger uczy 119 dzieci w jednej klasie. [182](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
+**18 X 1887** — Handlarz Aron Rosenberg podpisuje umowę przed ślubem. [241](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640)
+
 **15 XI 1887** — Od tego dnia nauczyciel Krüger chce przygotowywać młodzież do seminarium. [180](https://bibliotekacyfrowa.eu/Content/84407/90214.pdf#page=4)
 
 **XI 1887** — Synod w Gdańsku odrzuca wniosek Olszanowa w sprawie podziału parafii. [181](https://bibliotekacyfrowa.eu/Content/84434/90231.pdf#page=3)
@@ -913,6 +923,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XI 1894** — Rzeczenica, Grodzisko, Gockowo i Zalesie mają własną parafię. [43](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
 **2 XII 1895** — Spis: 175 osób we wsi i 212 w obszarze dworskim. Pierwszy raz wymieniono kolonię Feldmark. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+**10 VI 1898** — Dwaj bracia z Olszanowa sprzedają na targu cudze prosię. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
+**27 XI 1898** — Pastor Dieckmann przewodniczy nowej kasie w Łoży. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32)
+
+**XII 1899** — Na polowaniu pada dwadzieścia zajęcy i lis. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
 
 **3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
@@ -935,6 +951,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 VII 1914** — Wybuch przy rozsadzaniu głazów okalecza nadzorcę robót. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069129)
 
 **1914–1918** — Co najmniej dziesięciu poległych i zmarłych. [64](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**II 1917** — Pryszczyca w Olszanowie i Grodzisku. [245](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5)
 
 **1923** — Ostatnia parcelacja majątku. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
@@ -2009,6 +2027,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 240. [Deutscher Reichsanzeiger, 29 IV 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CWJSW7GADXWB6A4CCRI7M7CSFI5QEMGK?issuepage=29) · DE  
    S. 29: wpis kasy oszczędności i pożyczek w Olszanowie, cel i data statutu. — Odczyt ze skanu · XII 2026
+
+241. [Amtsblatt für den Regierungsbezirk Marienwerder, 1887](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) · DE  
+   Ogłoszenie nr 126 z Człuchowa, 18 X: umowa przed ślubem Henriette Jacks z Bölzig i Arona Rosenberga z Elsenau. — Odczyt ze skanu · XII 2026
+
+242. [„Thorner Zeitung”, nr 252, 27 X 1898](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
+   S. 2. Proces o oswojone prosię, które dwaj bracia z Olszanowa sprzedali na targu w Człuchowie. — Odczyt ze skanu · XII 2026
+
+243. [Deutscher Reichsanzeiger, 13 XII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) · DE  
+   S. 32: rejestr spółdzielni sądu w Czarnem, 3 XII 1898. Kasa w Loosen, statut z 27 XI 1898 i pierwszy zarząd. — Odczyt ze skanu · XII 2026
+
+244. [„Der Gesellige”, nr 296, 17 XII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up) · DE  
+   Wyniki polowań w okolicy, wśród nich Olszanowo. — Odczyt ze skanu · XII 2026
+
+245. [„Die Presse”, Toruń, nr 29, 4 II 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) · DE  
+   Wykaz chorób zwierząt w rejencji: pryszczyca w Elsenau i Rittersbergu, powiat człuchowski. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
