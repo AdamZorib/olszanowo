@@ -446,6 +446,8 @@ W 1907 roku właściciel majątku Bettac ożenił się z Margarete Wietholz, 
 
 Kilka wiadomości z gazet i czasopism pokazuje zwykłe dni. W lipcu 1897 roku gazeta ostrzegła mieszkańców Olszanowa i sąsiednich wsi, że artyleria z Czarnego będzie strzelać w ich stronę ostrą amunicją. Strzelanie wyznaczono na poniedziałek 19 lipca, między ósmą a dziesiątą rano. [59](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
+Trzy lata później artyleria miała znowu strzelać. Na 3 i 5 lipca 1900 roku, od siódmej do dziesiątej rano, zapowiedziano ostre strzelanie dwóch pułków. Olszanowo leżało na skraju zagrożonego terenu. Teren miały zamknąć warty. Kto znalazł pocisk, który nie wybuchł, nie mógł go ruszać. Groził wybuchem nawet przy lekkim dotknięciu. Trzeba było go zgłosić. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
 29 listopada 1906 roku gazeta podała, że nauczyciel Ferdinand Kettlitz z Olszanowa dostał królewskie odznaczenie, Orła Posiadaczy Orderu Domowego Hohenzollernów. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1) Dziesięć dni później ta sama gazeta wymieniła wolne posady. Wśród nich była posada nauczyciela i organisty w Olszanowie. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592522/page/n1) Może to Kettlitz ją zwalniał, ale gazeta tego nie pisze. Uczył tu co najmniej dwanaście lat. W lipcu 1894 roku na zjeździe nauczycieli w Człuchowie mówił o tym, jak uczyć rachunków. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
 
 Około 1908 roku, 30 maja, szedł tędy Johann Dietrich Alfken, nauczyciel z Bremy i znawca dzikich pszczół. Z huty przy Bińczu dotarł do Olszanowa, a wrócił brzegiem jeziora Zinnsee. Notował kwiaty na poboczach i zauważył, że trzmieli prawie nie ma. [60](https://archive.org/details/berichtdeswestp311909west/page/n143/mode/1up)
@@ -883,6 +885,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XI 1894** — Rzeczenica, Grodzisko, Gockowo i Zalesie mają własną parafię. [43](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
 **2 XII 1895** — Spis: 175 osób we wsi i 212 w obszarze dworskim. Pierwszy raz wymieniono kolonię Feldmark. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+**3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 **1 XII 1905** — Kolonia na polach dworu ma 34 domy i 209 mieszkańców. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
@@ -1928,6 +1932,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 227. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900), s. 483, nr 26: Elsenau, i s. 484, nr 96: „Richenwalde”, powiat Schlochau. Oba wiersze: wyznanie ewangelickie, jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach. — Odczyt ze skanu · XII 2026
+
+228. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
+   Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Elsenau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
