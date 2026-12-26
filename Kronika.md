@@ -276,6 +276,8 @@ Zachowały się też drobne szczegóły. Ewangelicy z kolonii Görzberg, dzisie
 
 W 1862 roku C. G. Hintz wydał książkę o zwyczajach w ewangelickich parafiach w Prusach. Z naszych stron znaleźliśmy w niej dwa miejsca. Jedno to Olszanowo. Matka, która po porodzie pierwszy raz przychodziła do kościoła, obchodziła ołtarz i klękała przed nim. Pastor mówił do niej kilka słów napomnienia i pociechy, a potem ją błogosławił. W innych parafiach robiono to inaczej, na przykład w Tarnówce matka obnosiła wokół ołtarza dziecko. Drugie miejsce to Czarne, gdzie dzieci śpiewały na Boże Narodzenie [łacińską pieśń](https://adamzorib.github.io/czarne/miasto/index.html#koleda). [213](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_50_HD_010_219033/page/n42/mode/2up)
 
+Pod koniec 1861 roku dwie osoby z Olszanowa należały do [zboru baptystów w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci). [226](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
+
 ### Sąd we dworze
 
 Do połowy XIX wieku dwór miał własny sąd. 5 czerwca 1848 roku w „izbie sądowej” w Olszanowie sprzedawano gospodarstwo Zanderów. Miało 38 mórg, czyli prawie dziesięć hektarów, i było warte 692 talary. [22](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=374) Rok później takie sądy zniesiono w całych Prusach.
@@ -1920,6 +1922,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 225. [Der Gesellige, nr 175, 29 VII 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_175_259233/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 26 lipca 1898 roku: Riechenwalde dostaje własną szkołę. — Odczyt ze skanu · XII 2026
+
+226. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
+   S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym dwie w Elsenau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
