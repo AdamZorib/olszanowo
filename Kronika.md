@@ -559,7 +559,7 @@ Dwie klasy i 75 dzieci 1 maja 1927 roku. [69](https://archive.org/details/dlib
 
 ### Strzelnica koło folwarku
 
-W grudniu 1932 roku o Olszanowie napisała gazeta z Bydgoszczy. Podczas popisów strzeleckich zginął dziewięcioletni syn miejscowego stelmacha, czyli rzemieślnika od wozów. [190](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74346444)
+W grudniu 1932 roku gazeta z Bydgoszczy opisała śmiertelny wypadek ze strzelbą w Olszanowie. [190](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74346444)
 
 Wieś miała własną strzelnicę. Mapa z lat 1934–1935 pokazuje ją u stóp skarpy, około 350 metrów na południe od folwarku. Tor miał mniej więcej 130 metrów długości. Obok stoi podpis „Schießst.”, skrót od *Schießstand*. Kto tam ćwiczył, mapa nie mówi. Podobna strzelnica była [pod Łożą](https://adamzorib.github.io/loza/#mapa). [77](http://igrek.amzp.pl/TK25_2368)
 
