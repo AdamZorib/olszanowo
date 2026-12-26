@@ -577,7 +577,7 @@ Zarządzenie wydał urząd państwa Hitlera, na podstawie ustawy z 1935 roku. 
 
 ### Sześć telefonów
 
-Tuż przed wojną wieś miała własną kasę oszczędności i pożyczek. Była to spółdzielnia, więc należała do swoich członków. W 1939 roku podobne działały też w Gwieździnie, Rzeczenicy, Krępsku, Domisławiu i Czarnem. [33](https://archive.org/details/PommerschesAdressbuecher)
+Tuż przed wojną wieś miała własną kasę oszczędności i pożyczek. Była to spółdzielnia, więc należała do swoich członków. Statut takiej kasy spisano w Olszanowie 21 marca 1925 roku. Miała też wspólnie kupować to, czego gospodarze potrzebowali, i sprzedawać ich plony. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CWJSW7GADXWB6A4CCRI7M7CSFI5QEMGK?issuepage=29) To najpewniej ta sama kasa. W 1939 roku podobne działały też w Gwieździnie, Rzeczenicy, Krępsku, Domisławiu i Czarnem. [33](https://archive.org/details/PommerschesAdressbuecher)
 
 W 1942 roku w Olszanowie było sześć telefonów. Mieli je burmistrz Ernst Manthey, nauczyciel Willi Bleck, parafia ewangelicka, kasa oszczędnościowo-pożyczkowa, Wilhelm Becker i Arnold Rix. Przy nazwisku Beckera książka podaje funkcję „Ortsbauernführer”. Tak nazywano wiejskiego przedstawiciela hitlerowskiej organizacji rolniczej. [76](https://archive.org/details/rtb-1-aach-berlichingen) Manthey był też właścicielem jednego z chronionych murów. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166)
 
@@ -939,6 +939,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1923** — Ostatnia parcelacja majątku. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
 **1925** — Nowy dzwon ku pamięci poległych. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
+
+**21 III 1925** — Statut kasy oszczędności i pożyczek. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CWJSW7GADXWB6A4CCRI7M7CSFI5QEMGK?issuepage=29)
 
 **16 VII 1925** — Gazeta drukuje rysunki kościoła i jeziora Orzechowo. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
 
@@ -2004,6 +2006,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 239. [„Dziennik Człuchowski”, Ryba czy wieloryb?](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
    17 IX 2010, s. 2. Dwa karpie z Jeziora Olszanowskiego Małego. — Tekst rozpoznany maszynowo · XII 2026
+
+240. [Deutscher Reichsanzeiger, 29 IV 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CWJSW7GADXWB6A4CCRI7M7CSFI5QEMGK?issuepage=29) · DE  
+   S. 29: wpis kasy oszczędności i pożyczek w Olszanowie, cel i data statutu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
