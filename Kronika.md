@@ -312,6 +312,10 @@ W Olszanowie urodziło się troje dzieci Hüfferów: Elise, Martha i Albert. M
 
 Emil Hüffer sprzedaje pięć tysięcy grubych sosen, pięćset buków i całe działki leśne. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604922/page/n5/mode/1up)
 
+Po śmierci Hüffera spadkobiercy chcieli sprzedać majątek. We wrześniu 1877 roku ogłoszenie w berlińskiej gazecie podało dokładne liczby: 952 hektary, w tym 440 roli, 368 lasu, 63 jezior i 60 łąk. Najcenniejszy był las. Same dojrzałe buki i sosny wyceniono na 120 tysięcy talarów, a za całość żądano 155 tysięcy. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAXCH6RII5H6NHQ56N2TCS7APPAI2CPR?issuepage=9)
+
+Kilka lat później działał tu parowy tartak Simonsohna. Stał niespełna rok. W październiku 1884 roku, najpewniej w niedzielę dziewiętnastego, spłonął przy silnym wietrze, razem z kosztowną maszyną ustawioną wiosną i z większością zapasów desek i belek. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FISXSMPJCCJLDZCDUHWJEY2N3OK5DFJW?issuepage=7) Najpewniej ten sam człowiek, Julius Simonsohn, zbankrutował. Sąd zakończył sprawę jego upadłości we wrześniu 1886 roku. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNDDBV5GQ23BDBJFPJYDZEGYXBCMV5RA?issuepage=14) Czy przyczyną był pożar, gazeta nie mówi.
+
 O kościele pamiętał jeszcze dawny patron. Feodor von Manteuffel, syn Franza Kasimira, podarował w 1876 roku duży dzwon, odlany we Wrocławiu. [53](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Zmarł 11 czerwca tego samego roku. [16](https://archive.org/details/bub_gb_f3EPAAAAYAAJ/page/n601/mode/1up)
 
 W testamencie zostawił miastu Hammerstein, dziś Czarnemu, 90 000 marek na dom dla sierot. Miały w nim mieszkać dzieci z miasta i z dworów w całym powiecie. Budowę wolno było zacząć dopiero wtedy, gdy z odsetek zbierze się drugie tyle. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_033_246684/page/n4) [Sierociniec](https://adamzorib.github.io/czarne/miasto/index.html#sierociniec) miał przyjąć pierwsze dzieci 1 października 1898 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_176_259234/page/n4)
@@ -430,7 +434,7 @@ Obszar dworski, 263 osoby. Wszyscy podali język niemiecki. [57](https://archive
 
 ### Co zostało z dworu
 
-Dwór z resztą ziemi dalej zmieniał właścicieli. W październiku 1902 roku Caminer z Czarnego sprzedał go Rekowowi, właścicielowi cegielni ze Szczecina, za 112 500 marek. Dziesięć lat wcześniej majątek kosztował trzy razy więcej, ale miał też więcej ziemi. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357369/page/n1/mode/1up) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up) Księga adresowa z 1903 roku podaje jeszcze innego właściciela, Gerloffa, i Ernsta Grotha, zarządcę wyznaczonego przez sąd. Takiego zarządcę, zwanego sekwestrem, ustanawiano zwykle przy długach. [55](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Księga najpewniej powtarza dane sprzed sprzedaży, bo podaje pełny dawny obszar 968 hektarów. Wylicza za to dokładnie, co było w oborach: 19 koni, 79 sztuk bydła, 332 owce i 72 świnie. [55](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+Dwór z resztą ziemi dalej zmieniał właścicieli. W październiku 1902 roku Caminer z Czarnego sprzedał go Rekowowi, właścicielowi cegielni ze Szczecina, za 112 500 marek. Dziesięć lat wcześniej majątek kosztował trzy razy więcej, ale miał też więcej ziemi. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357369/page/n1/mode/1up) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.11659478/page/n1/mode/1up) Księga adresowa z 1903 roku podaje jeszcze innego właściciela, Gerloffa, i Ernsta Grotha, zarządcę wyznaczonego przez sąd. Takiego zarządcę, zwanego sekwestrem, ustanawiano zwykle przy długach. [55](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Berlińska gazeta podaje więcej. Majątek Hermanna Gerloffa był pod zarządem przymusowym od 3 października 1901 roku, a na 24 marca 1902 roku sąd wyznaczył jego licytację na miejscu, w Olszanowie. Zostało wtedy niespełna 319 hektarów, z tego 95 lasu. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KXHU6QVM33D5HZCJCLS6KPZOREMYU6E6?issuepage=4) Caminer najpewniej kupił dwór na tej licytacji albo krótko po niej. Księga z 1903 roku najpewniej powtarza dane sprzed sprzedaży, bo podaje pełny dawny obszar 968 hektarów. Wylicza za to dokładnie, co było w oborach: 19 koni, 79 sztuk bydła, 332 owce i 72 świnie. [55](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 ![Majątek w księdze adresowej](assets/gab1903.webp)
 
@@ -509,7 +513,9 @@ Wojna dotarła do wsi także inaczej. W Czarnem był wielki obóz jeniecki. W 
 
 Hermann Bettac miał 319 hektarów, tyle samo w 1912 i w 1922 roku. Gospodarką kierował zarządca. W 1891 roku, jeszcze za Löwenthala, był nim F. Siewert, w 1912 roku Kurt Scheffler, a w 1922 roku Theodor Walter. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html) W 1923 roku odbyła się ostatnia parcelacja. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) W 1925 roku na papierze istniał jeszcze obszar dworski z 296 mieszkańcami. [68](https://archive.org/details/zpsl-67) 30 września 1928 roku połączono go z gminą. [70](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
-Dwór z kawałkiem ziemi miał jednak nadal właściciela. Był nim Willy Hahn, w czasie wojny lotnik. 27 maja 1929 roku zabił go piorun. Miał 32 lata. Zawiadomienie o śmierci podpisała matka z Siemianowic na Śląsku. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012489_1929_083)
+Po 1923 roku zostało w Olszanowie jeszcze trochę dworskiej ziemi na sprzedaż. Berlińska spółka Landbank kupowała majątki i dzieliła je na gospodarstwa. Jeszcze latem 1927 roku miała też ziemię w Olszanowie. W ciągu następnego roku sprzedała resztówkę „Groß-Elsenau”, a „Klein-Elsenau” wciąż czekało na kupca. [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVLVWM5RWPNO3GERVSMSHQAL2MCH3V5Q?issuepage=9) Która z nich należała potem do Hahna, sprawozdanie nie mówi.
+
+Dwór z kawałkiem ziemi miał jednak nadal właściciela. Był nim Willy Hahn, w czasie wojny lotnik. 27 maja 1929 roku zabił go piorun. W czasie burzy pracował w stodole. Stodoła i stajnia spłonęły, a robotnik, który chciał pomóc, został ciężko ranny. [236](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BT6Y7EXCQSLQ5BUDNVZPLZUPUHKYIS4M?issuepage=3) Hahn miał 32 lata. Zawiadomienie o śmierci podpisała matka z Siemianowic na Śląsku. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012489_1929_083)
 
 ![Dwór tuż przed likwidacją](assets/zpsl1927.webp)
 
@@ -524,6 +530,18 @@ Wieś miała też strzelnicę. Mapa z lat 1934–1935 pokazuje ją u stóp ska
 ![Po połączeniu wsi z dworem](assets/lex1930.webp)
 
 Jedna gmina, 1260,6 hektara i cztery osady. [71](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Rysownik nad jeziorem, 1925
+
+W lipcu 1925 roku gazeta „Der Rottumbote” wydrukowała artykuł o prowincji Grenzmark Posen-Westpreußen, do której należało wtedy Olszanowo. Były przy nim rysunki Roberta Budzinskiego, malarza i grafika. Jeden pokazuje „Wurchau koło Elsenau”, najpewniej dzisiejsze jezioro Orzechowo. Drugi nosi podpis „malowniczy kościół w Elsenau”. Trzeci przedstawia Kreuzberg, czyli Krzyżową Górę: pagórek z drzewami i krzyżem. To najpewniej wzgórze przy szosie koło wsi [Rychnowy](https://adamzorib.github.io/rychnowy/). Kiedy powstały rysunki, gazeta nie podaje. Rok 1925 to tylko data druku. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
+
+![Jezioro Orzechowo na rysunku](assets/orzechowo1925.webp)
+
+„Wurchau bei Elsenau (Kr. Schlochau)”. Rysunek Roberta Budzinskiego (1874–1955) z gazety z 16 lipca 1925 roku. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
+
+![Kościół za starym drzewem](assets/kosciol1925.webp)
+
+„Malerische Kirche in Elsenau”, po polsku „malowniczy kościół w Olszanowie”. Rysunek Roberta Budzinskiego z tej samej gazety. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
 
 ### Siedemdziesięcioro pięcioro uczniów
 
@@ -750,7 +768,7 @@ Głaz narzutowy przy dawnym dworze przywlókł lądolód ze Skandynawii. Ma 21 m
 
 Drugi wielki kamień leży w lesie, około 800 metrów na północ od Grodziska, niedaleko leśnej drogi. Ma 14 metrów w obwodzie i dwa metry wysokości. Jest więc mniejszy, ale trochę wyższy od olszanowskiego. Pomnikiem przyrody został w tym samym 1971 roku. Zaznaczały go już niemieckie mapy. [67](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
 
-Mógł skończyć jako tłuczeń na szosie. W 1908 roku gazety napisały, że powiat człuchowski chce go kupić, żeby nikt go nie wysadził. [185](https://archive.org/details/die-umschau.-wochenschrift-uber-die-fortschritte-in-wissenschaft-und-technik.-band-12.1908) W 1910 roku powiat kupował głaz razem z gruntem, a pomagały mu władze prowincji i stowarzyszenie miłośników przyrody. [186](https://archive.org/details/pbc.gda.pl.1910/page/n9/mode/1up) W 1939 roku kamień był już własnością powiatu. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Polskie władze objęły go ochroną 20 października 1971 roku. [153](https://www.polskawliczbach.pl/wies_Olszanowo) Rejestr ochrony przyrody wspomina o nim też w opisie obszaru chronionego krajobrazu wokół jezior Krępsko i Szczytno, utworzonego w 1981 roku. Wieś zapisano tam jako „Olszanów”. [214](https://crfop.gdos.gov.pl/CRFOP/widok/viewobszarchronionegokrajobrazu.jsf?fop=PL.ZIPOP.1393.OCHK.427) W czerwcu 1997 roku trafił na pierwszą stronę „Głosu Pomorza”, który nazwał go „słynnym na całe województwo”. [103](http://bibliotekacyfrowa.eu/Content/11515/outimg-0001.pdf#page=1) Dwa lata wcześniej ta sama gazeta zaprosiła czytelników na wycieczkę do Olszanowa i podała, że kamień leży na łące obok zagrody Stanisława Narlocha. [194](https://bibliotekacyfrowa.eu/Content/13240/outimg-0001.pdf#page=10) Miesiąc później opis tej trasy powtórzył niemiecki „Das Ostpreußenblatt”. [195](https://archiv.preussische-allgemeine.de/1995/1995_07_29_30.pdf#page=11) Leży przy prywatnej zagrodzie, więc jeśli chcesz go obejrzeć z bliska, zapytaj gospodarzy.
+Mógł skończyć jako tłuczeń na szosie. W 1908 roku gazety napisały, że powiat człuchowski chce go kupić, żeby nikt go nie wysadził. [185](https://archive.org/details/die-umschau.-wochenschrift-uber-die-fortschritte-in-wissenschaft-und-technik.-band-12.1908) Według berlińskiej gazety miał trzydzieści kroków w obwodzie i tylko w jednej trzeciej wystawał z ziemi. Pisała też o trzydziestu morgach starych sosen, które rosły na cienkiej warstwie ziemi, a pod nią leżały same kamienie. Tłuczniarnia miałaby przy nich pracę na dziesięć lat. W żwirze trafiały się skamieniałości, a kilka dni wcześniej znaleziono krzemienny grot włóczni. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZARMGNLKZXCT4O7KQE7VVUWVY4EHJLOD?issuepage=9) W 1910 roku powiat kupował głaz razem z gruntem, a pomagały mu władze prowincji i stowarzyszenie miłośników przyrody. [186](https://archive.org/details/pbc.gda.pl.1910/page/n9/mode/1up) W 1939 roku kamień był już własnością powiatu. [75](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Polskie władze objęły go ochroną 20 października 1971 roku. [153](https://www.polskawliczbach.pl/wies_Olszanowo) Rejestr ochrony przyrody wspomina o nim też w opisie obszaru chronionego krajobrazu wokół jezior Krępsko i Szczytno, utworzonego w 1981 roku. Wieś zapisano tam jako „Olszanów”. [214](https://crfop.gdos.gov.pl/CRFOP/widok/viewobszarchronionegokrajobrazu.jsf?fop=PL.ZIPOP.1393.OCHK.427) W czerwcu 1997 roku trafił na pierwszą stronę „Głosu Pomorza”, który nazwał go „słynnym na całe województwo”. [103](http://bibliotekacyfrowa.eu/Content/11515/outimg-0001.pdf#page=1) Dwa lata wcześniej ta sama gazeta zaprosiła czytelników na wycieczkę do Olszanowa i podała, że kamień leży na łące obok zagrody Stanisława Narlocha. [194](https://bibliotekacyfrowa.eu/Content/13240/outimg-0001.pdf#page=10) Miesiąc później opis tej trasy powtórzył niemiecki „Das Ostpreußenblatt”. [195](https://archiv.preussische-allgemeine.de/1995/1995_07_29_30.pdf#page=11) Leży przy prywatnej zagrodzie, więc jeśli chcesz go obejrzeć z bliska, zapytaj gospodarzy.
 
 ![„Olszanowskie okazy”](assets/glos1995.webp)
 
@@ -862,9 +880,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 III 1875** — Kolonia Görzberg, dziś Garsk, dołączona do gminy. [177](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=86)
 
+**20 IX 1877** — Ogłoszenie: spadkobiercy sprzedają majątek, 952 hektary. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAXCH6RII5H6NHQ56N2TCS7APPAI2CPR?issuepage=9)
+
 **1878** — Albert Voss opisuje urnę z rysunkiem wozu ze wzgórza Görzberg. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864)
 
 **16 VIII 1882** — W podróży po Tyrolu ginie dawny pastor Georg Born, prawdopodobnie w czasie burzy. [216](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n17)
+
+**X 1884** — Płonie parowy tartak Simonsohna. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FISXSMPJCCJLDZCDUHWJEY2N3OK5DFJW?issuepage=7)
 
 **1 XII 1885** — Spis: 184 osoby we wsi, 124 w obszarze dworskim. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
@@ -888,6 +910,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
+**24 III 1902** — Termin licytacji majątku Hermanna Gerloffa. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KXHU6QVM33D5HZCJCLS6KPZOREMYU6E6?issuepage=4)
+
 **1 XII 1905** — Kolonia na polach dworu ma 34 domy i 209 mieszkańców. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
 **XI 1906** — Nauczyciel Ferdinand Kettlitz dostaje królewskie odznaczenie. [220](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592498/page/n1)
@@ -909,6 +933,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1923** — Ostatnia parcelacja majątku. [72](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
 **1925** — Nowy dzwon ku pamięci poległych. [11](https://poewangelicku.pl/przewodnik/dziedzictwo/olszanowo.html)
+
+**16 VII 1925** — Gazeta drukuje rysunki kościoła i jeziora Orzechowo. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
 
 **30 IX 1928** — Obszar dworski połączono z gminą. [70](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -1935,6 +1961,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 228. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
    Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Elsenau. — Odczyt ze skanu · XII 2026
+
+229. [National-Zeitung, 20 IX 1877](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAXCH6RII5H6NHQ56N2TCS7APPAI2CPR?issuepage=9) · DE  
+   S. 9, „Rittergutsverkauf”: Elsenau, 951,99 ha, w tym 440 ha roli i 368 ha lasu, sprzedaż dla uregulowania spadku, cena 155 000 talarów. — Odczyt ze skanu · XII 2026
+
+230. [Königsberger Hartungsche Zeitung, 27 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FISXSMPJCCJLDZCDUHWJEY2N3OK5DFJW?issuepage=7) · DE  
+   S. 7, korespondencja z Człuchowa z 25 X za inną gazetą: pożar parowego tartaku Simonsohna w Elsenau w poprzednią niedzielę. — Odczyt ze skanu · XII 2026
+
+231. [Deutscher Reichsanzeiger, 18 IX 1886](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNDDBV5GQ23BDBJFPJYDZEGYXBCMV5RA?issuepage=14) · DE  
+   S. 14, sąd w Człuchowie: koniec postępowania upadłościowego fabrykanta Juliusa Simonsohna z Elsenau, 16 IX 1886. — Odczyt ze skanu · XII 2026
+
+232. [Deutsche Tageszeitung, 15 II 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KXHU6QVM33D5HZCJCLS6KPZOREMYU6E6?issuepage=4) · DE  
+   S. 4, ogłoszenie sądu w Człuchowie z 15 XII 1901 o licytacji przymusowej: majątek Hermanna Gerloffa w Elsenau, 305,87 i 13,09 ha, termin 24 III 1902, zarząd przymusowy od 3 X 1901. — Odczyt ze skanu · XII 2026
+
+233. [Deutsche Tageszeitung, 29 VII 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZARMGNLKZXCT4O7KQE7VVUWVY4EHJLOD?issuepage=9) · DE  
+   S. 9, „Gletscherspuren”, o głazie i kamieniach w Elsenau. — Odczyt ze skanu · XII 2026
+
+234. [Der Rottumbote, 16 VII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13) · DE  
+   S. 13, „Die Grenzmark Posen-Westpreußen”, z rysunkami Roberta Budzinskiego: „Wurchau bei Elsenau (Kr. Schlochau)”, „Malerische Kirche in Elsenau”, „Der Kreuzberg im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
+
+235. [Berliner Börsen-Zeitung, 1 XII 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVLVWM5RWPNO3GERVSMSHQAL2MCH3V5Q?issuepage=9) · DE  
+   S. 9, sprawozdanie spółki Landbank z Berlina za rok 1927/28: sprzedano resztówkę „Groß-Elsenau”, „Klein-Elsenau ist noch zu verkaufen”. — Odczyt ze skanu · XII 2026
+
+236. [Hallische Nachrichten, 29 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BT6Y7EXCQSLQ5BUDNVZPLZUPUHKYIS4M?issuepage=3) · DE  
+   S. 3, wiadomość o burzach w powiatach złotowskim i człuchowskim i o śmierci Hahna z resztówki Elsenau. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
