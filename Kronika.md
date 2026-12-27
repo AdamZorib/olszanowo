@@ -80,23 +80,27 @@ W XIII wieku okolicą rządził kasztelan z pobliskiego [Szczytna](https://ada
 
 Pierwszy pisany ślad Olszanowa to dokument z 1376 roku. Wielki mistrz Winrich von Kniprode nadał w nim „naszemu wiernemu” Hermanowi von dem Walde dziewięć włók „yn der Elßenow”. To około stu pięćdziesięciu hektarów. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-116)
+
 ### Granica od grobli do Trzech Braci
 
-Dokument prowadzi czytelnika wzdłuż granicy. Zaczyna się ona przy grobli z bali. Dalej idzie do małego Blanckenforth, potem do strugi hohenwaldzkiej i do mniejszego jeziora Czynne. Stamtąd biegnie do większego Czynne, wzdłuż spiczastej góry do miejsca zwanego Byntsche, przez głęboki parów aż do Trzech Braci. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Dwa jeziora Czynne to najpewniej dzisiejsze Trzcinieckie i Olszanowskie. Byntsche językoznawcy łączą z Bińczem. Czym byli Trzej Bracia, nie wiadomo.
+Dokument prowadzi czytelnika wzdłuż granicy. Zaczyna się ona przy grobli z bali. Dalej idzie do małego Blanckenforth, potem do strugi hohenwaldzkiej i do mniejszego jeziora Czynne. Stamtąd biegnie do większego Czynne, koło małego jeziora bez nazwy, wzdłuż spiczastej góry do miejsca zwanego Byntsche, przez głęboki parów aż do Trzech Braci. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Dwa jeziora Czynne to najpewniej dzisiejsze Trzcinieckie i Olszanowskie. Byntsche językoznawcy łączą z Bińczem. Czym byli Trzej Bracia, nie wiadomo.
 
-Herman dostał też prawo połowu na jeziorze Czynne sieciami. W zamian miał Zakonowi jedną powinność, „platendynst”, czyli służbę jednego zbrojnego w lekkim pancerzu. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Herman dostał też prawo połowu na jeziorze Czynne „myt netzen und kleppen”, czyli sieciami i jeszcze jednym sprzętem. Jakim, dziś pewnie nie wiemy. W zamian miał Zakonowi jedną powinność, „platendynst”, czyli służbę jednego zbrojnego w lekkim pancerzu. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Dziewięć włók „yn der Elßenow”](assets/przywilej.webp)
 
 Dokument z 1376 roku w wydaniu Paula Panskego z 1921 roku, s. 130. Nazwa wsi stoi w piątym wierszu tekstu, mniejsze i większe jezioro Czynne trzy wiersze niżej. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Trzeba przy tym pamiętać o dwóch rzeczach. Po pierwsze, nadanie obejmuje dziewięć włók w Olszanowie. Nie wiemy, czy była to cała ówczesna osada. Po drugie, zachowany pergamin nie jest oryginałem. Wydawca uznał go za skrócony odpis, sporządzony pod koniec rządów krzyżackich i spisany nowszym językiem. Treści nie podważał. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Trzeba przy tym pamiętać o dwóch rzeczach. Po pierwsze, nadanie obejmuje dziewięć włók w Olszanowie. Nie wiemy, czy była to cała ówczesna osada. Po drugie, zachowany pergamin nie jest oryginałem. Wydawca przypuszczał, że to skrócony odpis, sporządzony pod koniec rządów krzyżackich i spisany nowszym językiem. Treści nie podważał. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Panske nie był pierwszy. Już w 1884 roku treść dokumentu ogłosił nauczyciel Priebe z Bińcza. Zapisał, że pergamin jest dobrze zachowany, ale brakuje przy nim pieczęci. [164](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=386) Dnia i miesiąca w dokumencie nie ma, jest tylko rok.
+Panske nie był pierwszy. Już w 1884 roku treść dokumentu ogłosił nauczyciel Priebe z Bińcza. Zapisał, że pergamin jest dobrze zachowany, ale brakuje przy nim pieczęci. [164](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=386) Panske pisał jednak w 1921 roku, że został z niej mały ułamek. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Dnia i miesiąca w dokumencie nie ma, jest tylko rok.
 
 ### Olcha czy Else?
 
 Nazwa pochodzi najpewniej od niemieckiego słowa *else*, olcha. Językoznawca Zenon Lica dopuszcza też drugą możliwość, imię Else. W dokumentach zmieniała się niewiele: Elsenaw w 1437 i 1570 roku, „z Elznowem” i „z Helznowem” w 1565, Elznowo w 1617. [155](https://czasopisma.uwm.edu.pl/index.php/pj/article/download/8920/6902/29602) Warszawski Słownik geograficzny z 1881 roku zapisał wieś jako Elzanowo. [156](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Elzanowo)
+
+Ze środka XV wieku znamy jednego człowieka stąd. 10 grudnia 1453 roku komtur, krzyżacki zarządca zamku w Człuchowie, pisał do wielkiego mistrza o sporze o cztery łany w [Raciniewie](https://adamzorib.github.io/raciniewo/#losen1453). Wśród wymienionych ludzi jest Claus Ludeke „von Elzenaw”, czyli najpewniej z Olszanowa. [247](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) Znamy ten list tylko [z opisu w katalogu archiwum w Berlinie](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-12592). Kim był i jaką miał rolę, katalog nie mówi.
 
 ### Joachim Zadaw płaci podatek
 
@@ -849,6 +853,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **ok. 500 lat przed naszą erą** — Ludzie kultury pomorskiej chowają zmarłych w kamiennych skrzyniach nad jeziorami. [5](https://bibliotekacyfrowa.eu/Content/6485/Image00001.pdf#page=6)
 
 **1376** — Herman von dem Walde dostaje dziewięć włók w Olszanowie. [8](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**10 XII 1453** — Claus Ludeke, najpewniej z Olszanowa, w liście o sporze o łany w Raciniewie. [247](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6)
 
 **1570** — Joachim Zadaw płaci podatek od dziesięciu włók i młyna. Cała wieś ma sześćdziesiąt włók. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
@@ -2010,6 +2016,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 246. [„Dziennik Człuchowski”, Złote wesele](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590) · PL  
    11 V 2001, nr 19, s. 8. Wspomnienia małżeństwa z Rzeczenicy o początkach w Olszanowie i Gwieździnie. — Tekst rozpoznany maszynowo · XII 2026
 
+247. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12592](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 10 XII 1453: spór Pawla von Losen z sędzią ziemskim okręgu tczewskiego o służbę z czterech łanów w „Rautenbergu”. Wśród nazwisk Claus Ludeke von „Elzenaw”. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie drugie, 23 grudnia 2026 r. Ta strona łączy dwie wersje kroniki, przygotowane niezależnie od siebie. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie, łacińskie i rosyjskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Dzieje kościoła i pastorów w dużej części znamy z atlasu Poewangelicku, a nie z ksiąg parafialnych. Obraz na okładce to współczesna ilustracja, wykonana z pomocą sztucznej inteligencji i inspirowana kościołem w Olszanowie. Postać, droga i układ zabudowy są wyobrażone. Prawdziwy kościół pokazują fotografia z 1927 roku i slajd z 1987 roku. Nazwisk dzisiejszych mieszkańców i właścicieli nie podajemy, chyba że opublikowała je dawna prasa. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 23 grudnia 2026 r. Ta strona łączy dwie wersje kroniki, przygotowane niezależnie od siebie. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie, łacińskie i rosyjskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Dzieje kościoła i pastorów w dużej części znamy z atlasu Poewangelicku, a nie z ksiąg parafialnych. Obraz na okładce to współczesna ilustracja, wykonana z pomocą sztucznej inteligencji i inspirowana kościołem w Olszanowie. Postać, droga i układ zabudowy są wyobrażone. Prawdziwy kościół pokazują fotografia z 1927 roku i slajd z 1987 roku. Nazwisk dzisiejszych mieszkańców i właścicieli nie podajemy, chyba że opublikowała je dawna prasa. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Olszanowa, w: Ziemia Czarne, https://adamzorib.github.io/olszanowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
